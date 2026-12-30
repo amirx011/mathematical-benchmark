@@ -3,12 +3,12 @@
 # Static analysis policy for the Mathematical Benchmark C++ sources.
 # The CI clang-tidy gate upgrades bugprone-* and clang-analyzer-*
 # diagnostics to errors; the remaining families are enabled as review warnings.
-# clang-tidy 23's static analyzer still emits diagnostics located inside
-# Boost/Eigen system headers despite SystemHeaders: false and
-# ExcludeHeaderFilterRegex. The four noisy analyzer checks below were the only
-# third-party false positives in the baseline run; local dangling-reference
-# bugs were fixed directly (see algebra_a7a8.cpp limit lambdas). The rest of
-# clang-analyzer-* remains enabled as an error gate.
+# clang-tidy's static analyzer still emits diagnostics located inside
+# Boost/Eigen system headers despite SystemHeaders: false. The four noisy
+# analyzer checks below were the only third-party false positives in the
+# baseline run; local dangling-reference bugs were fixed directly (see
+# algebra_a7a8.cpp limit lambdas). The rest of clang-analyzer-* remains
+# enabled as an error gate.
 Checks: >
   bugprone-*,
   clang-analyzer-*,
@@ -40,7 +40,6 @@ Checks: >
   -clang-analyzer-core.uninitialized.UndefReturn,
   -clang-analyzer-optin.portability.UnixAPI
 HeaderFilterRegex: '(^|/)(src|suites)/|(^|/)mathematical-benchmark/include/'
-ExcludeHeaderFilterRegex: '^(/usr|/opt|/lib|/lib64)/'
 FormatStyle: file
 SystemHeaders: false
 WarningsAsErrors: ''
