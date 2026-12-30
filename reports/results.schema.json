@@ -1,0 +1,447 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://localhost/mathematical-benchmark/results.schema.json",
+  "title": "Mathematical Benchmark results.json",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "engine",
+    "engine_version",
+    "bridge_version",
+    "total",
+    "summary",
+    "results",
+    "generated_at",
+    "run_id",
+    "seed"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2"
+    },
+    "engine": {
+      "type": "string",
+      "minLength": 1
+    },
+    "engine_version": {
+      "type": "string"
+    },
+    "bridge_version": {
+      "type": "string"
+    },
+    "total": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "pass",
+        "FAIL",
+        "not supported",
+        "wrong engine answer",
+        "ERROR",
+        "TIMEOUT",
+        "INVALID_TEST",
+        "Crash",
+        "OOM"
+      ],
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "domain",
+          "category",
+          "status",
+          "elapsed_ms",
+          "output",
+          "error",
+          "operation",
+          "engine_backend",
+          "engine_route",
+          "engine_status",
+          "engine_request",
+          "engine_result",
+          "engine_evidence",
+          "engine_capability_state",
+          "engine_expected",
+          "engine_answer",
+          "engine_compare_kind",
+          "engine_compare_detail",
+          "engine_failure_kind"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z][A-Z0-9_]*-[0-9]+$"
+          },
+          "domain": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "type": "string",
+            "minLength": 1
+          },
+          "difficulty": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "pass",
+              "FAIL",
+              "not supported",
+              "wrong engine answer",
+              "ERROR",
+              "TIMEOUT",
+              "INVALID_TEST",
+              "Crash",
+              "OOM"
+            ]
+          },
+          "elapsed_ms": {
+            "type": "number",
+            "minimum": 0
+          },
+          "oracle_ms": {
+            "type": "number",
+            "minimum": 0
+          },
+          "engine_ms": {
+            "type": "number",
+            "minimum": 0
+          },
+          "ipc_ms": {
+            "type": "number",
+            "minimum": 0
+          },
+          "output": {
+            "type": "string"
+          },
+          "error": {
+            "type": "string"
+          },
+          "operation": {
+            "type": "string"
+          },
+          "input": {
+            "type": "string"
+          },
+          "expected": {
+            "type": "string"
+          },
+          "validation_method": {
+            "type": "string"
+          },
+          "oracle_source": {
+            "type": "string"
+          },
+          "engine_backend": {
+            "type": "string",
+            "minLength": 1
+          },
+          "engine_route": {
+            "type": "string",
+            "minLength": 1
+          },
+          "engine_status": {
+            "type": "string"
+          },
+          "engine_request": {
+            "type": "string"
+          },
+          "engine_result": {
+            "type": "string"
+          },
+          "engine_evidence": {
+            "type": "string"
+          },
+          "engine_capability_state": {
+            "type": "string"
+          },
+          "engine_expected": {
+            "type": "string"
+          },
+          "engine_answer": {
+            "type": "string"
+          },
+          "engine_compare_kind": {
+            "type": "string"
+          },
+          "engine_compare_detail": {
+            "type": "string"
+          },
+          "engine_failure_kind": {
+            "type": "string",
+            "enum": [
+              "",
+              "answer_mismatch",
+              "incomplete_answer",
+              "wrong_numeric_value",
+              "wrong_symbolic_expression",
+              "malformed_response",
+              "engine_runtime_error",
+              "request_rejected_on_supported_capability",
+              "timeout",
+              "engine_crash",
+              "oom"
+            ]
+          }
+        }
+      }
+    },
+    "generated_at": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "profile": {
+      "type": "string"
+    },
+    "cost_class": {
+      "type": "string"
+    },
+    "oracle_mode": {
+      "type": "string"
+    },
+    "oracle_cache": {
+      "type": "string"
+    },
+    "supported": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "unsupported": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "skipped": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "coverage_percent": {
+      "type": "number",
+      "minimum": 0
+    },
+    "accuracy_on_supported_percent": {
+      "type": "number",
+      "minimum": 0
+    },
+    "coverage": {
+      "type": "number",
+      "minimum": 0
+    },
+    "accuracy_on_supported": {
+      "type": "number",
+      "minimum": 0
+    },
+    "hard_failures": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "peak_rss_kb": {
+      "type": "number",
+      "minimum": 0
+    },
+    "timing": {
+      "type": "object",
+      "properties": {
+        "total_elapsed_ms": {
+          "type": "number",
+          "minimum": 0
+        },
+        "mean_ms": {
+          "type": "number",
+          "minimum": 0
+        },
+        "median_ms": {
+          "type": "number",
+          "minimum": 0
+        },
+        "p50_ms": {
+          "type": "number",
+          "minimum": 0
+        },
+        "p95_ms": {
+          "type": "number",
+          "minimum": 0
+        },
+        "p99_ms": {
+          "type": "number",
+          "minimum": 0
+        },
+        "mad_ms": {
+          "type": "number",
+          "minimum": 0
+        },
+        "iqr_ms": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "environment": {
+      "type": "object",
+      "properties": {
+        "cwd": {
+          "type": "string"
+        },
+        "peak_rss_kb": {
+          "type": "number",
+          "minimum": 0
+        },
+        "keep_pass_payloads": {
+          "type": "boolean"
+        }
+      }
+    },
+    "backends": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "domains": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "domain": {
+            "type": "string"
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "supported": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "unsupported": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "skipped": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "coverage_percent": {
+            "type": "number",
+            "minimum": 0
+          },
+          "accuracy_on_supported_percent": {
+            "type": "number",
+            "minimum": 0
+          },
+          "median_ms": {
+            "type": "number",
+            "minimum": 0
+          },
+          "mean_ms": {
+            "type": "number",
+            "minimum": 0
+          },
+          "p50_ms": {
+            "type": "number",
+            "minimum": 0
+          },
+          "p95_ms": {
+            "type": "number",
+            "minimum": 0
+          },
+          "p99_ms": {
+            "type": "number",
+            "minimum": 0
+          },
+          "status": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "domain": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "supported": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "unsupported": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "skipped": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "coverage_percent": {
+            "type": "number",
+            "minimum": 0
+          },
+          "accuracy_on_supported_percent": {
+            "type": "number",
+            "minimum": 0
+          },
+          "median_ms": {
+            "type": "number",
+            "minimum": 0
+          },
+          "mean_ms": {
+            "type": "number",
+            "minimum": 0
+          },
+          "p50_ms": {
+            "type": "number",
+            "minimum": 0
+          },
+          "p95_ms": {
+            "type": "number",
+            "minimum": 0
+          },
+          "p99_ms": {
+            "type": "number",
+            "minimum": 0
+          },
+          "status": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

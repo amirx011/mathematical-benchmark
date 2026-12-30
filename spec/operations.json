@@ -1,0 +1,462 @@
+{
+  "license": "GPL-3.0-or-later",
+  "spec_version": 1,
+  "operations": {
+    "engine.info": {
+      "description": "Adapter handshake returning engine identity, version, and protocol metadata.",
+      "profile": "core"
+    },
+    "calc.evaluate": {
+      "description": "Symbolic/numeric evaluation, simplification, solving or integration driven by params.expression and optional params.action.",
+      "profile": "core"
+    },
+    "calc.solve_complex": {
+      "description": "Solve a polynomial equation over the complex numbers.",
+      "profile": "core"
+    },
+    "calc.solve_system": {
+      "description": "Solve a polynomial or linear system, emitting structured solution rows.",
+      "profile": "core"
+    },
+    "calc.expand": {
+      "description": "Expand a symbolic expression into an equivalent polynomial or sum form.",
+      "profile": "core"
+    },
+    "calc.factor": {
+      "description": "Factor a polynomial expression over the rationals.",
+      "profile": "core"
+    },
+    "calc.simplify": {
+      "description": "Simplify a symbolic expression using canonical algebraic identities.",
+      "profile": "core"
+    },
+    "calc.limit": {
+      "description": "Compute a one- or two-sided symbolic limit.",
+      "profile": "core"
+    },
+    "calc.series_test": {
+      "description": "Test convergence of an unbounded series.",
+      "profile": "core"
+    },
+    "calc.sum": {
+      "description": "Evaluate a finite or unbounded symbolic sum.",
+      "profile": "core"
+    },
+    "calc.taylor": {
+      "description": "Compute a Taylor or Maclaurin coefficient expansion.",
+      "profile": "core"
+    },
+    "calc.complex_cholesky": {
+      "description": "Compute a complex Hermitian positive-definite Cholesky factorization.",
+      "profile": "core"
+    },
+    "calc.qconj": {
+      "description": "Quaternion conjugate.",
+      "profile": "core"
+    },
+    "linalg.solve": {
+      "description": "Solve a linear system A x = b.",
+      "profile": "core"
+    },
+    "linalg.det": {
+      "description": "Determinant of a square matrix.",
+      "profile": "core"
+    },
+    "linalg.inverse": {
+      "description": "Matrix inverse.",
+      "profile": "core"
+    },
+    "linalg.trace": {
+      "description": "Matrix trace.",
+      "profile": "core"
+    },
+    "linalg.rank": {
+      "description": "Matrix rank.",
+      "profile": "core"
+    },
+    "linalg.rref": {
+      "description": "Reduced row echelon form.",
+      "profile": "core"
+    },
+    "linalg.lu": {
+      "description": "LU decomposition.",
+      "profile": "core"
+    },
+    "linalg.qr": {
+      "description": "QR decomposition.",
+      "profile": "core"
+    },
+    "linalg.svd": {
+      "description": "Singular value decomposition.",
+      "profile": "core"
+    },
+    "linalg.power": {
+      "description": "Matrix power.",
+      "profile": "core"
+    },
+    "linalg.norm": {
+      "description": "Matrix or vector norm.",
+      "profile": "core"
+    },
+    "linalg.numeric_norm": {
+      "description": "Numeric matrix or vector norm.",
+      "profile": "core"
+    },
+    "linalg.matrix_multiply": {
+      "description": "Matrix multiplication.",
+      "profile": "core"
+    },
+    "linalg.tensor_ops": {
+      "description": "Hadamard, Kronecker and tensor operations.",
+      "profile": "extended"
+    },
+    "linalg.diagonalize": {
+      "description": "Matrix diagonalization.",
+      "profile": "core"
+    },
+    "linalg.jordan": {
+      "description": "Jordan canonical form.",
+      "profile": "extended"
+    },
+    "linalg.eigen_transforms": {
+      "description": "Eigenvalue and eigenvector transforms.",
+      "profile": "core"
+    },
+    "linalg.generalized_eigen": {
+      "description": "Generalized eigenvalue problem.",
+      "profile": "core"
+    },
+    "linalg.gershgorin": {
+      "description": "Gershgorin disc bounds.",
+      "profile": "extended"
+    },
+    "linalg.markov": {
+      "description": "Markov chain / stochastic matrix analysis.",
+      "profile": "extended"
+    },
+    "linalg.orthogonal": {
+      "description": "Orthogonalization and orthogonal matrices.",
+      "profile": "extended"
+    },
+    "linalg.positive_definite": {
+      "description": "Positive-definite matrix checks and factorizations.",
+      "profile": "core"
+    },
+    "linalg.least_squares": {
+      "description": "Least-squares solution.",
+      "profile": "core"
+    },
+    "linalg.low_rank": {
+      "description": "Low-rank approximation.",
+      "profile": "extended"
+    },
+    "linalg.projection": {
+      "description": "Orthogonal projection.",
+      "profile": "core"
+    },
+    "linalg.sparse_solve": {
+      "description": "Sparse linear solve.",
+      "profile": "core"
+    },
+    "linalg.structured": {
+      "description": "Structured matrix operations.",
+      "profile": "extended"
+    },
+    "linalg.matrix_equations": {
+      "description": "Matrix equation solving.",
+      "profile": "extended"
+    },
+    "linalg.matrix_functions": {
+      "description": "Matrix functions.",
+      "profile": "extended"
+    },
+    "linalg.matrix_calculus": {
+      "description": "Matrix calculus derivatives.",
+      "profile": "extended"
+    },
+    "linalg.complex_hermitian": {
+      "description": "Complex Hermitian matrix operations.",
+      "profile": "extended"
+    },
+    "linalg.graph": {
+      "description": "Graph Laplacian and spectral graph operations.",
+      "profile": "extended"
+    },
+    "linalg.perturbation": {
+      "description": "Perturbation estimates.",
+      "profile": "extended"
+    },
+    "linalg.numeric_eigen": {
+      "description": "Numeric eigenvalue computation.",
+      "profile": "core"
+    },
+    "linalg.schur_polar": {
+      "description": "Schur decomposition and polar decomposition.",
+      "profile": "extended"
+    },
+    "geom.point_distance": {
+      "description": "Euclidean distance and midpoint between two planar points.",
+      "profile": "core"
+    },
+    "geom.section_point": {
+      "description": "Point dividing a segment in a given ratio, with its midpoint.",
+      "profile": "core"
+    },
+    "geom.betweenness": {
+      "description": "Betweenness and distances for three collinear points.",
+      "profile": "core"
+    },
+    "geom.point_line_projection": {
+      "description": "Projection, reflection and distance of a point relative to a line through two points.",
+      "profile": "core"
+    },
+    "geom.line_intersection": {
+      "description": "Intersection of two non-parallel planar lines given in general form.",
+      "profile": "core"
+    },
+    "geom.line_pair_relation": {
+      "description": "Angle and parallelism relation for a pair of planar lines.",
+      "profile": "core"
+    },
+    "geom.parallel_line_distance": {
+      "description": "Distance between two parallel planar lines.",
+      "profile": "core"
+    },
+    "geom.point_segment_distance": {
+      "description": "Closest point and distance from a point to a segment.",
+      "profile": "core"
+    },
+    "geom.segment_intersection": {
+      "description": "Intersection point and crossing predicate for two segments.",
+      "profile": "core"
+    },
+    "geom.circle_line_intersection": {
+      "description": "Intersection chord and center-line distance for a circle and a line.",
+      "profile": "core"
+    },
+    "geom.circle_intersection": {
+      "description": "Intersection points of two circles.",
+      "profile": "core"
+    },
+    "geom.circumcenter": {
+      "description": "Circumcenter and radius of a triangle given by three points.",
+      "profile": "core"
+    },
+    "geom.incenter": {
+      "description": "Incenter and inradius of a triangle given by three points.",
+      "profile": "core"
+    },
+    "geom.orthocenter": {
+      "description": "Orthocenter of a triangle given by three points.",
+      "profile": "core"
+    },
+    "geom.euler_line": {
+      "description": "Centroid, circumcenter and orthocenter of a triangle.",
+      "profile": "core"
+    },
+    "geom.triangle_solve": {
+      "description": "Solve a triangle from side lengths, returning angles, area and perimeter.",
+      "profile": "core"
+    },
+    "geom.polygon_metrics": {
+      "description": "Polygon area, perimeter, centroid, convexity and optional point location.",
+      "profile": "core"
+    },
+    "geom.point_polygon_distance": {
+      "description": "Point location and distance to a polygon boundary.",
+      "profile": "core"
+    },
+    "geom.polygon_intersection": {
+      "description": "Area, perimeter and overlap metrics for two polygons.",
+      "profile": "core"
+    },
+    "geom.polygon_union": {
+      "description": "Area metrics for the union of two polygons.",
+      "profile": "core"
+    },
+    "geom.convex_hull": {
+      "description": "Convex hull area and perimeter of a planar point set.",
+      "profile": "core"
+    },
+    "geom.bounding_box": {
+      "description": "Axis-aligned bounding box of a planar point set.",
+      "profile": "core"
+    },
+    "geom.polyline_turning": {
+      "description": "Total turning angle of a closed or open polyline.",
+      "profile": "core"
+    },
+    "geom.tetrahedron_metrics": {
+      "description": "Volume and face areas of a tetrahedron given by four 3D vertices.",
+      "profile": "core"
+    },
+    "geom.vectors_3d": {
+      "description": "3D vector dot product, cross product, angle and projection.",
+      "profile": "core"
+    },
+    "geom.line_plane_3d": {
+      "description": "3D line and plane geometry, intersections and distances.",
+      "profile": "core"
+    },
+    "geom.transform_2d": {
+      "description": "2D affine transforms.",
+      "profile": "core"
+    },
+    "geom.transform_3d": {
+      "description": "3D rigid/affine transforms.",
+      "profile": "core"
+    },
+    "geom.complex_plane": {
+      "description": "Complex-plane geometry.",
+      "profile": "extended"
+    },
+    "geom.arc_reparam": {
+      "description": "Arc-length reparameterization.",
+      "profile": "extended"
+    },
+    "geom.curve_2d_diff": {
+      "description": "2D curve differential geometry.",
+      "profile": "extended"
+    },
+    "geom.bezier_spline": {
+      "description": "Bezier and spline curves.",
+      "profile": "extended"
+    },
+    "geom.frenet_3d": {
+      "description": "3D Frenet frame and curvature.",
+      "profile": "extended"
+    },
+    "geom.conic_properties": {
+      "description": "Conic properties.",
+      "profile": "extended"
+    },
+    "geom.sphere_3d": {
+      "description": "Sphere geometry.",
+      "profile": "core"
+    },
+    "geom.surface_curvature": {
+      "description": "Surface curvature.",
+      "profile": "extended"
+    },
+    "geom.resultant_elim": {
+      "description": "Resultant and elimination geometry.",
+      "profile": "extended"
+    },
+    "ode.solve": {
+      "description": "Direct symbolic ODE solve from canonical text input.",
+      "profile": "core"
+    },
+    "ode.ivp": {
+      "description": "Solve an explicit initial-value ODE problem and return its symbolic solution.",
+      "profile": "core"
+    },
+    "ode.numeric": {
+      "description": "Numeric ODE IVP integration over an interval.",
+      "profile": "core"
+    },
+    "ode.numeric_system": {
+      "description": "Numeric ODE system integration.",
+      "profile": "core"
+    },
+    "ode.stiff": {
+      "description": "Stiff ODE integration.",
+      "profile": "extended"
+    },
+    "ode.series_solution": {
+      "description": "Power-series solution of a linear ODE.",
+      "profile": "extended"
+    },
+    "ode.nonlinear_pendulum": {
+      "description": "Nonlinear pendulum ODE.",
+      "profile": "extended"
+    },
+    "ode.predator_prey": {
+      "description": "Predator-prey ODE system.",
+      "profile": "extended"
+    },
+    "ode.bvp_symbolic": {
+      "description": "Symbolic boundary-value problem.",
+      "profile": "extended"
+    },
+    "ode.bvp_nonhomogeneous": {
+      "description": "Nonhomogeneous boundary-value problem.",
+      "profile": "extended"
+    },
+    "ode.sturm_liouville": {
+      "description": "Sturm-Liouville eigenproblem.",
+      "profile": "extended"
+    },
+    "ode.numerical_convergence": {
+      "description": "Numerical convergence study for an ODE integrator.",
+      "profile": "core"
+    },
+    "ode.complex": {
+      "description": "Complex ODE methods.",
+      "profile": "extended"
+    },
+    "ode.dde": {
+      "description": "Delay differential equations.",
+      "profile": "extended"
+    },
+    "pde.solve": {
+      "description": "Solve an explicit partial differential equation with boundary and initial data.",
+      "profile": "extended"
+    },
+    "discrete.gcd": {
+      "description": "GCD, Fibonacci GCD, primality and integer roots.",
+      "profile": "core"
+    },
+    "discrete.modinv": {
+      "description": "Modular inverse and modular arithmetic.",
+      "profile": "core"
+    },
+    "discrete.crt": {
+      "description": "Chinese remainder theorem solution.",
+      "profile": "core"
+    },
+    "discrete.isprime": {
+      "description": "Primality tests and Fermat/Wilson identities.",
+      "profile": "core"
+    },
+    "discrete.combinations": {
+      "description": "Binomial and multinomial coefficients.",
+      "profile": "core"
+    },
+    "discrete.catalan": {
+      "description": "Catalan numbers.",
+      "profile": "extended"
+    },
+    "discrete.stirling": {
+      "description": "Stirling numbers.",
+      "profile": "extended"
+    },
+    "discrete.recurrence": {
+      "description": "Linear recurrence sequences.",
+      "profile": "extended"
+    },
+    "discrete.finite_field": {
+      "description": "Finite-field arithmetic, polynomial factorization and primitive roots.",
+      "profile": "core"
+    },
+    "opt.convex_2d": {
+      "description": "2D convex optimization.",
+      "profile": "extended"
+    },
+    "opt.kkt_qp": {
+      "description": "KKT quadratic programming.",
+      "profile": "extended"
+    },
+    "opt.rayleigh": {
+      "description": "Rayleigh quotient optimization.",
+      "profile": "extended"
+    },
+    "analysis.complex": {
+      "description": "Complex analysis topics.",
+      "profile": "extended"
+    },
+    "ineq.verify": {
+      "description": "Inequality verification.",
+      "profile": "core"
+    }
+  }
+}

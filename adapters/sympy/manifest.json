@@ -1,0 +1,1351 @@
+{
+  "schema_version": "2",
+  "engine": "sympy",
+  "rules": [
+    {
+      "capability": "A1.1_linear_equations",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A1.2_quadratic_equations",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate, calc.solve_complex"
+    },
+    {
+      "capability": "A1.3_polynomial_equations",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 25 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A1.4_rational_equations",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A1.5_radical_equations",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A1.6_absolute_value_equations",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A1.7_polynomial_inequalities",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A1.8_systems_of_equations",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A2.1_cubic_equations",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate, calc.solve_complex"
+    },
+    {
+      "capability": "A2.2_quartic_equations",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate, calc.solve_complex"
+    },
+    {
+      "capability": "A2.3_higher_degree_polynomials",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A2.4_repeated_roots_multiplicity",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 25 tests for: calc.factor"
+    },
+    {
+      "capability": "A2.5_polynomial_factorization",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.factor"
+    },
+    {
+      "capability": "A2.6_complex_roots",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.solve_complex"
+    },
+    {
+      "capability": "A3.1_complex_arithmetic",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A3.2_complex_polynomial_equations",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: calc.solve_complex"
+    },
+    {
+      "capability": "A3.3_conjugate_polar_modulus",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A3.4_roots_of_unity",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A3.5_complex_exp_log_euler",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 25 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A4.1_exponential_equations",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A4.2_logarithmic_equations",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A4.3_trigonometric_equations",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A4.4_inverse_trigonometric",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A4.5_hyperbolic_equations",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A4.6_mixed_transcendental",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A5.1_polynomial_integration",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A5.2_integration_by_parts",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A5.3_rational_partial_fractions",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A5.4_trigonometric_integration",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A5.5_exponential_logarithmic_integrals",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A5.6_radical_integrals",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A5.7_inverse_trigonometric_integrals",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A5.8_definite_improper_integrals",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A6.1_polynomial_higher_derivatives",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A6.2_product_rule",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A6.3_quotient_rule",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A6.4_chain_rule",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A6.5_trig_derivatives",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A6.6_exponential_logarithmic_derivatives",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A6.7_parametric_implicit_differentiation",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: calc.evaluate"
+    },
+    {
+      "capability": "A7.1_polynomial_expansion",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.expand"
+    },
+    {
+      "capability": "A7.2_factorization",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.factor"
+    },
+    {
+      "capability": "A7.3_rational_simplification",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.simplify"
+    },
+    {
+      "capability": "A7.4_radical_simplification",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: calc.simplify"
+    },
+    {
+      "capability": "A7.5_trigonometric_identities",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.simplify"
+    },
+    {
+      "capability": "A7.6_log_complex_equivalence",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: calc.simplify"
+    },
+    {
+      "capability": "A8.1_finite_limits",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: calc.limit"
+    },
+    {
+      "capability": "A8.2_unbounded_limits",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: calc.limit"
+    },
+    {
+      "capability": "A8.3_one_sided_limits",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: calc.limit"
+    },
+    {
+      "capability": "A8.4_indeterminate_lhopital",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: calc.limit"
+    },
+    {
+      "capability": "A8.5_taylor_maclaurin_series",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: calc.taylor"
+    },
+    {
+      "capability": "A8.6_convergence_divergence",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 12 tests for: calc.sum"
+    },
+    {
+      "capability": "A8.6_convergence_divergence#divergent_geometric",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 4 tests for: calc.series_test"
+    },
+    {
+      "capability": "A8.6_convergence_divergence#divergent_p_series",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 4 tests for: calc.series_test"
+    },
+    {
+      "capability": "B1.1_separable_equations",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B1.2_first_order_linear",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B1.3_homogeneous_equations",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B1.4_exact_equations",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B1.5_integrating_factor",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B1.6_bernoulli_equations",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B1.7_initial_value_problems",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B2.1_distinct_real_roots",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B2.2_repeated_root",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B2.3_complex_roots",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B2.4_polynomial_rhs",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B2.5_nonhomogeneous_exp_trig",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B2.6_euler_cauchy",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B2.7_boundary_value_problems",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.bvp_symbolic"
+    },
+    {
+      "capability": "B3.1_third_order_constant_coefficients",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B3.2_fourth_order_constant_coefficients",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B3.3_reduction_of_order",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B3.4_systems_of_odes",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B3.5_coupled_systems_conversion",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B4.1_stiff_scalar_relaxation",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.stiff"
+    },
+    {
+      "capability": "B4.2_stiff_linear_systems",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B4.3_stiff_nonlinear_tracking",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.stiff"
+    },
+    {
+      "capability": "B4.4_implicit_method_stability",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.stiff"
+    },
+    {
+      "capability": "B4.5_boundary_layers",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.bvp_symbolic"
+    },
+    {
+      "capability": "B5.1_nonlinear_autonomous",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B5.2_riccati_equations",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B5.3_nonlinear_second_order",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B5.4_pendulum_energy",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.nonlinear_pendulum"
+    },
+    {
+      "capability": "B5.5_lotka_volterra",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.predator_prey"
+    },
+    {
+      "capability": "B6.1_convergence_orders",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.numerical_convergence"
+    },
+    {
+      "capability": "B6.2_adaptive_rk45_dopri5",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.numeric"
+    },
+    {
+      "capability": "B6.3_adaptive_error_control",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.numeric"
+    },
+    {
+      "capability": "B6.4_gsl_odeiv2_crosscheck",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.numeric"
+    },
+    {
+      "capability": "B6.5_symplectic_integrator",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.numeric"
+    },
+    {
+      "capability": "B7.1_radioactive_decay_newton_cooling",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.ivp"
+    },
+    {
+      "capability": "B7.2_population_growth",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.ivp, ode.numeric"
+    },
+    {
+      "capability": "B7.3_spring_damper",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.ivp"
+    },
+    {
+      "capability": "B7.4_rlc_circuit",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.ivp"
+    },
+    {
+      "capability": "B7.5_mixing_tank",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.ivp"
+    },
+    {
+      "capability": "B7.6_series_solution",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.series_solution"
+    },
+    {
+      "capability": "BoostGeometry.Advanced",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: geom.convex_hull, geom.point_polygon_distance, geom.polygon_intersection, geom.polygon_metrics"
+    },
+    {
+      "capability": "C1.1_distance_midpoint",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.point_distance"
+    },
+    {
+      "capability": "C1.2_section_formula",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.section_point"
+    },
+    {
+      "capability": "C1.3_triangle_area",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.polygon_metrics"
+    },
+    {
+      "capability": "C1.4_triangle_angles",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.triangle_solve"
+    },
+    {
+      "capability": "C1.5_betweenness",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.betweenness"
+    },
+    {
+      "capability": "C1.6_projection_reflection",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.point_line_projection"
+    },
+    {
+      "capability": "C1.7_vector_angle",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.vectors_3d"
+    },
+    {
+      "capability": "C1.8_regular_polygon_circle",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.polygon_metrics"
+    },
+    {
+      "capability": "C2.10_point_segment_distance",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.point_segment_distance"
+    },
+    {
+      "capability": "C2.11_parallel_line_distance",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.parallel_line_distance"
+    },
+    {
+      "capability": "C2.1_line_through_points",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.point_line_projection"
+    },
+    {
+      "capability": "C2.2_line_intersection",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.line_intersection"
+    },
+    {
+      "capability": "C2.3_parallel_perpendicular",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.line_pair_relation"
+    },
+    {
+      "capability": "C2.4_point_line_distance",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.point_line_projection"
+    },
+    {
+      "capability": "C2.5_circle_through_three_points",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.circumcenter"
+    },
+    {
+      "capability": "C2.6_line_circle_intersection",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.circle_line_intersection"
+    },
+    {
+      "capability": "C2.7_two_circle_intersection",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.circle_intersection"
+    },
+    {
+      "capability": "C2.8_chord_length",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.circle_line_intersection"
+    },
+    {
+      "capability": "C2.9_reflection_across_line",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.point_line_projection"
+    },
+    {
+      "capability": "C3.1_circumcenter_law_of_sines",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.circumcenter"
+    },
+    {
+      "capability": "C3.2_incenter_inradius",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.incenter"
+    },
+    {
+      "capability": "C3.3_orthocenter",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.orthocenter"
+    },
+    {
+      "capability": "C3.4_centroid_euler_line",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.euler_line"
+    },
+    {
+      "capability": "C3.5_law_of_cosines",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.triangle_solve"
+    },
+    {
+      "capability": "C3.6_triangle_classification",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.triangle_solve"
+    },
+    {
+      "capability": "C3.7_area_height_triangle_inequality",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.triangle_solve"
+    },
+    {
+      "capability": "C4.1_polygon_area_perimeter",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.polygon_metrics"
+    },
+    {
+      "capability": "C4.2_convex_hull",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.convex_hull"
+    },
+    {
+      "capability": "C4.3_point_in_polygon",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.polygon_metrics"
+    },
+    {
+      "capability": "C4.4_regular_polygon_metrics",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.polygon_metrics"
+    },
+    {
+      "capability": "C4.5_polygon_centroid",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.polygon_metrics"
+    },
+    {
+      "capability": "C4.6_polygon_transform_invariants",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.polygon_metrics"
+    },
+    {
+      "capability": "C5.1_ellipse_geometry",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.conic_properties"
+    },
+    {
+      "capability": "C5.2_parabola_focus_directrix",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.conic_properties"
+    },
+    {
+      "capability": "C5.3_hyperbola_geometry",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.conic_properties"
+    },
+    {
+      "capability": "C5.4_affine_transform_composition",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.transform_2d"
+    },
+    {
+      "capability": "C5.5_affine_area_scaling",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.transform_2d"
+    },
+    {
+      "capability": "C5.6_3d_vector_identities",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.vectors_3d"
+    },
+    {
+      "capability": "C5.7_line_plane_intersection",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.line_plane_3d"
+    },
+    {
+      "capability": "C5.8_sphere_plane_cut",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.sphere_3d"
+    },
+    {
+      "capability": "C5.9_arc_length_integral",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.arc_reparam"
+    },
+    {
+      "capability": "C6.1_polygon_intersection",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.polygon_intersection"
+    },
+    {
+      "capability": "C6.2_point_polygon_distance",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.polygon_metrics"
+    },
+    {
+      "capability": "C6.3_segment_intersection",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.segment_intersection"
+    },
+    {
+      "capability": "C6.4_polygon_union",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.polygon_union"
+    },
+    {
+      "capability": "C6.5_3d_triangle_tetrahedron",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.tetrahedron_metrics"
+    },
+    {
+      "capability": "C6.6_bounding_box_envelope",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.polygon_metrics"
+    },
+    {
+      "capability": "C7.1_bezier_curve",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.bezier_spline"
+    },
+    {
+      "capability": "C7.2_curvature_torsion",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.curve_2d_diff, geom.frenet_3d"
+    },
+    {
+      "capability": "C7.3_polyline_turning",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: geom.polygon_metrics"
+    },
+    {
+      "capability": "Combinatorics.Binomial",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: discrete.combinations"
+    },
+    {
+      "capability": "Combinatorics.Stirling",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: discrete.stirling"
+    },
+    {
+      "capability": "ComplexAlgebra.DeMoivre",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: calc.expand"
+    },
+    {
+      "capability": "ComplexAlgebra.Polynomials",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 25 tests for: calc.solve_complex"
+    },
+    {
+      "capability": "ComplexAlgebra.Series",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 6 tests for: calc.sum"
+    },
+    {
+      "capability": "ComplexAnalysis.CauchyIntegral",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: analysis.complex"
+    },
+    {
+      "capability": "ComplexAnalysis.Derivatives",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: analysis.complex"
+    },
+    {
+      "capability": "ComplexAnalysis.Harmonic",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: analysis.complex"
+    },
+    {
+      "capability": "ComplexAnalysis.Residue",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: analysis.complex"
+    },
+    {
+      "capability": "ComplexAnalysis.Transcendental",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: analysis.complex"
+    },
+    {
+      "capability": "ComplexGeometry.ConformalAngle",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.complex_plane"
+    },
+    {
+      "capability": "ComplexGeometry.Inversion",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.complex_plane"
+    },
+    {
+      "capability": "ComplexGeometry.Mobius",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.complex_plane"
+    },
+    {
+      "capability": "ComplexGeometry.RootsOfUnity",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.complex_plane"
+    },
+    {
+      "capability": "ComplexGeometry.Stereographic",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.complex_plane"
+    },
+    {
+      "capability": "ComplexLinearAlgebra.Decompositions",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 30 tests for: calc.complex_cholesky, linalg.generalized_eigen, linalg.low_rank, linalg.lu, linalg.qr, linalg.schur_polar"
+    },
+    {
+      "capability": "ComplexLinearAlgebra.Decompositions#complex_svd",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: linalg.svd"
+    },
+    {
+      "capability": "ComplexLinearAlgebra.HermitianUnitaryNormal",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 25 tests for: linalg.complex_hermitian"
+    },
+    {
+      "capability": "ComplexLinearAlgebra.LinearSystems",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 25 tests for: linalg.solve"
+    },
+    {
+      "capability": "ComplexLinearAlgebra.MatrixFunctions",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 16 tests for: linalg.matrix_functions"
+    },
+    {
+      "capability": "ComplexLinearAlgebra.MatrixFunctions#integer_power",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 4 tests for: linalg.power"
+    },
+    {
+      "capability": "D1.1_matrix_multiplication",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: linalg.matrix_multiply"
+    },
+    {
+      "capability": "D1.2_determinant_properties",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: linalg.det"
+    },
+    {
+      "capability": "D1.3_inverse_identities",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: linalg.inverse"
+    },
+    {
+      "capability": "D1.4_rank_nullity",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: linalg.rank"
+    },
+    {
+      "capability": "D1.5_trace_identities",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: linalg.trace"
+    },
+    {
+      "capability": "D1.6_matrix_powers_cayley_hamilton",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.power"
+    },
+    {
+      "capability": "D1.7_block_schur_complement",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: linalg.schur_polar"
+    },
+    {
+      "capability": "D1.8_complex_adjoint_identities",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: linalg.complex_hermitian"
+    },
+    {
+      "capability": "D2.1_square_linear_system",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.solve"
+    },
+    {
+      "capability": "D2.2_least_squares",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: linalg.least_squares"
+    },
+    {
+      "capability": "D2.3_underdetermined_min_norm",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: linalg.svd"
+    },
+    {
+      "capability": "D2.4_singular_system_consistency",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: linalg.rref"
+    },
+    {
+      "capability": "D2.5_tridiagonal_systems",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: linalg.solve"
+    },
+    {
+      "capability": "D2.6_cholesky_spd_systems",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: linalg.positive_definite"
+    },
+    {
+      "capability": "D2.7_lu_factorization",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: linalg.lu"
+    },
+    {
+      "capability": "D3.1_symmetric_eigen",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: linalg.diagonalize"
+    },
+    {
+      "capability": "D3.2_general_eigen",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: linalg.numeric_eigen"
+    },
+    {
+      "capability": "D3.3_eigenvalue_transforms",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: linalg.eigen_transforms"
+    },
+    {
+      "capability": "D3.4_spectral_functional_calculus",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: linalg.matrix_functions"
+    },
+    {
+      "capability": "D3.5_gershgorin_disks",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.gershgorin"
+    },
+    {
+      "capability": "D3.6_complex_hermitian",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.complex_hermitian"
+    },
+    {
+      "capability": "D3.7_generalized_symmetric_eigen",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: linalg.generalized_eigen"
+    },
+    {
+      "capability": "D4.1_svd_reconstruction",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.svd"
+    },
+    {
+      "capability": "D4.2_moore_penrose_pseudoinverse",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: linalg.svd"
+    },
+    {
+      "capability": "D4.3_numerical_rank_svd",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.svd"
+    },
+    {
+      "capability": "D4.4_low_rank_approximation",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: linalg.low_rank"
+    },
+    {
+      "capability": "D4.5_qr_decomposition",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: linalg.qr"
+    },
+    {
+      "capability": "D4.6_polar_decomposition",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: linalg.schur_polar"
+    },
+    {
+      "capability": "D4.7_matrix_norms",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 25 tests for: linalg.norm"
+    },
+    {
+      "capability": "D5.1_vector_norm_equivalence",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.numeric_norm"
+    },
+    {
+      "capability": "D5.2_condition_numbers",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 25 tests for: linalg.numeric_norm"
+    },
+    {
+      "capability": "D5.3_conjugate_gradient_sparse",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.sparse_solve"
+    },
+    {
+      "capability": "D5.4_backward_error_perturbation",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 25 tests for: linalg.perturbation"
+    },
+    {
+      "capability": "D6.1_gmp_rational_arithmetic",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 25 tests for: linalg.det"
+    },
+    {
+      "capability": "D6.2_exact_determinant",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 25 tests for: linalg.det"
+    },
+    {
+      "capability": "D6.3_exact_linear_system",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.solve"
+    },
+    {
+      "capability": "D6.4_gmp_number_theory",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: discrete.gcd"
+    },
+    {
+      "capability": "D6.5_mpfr_high_precision_det",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.det"
+    },
+    {
+      "capability": "D6.6_mpfr_inverse_and_conditioning",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.inverse"
+    },
+    {
+      "capability": "D7.1_matrix_exponential",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 25 tests for: linalg.matrix_functions"
+    },
+    {
+      "capability": "D7.2_matrix_sqrt_log_power",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.matrix_functions"
+    },
+    {
+      "capability": "D7.3_diagonal_matrix_functions",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: linalg.matrix_functions"
+    },
+    {
+      "capability": "D7.4_kronecker_product",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.tensor_ops"
+    },
+    {
+      "capability": "D7.5_matrix_calculus_autodiff",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.matrix_calculus"
+    },
+    {
+      "capability": "D7.6_vandermonde_circulant",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.structured"
+    },
+    {
+      "capability": "D8.1_stochastic_markov",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: linalg.markov"
+    },
+    {
+      "capability": "D8.2_orthogonal_rotation",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: linalg.orthogonal"
+    },
+    {
+      "capability": "D8.3_projection_matrices",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: linalg.projection"
+    },
+    {
+      "capability": "D8.4_graph_laplacian_matrix_tree",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: linalg.graph"
+    },
+    {
+      "capability": "DifferentialGeometry.Frenet",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (7 of 7 tests unsatisfied) for: geom.frenet_3d"
+    },
+    {
+      "capability": "DifferentialGeometry.PlaneCurve",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (6 of 6 tests unsatisfied) for: geom.curve_2d_diff"
+    },
+    {
+      "capability": "DifferentialGeometry.SurfaceCurvature",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (7 of 7 tests unsatisfied) for: geom.surface_curvature"
+    },
+    {
+      "capability": "FiniteFields.CRT",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: discrete.crt"
+    },
+    {
+      "capability": "FiniteFields.FermatWilson",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: discrete.finite_field"
+    },
+    {
+      "capability": "FiniteFields.Multiplicative",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: discrete.finite_field"
+    },
+    {
+      "capability": "FiniteFields.Polynomials",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: discrete.finite_field"
+    },
+    {
+      "capability": "FiniteFields.QuadraticResidues",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: discrete.finite_field"
+    },
+    {
+      "capability": "Geometry3D.LineSphere",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.sphere_3d"
+    },
+    {
+      "capability": "Geometry3D.Lines",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.line_plane_3d"
+    },
+    {
+      "capability": "Geometry3D.PlaneFromPoints",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.line_plane_3d"
+    },
+    {
+      "capability": "Geometry3D.PlaneIntersection",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.line_plane_3d"
+    },
+    {
+      "capability": "Geometry3D.Planes",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.line_plane_3d"
+    },
+    {
+      "capability": "Geometry3D.QuaternionSO3",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.transform_3d"
+    },
+    {
+      "capability": "Geometry3D.QuaternionSlerp",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.transform_3d"
+    },
+    {
+      "capability": "Geometry3D.Rodrigues",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.transform_3d"
+    },
+    {
+      "capability": "Geometry3D.RotationBetweenVectors",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.transform_3d"
+    },
+    {
+      "capability": "Geometry3D.SkewLines",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.line_plane_3d"
+    },
+    {
+      "capability": "Geometry3D.SphereFromPoints",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.sphere_3d"
+    },
+    {
+      "capability": "Geometry3D.Tetrahedron",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.tetrahedron_metrics"
+    },
+    {
+      "capability": "Inequalities.Classical",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: ineq.verify"
+    },
+    {
+      "capability": "MatrixAnalysis.JordanDefective",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: linalg.jordan"
+    },
+    {
+      "capability": "MatrixEquations.SylvesterLyapunov",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.matrix_equations"
+    },
+    {
+      "capability": "MultivariateAlgebra.Identities",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 7 tests for: calc.expand"
+    },
+    {
+      "capability": "MultivariateAlgebra.QuadraticForms",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 7 tests for: calc.expand"
+    },
+    {
+      "capability": "MultivariateSystems.Elimination",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: calc.solve_system"
+    },
+    {
+      "capability": "MultivariateSystems.Resultant",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: geom.resultant_elim"
+    },
+    {
+      "capability": "MultivariateSystems.Triangular",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 10 tests for: calc.solve_system"
+    },
+    {
+      "capability": "NumberTheory.Combinatorics",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: discrete.combinations"
+    },
+    {
+      "capability": "NumberTheory.GMP",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 15 tests for: discrete.gcd, discrete.isprime, discrete.recurrence"
+    },
+    {
+      "capability": "NumberTheory.Modular",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: discrete.modinv"
+    },
+    {
+      "capability": "NumericalLinearAlgebra.SparseIterative",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.sparse_solve"
+    },
+    {
+      "capability": "ODEExt.ComplexForced",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: ode.complex"
+    },
+    {
+      "capability": "ODEExt.ComplexNonlinear",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: ode.complex"
+    },
+    {
+      "capability": "ODEExt.ComplexScalar",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: ode.complex"
+    },
+    {
+      "capability": "ODEExt.ComplexSystems",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.complex"
+    },
+    {
+      "capability": "ODEExt.Coupled3D",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (7 of 7 tests unsatisfied) for: ode.numeric_system"
+    },
+    {
+      "capability": "ODEExt.DelayDifferential",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.dde"
+    },
+    {
+      "capability": "ODEExt.EulerTop",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (6 of 6 tests unsatisfied) for: ode.numeric_system"
+    },
+    {
+      "capability": "ODEExt.Forced3D",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (7 of 7 tests unsatisfied) for: ode.numeric_system"
+    },
+    {
+      "capability": "ODEExt.HighDimensional",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.numeric_system"
+    },
+    {
+      "capability": "ODEExt.HighOrder",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "ODEExt.OscillatorChain",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.numeric_system"
+    },
+    {
+      "capability": "ODEExt.PDESeparation",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: pde.solve"
+    },
+    {
+      "capability": "ODEExt.SturmLiouville",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.bvp_nonhomogeneous, ode.sturm_liouville"
+    },
+    {
+      "capability": "Optimization.Convex2D",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: opt.convex_2d"
+    },
+    {
+      "capability": "Optimization.KKT",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: opt.kkt_qp"
+    },
+    {
+      "capability": "Optimization.Rayleigh",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: opt.rayleigh"
+    },
+    {
+      "capability": "Quaternions.Algebra",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: calc.qconj"
+    },
+    {
+      "capability": "Quaternions.Rotation",
+      "state": "NOT_EXPOSED",
+      "reason": "SymPy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: geom.transform_3d"
+    },
+    {
+      "capability": "Sequences.Catalan",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: discrete.catalan"
+    },
+    {
+      "capability": "Sequences.FibonacciPell",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: discrete.recurrence"
+    },
+    {
+      "capability": "Sequences.Sums",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 5 tests for: calc.sum"
+    },
+    {
+      "capability": "TensorAlgebra.HadamardKronecker",
+      "state": "SUPPORTED",
+      "reason": "SymPy adapter implements and passes all 20 tests for: linalg.tensor_ops"
+    }
+  ]
+}

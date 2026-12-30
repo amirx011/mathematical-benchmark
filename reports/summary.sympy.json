@@ -1,0 +1,4898 @@
+{
+  "accuracy_on_supported": 100.0,
+  "accuracy_on_supported_percent": 100.0,
+  "backends": {
+    "geom": 510,
+    "ineq": 10,
+    "ode": 975,
+    "pde": 25,
+    "sympy": 1980
+  },
+  "bridge_version": "sympy-adapter-ipc-2",
+  "categories": [
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A1.1_linear_equations",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 5.479426266666667,
+      "median_ms": 2.6344019999999997,
+      "p50_ms": 2.6344019999999997,
+      "p95_ms": 16.395991199999955,
+      "p99_ms": 40.629719039999976,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A1.2_quadratic_equations",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 1.939024,
+      "median_ms": 1.584258,
+      "p50_ms": 1.584258,
+      "p95_ms": 3.807376299999996,
+      "p99_ms": 5.977987259999998,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A1.3_polynomial_equations",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 3.9893856,
+      "median_ms": 3.893138,
+      "p50_ms": 3.893138,
+      "p95_ms": 7.2116734000000005,
+      "p99_ms": 7.489651839999999,
+      "skipped": 0,
+      "status": {
+        "pass": 25
+      },
+      "supported": 25,
+      "total": 25,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A1.4_rational_equations",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 10.87989695,
+      "median_ms": 5.211023,
+      "p50_ms": 5.211023,
+      "p95_ms": 14.024716950000078,
+      "p99_ms": 97.93320018999985,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A1.5_radical_equations",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 15.434001266666668,
+      "median_ms": 13.21274,
+      "p50_ms": 13.21274,
+      "p95_ms": 27.250846299999996,
+      "p99_ms": 29.27161806,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A1.6_absolute_value_equations",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 5.5964738,
+      "median_ms": 6.233574,
+      "p50_ms": 6.233574,
+      "p95_ms": 7.036631600000001,
+      "p99_ms": 7.06034872,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A1.7_polynomial_inequalities",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 37.665301533333334,
+      "median_ms": 39.708637,
+      "p50_ms": 39.708637,
+      "p95_ms": 62.2322122,
+      "p99_ms": 62.56461924,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A1.8_systems_of_equations",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 4.417315,
+      "median_ms": 3.9508300000000003,
+      "p50_ms": 3.9508300000000003,
+      "p95_ms": 6.8692994,
+      "p99_ms": 7.05995028,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A2.1_cubic_equations",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 2.1696524,
+      "median_ms": 2.124146,
+      "p50_ms": 2.124146,
+      "p95_ms": 2.7677251,
+      "p99_ms": 2.81606262,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A2.2_quartic_equations",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 3.2243042,
+      "median_ms": 3.365574,
+      "p50_ms": 3.365574,
+      "p95_ms": 4.147749699999999,
+      "p99_ms": 4.37281874,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A2.3_higher_degree_polynomials",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 7.856859266666667,
+      "median_ms": 7.361264,
+      "p50_ms": 7.361264,
+      "p95_ms": 11.0125675,
+      "p99_ms": 11.488995899999999,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A2.4_repeated_roots_multiplicity",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 3.65958116,
+      "median_ms": 3.7197590000000003,
+      "p50_ms": 3.7197590000000003,
+      "p95_ms": 4.921003799999999,
+      "p99_ms": 5.910821639999997,
+      "skipped": 0,
+      "status": {
+        "pass": 25
+      },
+      "supported": 25,
+      "total": 25,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A2.5_polynomial_factorization",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 4.5332006,
+      "median_ms": 4.580289,
+      "p50_ms": 4.580289,
+      "p95_ms": 5.871809999999999,
+      "p99_ms": 6.32723,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A2.6_complex_roots",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 1.7431310666666666,
+      "median_ms": 1.813339,
+      "p50_ms": 1.813339,
+      "p95_ms": 2.0679591999999993,
+      "p99_ms": 2.3344766399999997,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A3.1_complex_arithmetic",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 1.1649307333333334,
+      "median_ms": 1.251068,
+      "p50_ms": 1.251068,
+      "p95_ms": 1.3515628,
+      "p99_ms": 1.42952376,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A3.2_complex_polynomial_equations",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 3.6808823,
+      "median_ms": 3.875603,
+      "p50_ms": 3.875603,
+      "p95_ms": 5.14314305,
+      "p99_ms": 5.18906301,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A3.3_conjugate_polar_modulus",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 1.1405986666666668,
+      "median_ms": 1.327359,
+      "p50_ms": 1.327359,
+      "p95_ms": 2.1341327,
+      "p99_ms": 2.24588574,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A3.4_roots_of_unity",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 1.08170365,
+      "median_ms": 1.181295,
+      "p50_ms": 1.181295,
+      "p95_ms": 1.6146908,
+      "p99_ms": 1.6685565599999999,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A3.5_complex_exp_log_euler",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 1.13833072,
+      "median_ms": 1.10863,
+      "p50_ms": 1.10863,
+      "p95_ms": 1.29583,
+      "p99_ms": 1.32340248,
+      "skipped": 0,
+      "status": {
+        "pass": 25
+      },
+      "supported": 25,
+      "total": 25,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A4.1_exponential_equations",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 48.03632606666667,
+      "median_ms": 47.938204999999996,
+      "p50_ms": 47.938204999999996,
+      "p95_ms": 50.600239699999996,
+      "p99_ms": 50.836094339999995,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A4.2_logarithmic_equations",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 88.6819014,
+      "median_ms": 89.486942,
+      "p50_ms": 89.486942,
+      "p95_ms": 97.26661609999998,
+      "p99_ms": 101.89160961999998,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A4.3_trigonometric_equations",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 3.9871434666666667,
+      "median_ms": 3.294364,
+      "p50_ms": 3.294364,
+      "p95_ms": 7.140038299999992,
+      "p99_ms": 11.294438059999996,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A4.4_inverse_trigonometric",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 96.0887907,
+      "median_ms": 95.4252365,
+      "p50_ms": 95.4252365,
+      "p95_ms": 100.1208182,
+      "p99_ms": 101.14690604,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A4.5_hyperbolic_equations",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 41.0311322,
+      "median_ms": 34.609817,
+      "p50_ms": 34.609817,
+      "p95_ms": 56.55805410000001,
+      "p99_ms": 56.561636420000006,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A4.6_mixed_transcendental",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 3.173731,
+      "median_ms": 3.070468,
+      "p50_ms": 3.070468,
+      "p95_ms": 3.9377886999999996,
+      "p99_ms": 4.06779774,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A5.1_polynomial_integration",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 5.5780235000000005,
+      "median_ms": 3.3026115000000003,
+      "p50_ms": 3.3026115000000003,
+      "p95_ms": 18.079803299999977,
+      "p99_ms": 26.706211860000003,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A5.2_integration_by_parts",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 22.852078300000002,
+      "median_ms": 16.5947195,
+      "p50_ms": 16.5947195,
+      "p95_ms": 48.59460614999999,
+      "p99_ms": 53.096590830000004,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A5.3_rational_partial_fractions",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 18.9964656,
+      "median_ms": 20.489744,
+      "p50_ms": 20.489744,
+      "p95_ms": 28.5105357,
+      "p99_ms": 28.56175274,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A5.4_trigonometric_integration",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 11.6867688,
+      "median_ms": 5.252266,
+      "p50_ms": 5.252266,
+      "p95_ms": 34.91889879999991,
+      "p99_ms": 86.46742855999995,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A5.5_exponential_logarithmic_integrals",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 22.104871733333333,
+      "median_ms": 17.374933000000002,
+      "p50_ms": 17.374933000000002,
+      "p95_ms": 38.61223419999997,
+      "p99_ms": 54.46629003999998,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A5.6_radical_integrals",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 125.12541519999999,
+      "median_ms": 59.535697,
+      "p50_ms": 59.535697,
+      "p95_ms": 378.5910968999998,
+      "p99_ms": 435.17470098,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A5.7_inverse_trigonometric_integrals",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 28.523824,
+      "median_ms": 29.68456,
+      "p50_ms": 29.68456,
+      "p95_ms": 39.54808004999998,
+      "p99_ms": 44.68612641,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A5.8_definite_improper_integrals",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 7.9105115,
+      "median_ms": 5.6352969999999996,
+      "p50_ms": 5.6352969999999996,
+      "p95_ms": 20.95619989999998,
+      "p99_ms": 27.792318380000005,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A6.1_polynomial_higher_derivatives",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 3.2384231333333333,
+      "median_ms": 2.993845,
+      "p50_ms": 2.993845,
+      "p95_ms": 6.035964199999997,
+      "p99_ms": 7.495477639999999,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A6.2_product_rule",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 5.3594254,
+      "median_ms": 5.0486255,
+      "p50_ms": 5.0486255,
+      "p95_ms": 7.4031996499999995,
+      "p99_ms": 7.58218553,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A6.3_quotient_rule",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 11.928249300000001,
+      "median_ms": 11.7885485,
+      "p50_ms": 11.7885485,
+      "p95_ms": 12.6366784,
+      "p99_ms": 12.85510048,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A6.4_chain_rule",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 2.3512563,
+      "median_ms": 2.0609465,
+      "p50_ms": 2.0609465,
+      "p95_ms": 3.38250595,
+      "p99_ms": 3.38710999,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A6.5_trig_derivatives",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 4.1162312,
+      "median_ms": 3.78294,
+      "p50_ms": 3.78294,
+      "p95_ms": 7.287142649999998,
+      "p99_ms": 7.93223493,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A6.6_exponential_logarithmic_derivatives",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 4.9085044,
+      "median_ms": 5.079313000000001,
+      "p50_ms": 5.079313000000001,
+      "p95_ms": 6.2997195,
+      "p99_ms": 6.3034815,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A6.7_parametric_implicit_differentiation",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 20.9708453,
+      "median_ms": 6.088648,
+      "p50_ms": 6.088648,
+      "p95_ms": 82.63415429999995,
+      "p99_ms": 100.13713326000001,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A7.1_polynomial_expansion",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 1.8435509333333333,
+      "median_ms": 1.673837,
+      "p50_ms": 1.673837,
+      "p95_ms": 3.0116864999999997,
+      "p99_ms": 3.1701748999999997,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A7.2_factorization",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 2.985186,
+      "median_ms": 3.0178320000000003,
+      "p50_ms": 3.0178320000000003,
+      "p95_ms": 3.4898528,
+      "p99_ms": 3.5200681599999997,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A7.3_rational_simplification",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 7.509063,
+      "median_ms": 6.447672,
+      "p50_ms": 6.447672,
+      "p95_ms": 10.228538399999998,
+      "p99_ms": 10.681336479999999,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A7.4_radical_simplification",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 0.7178448,
+      "median_ms": 0.7006519999999999,
+      "p50_ms": 0.7006519999999999,
+      "p95_ms": 0.8090311499999999,
+      "p99_ms": 0.81175023,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A7.5_trigonometric_identities",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 7.5569638,
+      "median_ms": 8.265873000000001,
+      "p50_ms": 8.265873000000001,
+      "p95_ms": 14.870574899999998,
+      "p99_ms": 16.67047258,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A7.6_log_complex_equivalence",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 1.2386558,
+      "median_ms": 1.0918465,
+      "p50_ms": 1.0918465,
+      "p95_ms": 1.83286735,
+      "p99_ms": 1.90135987,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A8.1_finite_limits",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 13.81727105,
+      "median_ms": 16.2188515,
+      "p50_ms": 16.2188515,
+      "p95_ms": 22.493151350000005,
+      "p99_ms": 27.386933469999992,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A8.2_unbounded_limits",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 1.8987645,
+      "median_ms": 2.113376,
+      "p50_ms": 2.113376,
+      "p95_ms": 2.3614267,
+      "p99_ms": 2.5218429399999995,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A8.3_one_sided_limits",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 1.72315895,
+      "median_ms": 1.7679855,
+      "p50_ms": 1.7679855,
+      "p95_ms": 2.1268513500000026,
+      "p99_ms": 4.717742269999996,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A8.4_indeterminate_lhopital",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 4.9037092,
+      "median_ms": 1.834581,
+      "p50_ms": 1.834581,
+      "p95_ms": 16.424947399999997,
+      "p99_ms": 17.092275879999995,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A8.5_taylor_maclaurin_series",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 58.82581105,
+      "median_ms": 59.359072,
+      "p50_ms": 59.359072,
+      "p95_ms": 115.7329204,
+      "p99_ms": 117.41403127999999,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "A8.6_convergence_divergence",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 10.91574495,
+      "median_ms": 6.3900334999999995,
+      "p50_ms": 6.3900334999999995,
+      "p95_ms": 29.85372040000001,
+      "p99_ms": 43.02321927999998,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "Combinatorics.Binomial",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 0.0800254,
+      "median_ms": 0.079623,
+      "p50_ms": 0.079623,
+      "p95_ms": 0.10276619999999999,
+      "p99_ms": 0.10721884,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "Combinatorics.Stirling",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 0.0675376,
+      "median_ms": 0.049987000000000004,
+      "p50_ms": 0.049987000000000004,
+      "p95_ms": 0.1197666,
+      "p99_ms": 0.13157012,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "ComplexAlgebra.DeMoivre",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 3.0493158,
+      "median_ms": 2.9931449999999997,
+      "p50_ms": 2.9931449999999997,
+      "p95_ms": 3.3175566,
+      "p99_ms": 3.3797441200000002,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "ComplexAlgebra.Polynomials",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 7.6158884,
+      "median_ms": 7.142726000000001,
+      "p50_ms": 7.142726000000001,
+      "p95_ms": 10.742931,
+      "p99_ms": 10.94414372,
+      "skipped": 0,
+      "status": {
+        "pass": 25
+      },
+      "supported": 25,
+      "total": 25,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "ComplexAlgebra.Series",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 7.366112833333333,
+      "median_ms": 7.147031,
+      "p50_ms": 7.147031,
+      "p95_ms": 9.808589249999999,
+      "p99_ms": 10.23817545,
+      "skipped": 0,
+      "status": {
+        "pass": 6
+      },
+      "supported": 6,
+      "total": 6,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "ComplexAnalysis.CauchyIntegral",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 27.166638799999998,
+      "median_ms": 23.872066999999998,
+      "p50_ms": 23.872066999999998,
+      "p95_ms": 33.5648932,
+      "p99_ms": 34.145198640000004,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "ComplexAnalysis.Derivatives",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 8.598509,
+      "median_ms": 8.030835,
+      "p50_ms": 8.030835,
+      "p95_ms": 11.557544,
+      "p99_ms": 12.245529600000001,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "ComplexAnalysis.Harmonic",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 9.7123902,
+      "median_ms": 10.997501999999999,
+      "p50_ms": 10.997501999999999,
+      "p95_ms": 13.9264598,
+      "p99_ms": 14.04923196,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "ComplexAnalysis.Residue",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 24.332588,
+      "median_ms": 24.006891,
+      "p50_ms": 24.006891,
+      "p95_ms": 26.9431254,
+      "p99_ms": 26.95431148,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "ComplexAnalysis.Transcendental",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 6.592006,
+      "median_ms": 6.344525,
+      "p50_ms": 6.344525,
+      "p95_ms": 7.538717,
+      "p99_ms": 7.7449082,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ComplexGeometry.Mobius",
+      "coverage_percent": 0.0,
+      "domain": "algebra",
+      "mean_ms": 0.062355799999999996,
+      "median_ms": 0.038065999999999996,
+      "p50_ms": 0.038065999999999996,
+      "p95_ms": 0.1000484,
+      "p99_ms": 0.10047368,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "FiniteFields.CRT",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 0.0935766,
+      "median_ms": 0.07725399999999999,
+      "p50_ms": 0.07725399999999999,
+      "p95_ms": 0.14484599999999997,
+      "p99_ms": 0.156906,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "FiniteFields.FermatWilson",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 0.056068,
+      "median_ms": 0.048286,
+      "p50_ms": 0.048286,
+      "p95_ms": 0.0719496,
+      "p99_ms": 0.07312272,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "FiniteFields.Multiplicative",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 0.059235199999999995,
+      "median_ms": 0.057429,
+      "p50_ms": 0.057429,
+      "p95_ms": 0.0656788,
+      "p99_ms": 0.06666936,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "FiniteFields.Polynomials",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 1.2761428,
+      "median_ms": 1.3114780000000001,
+      "p50_ms": 1.3114780000000001,
+      "p95_ms": 1.5288666,
+      "p99_ms": 1.5360949199999998,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "FiniteFields.QuadraticResidues",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 0.057461399999999996,
+      "median_ms": 0.04985,
+      "p50_ms": 0.04985,
+      "p95_ms": 0.08171319999999999,
+      "p99_ms": 0.08765223999999999,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "Inequalities.Classical",
+      "coverage_percent": 0.0,
+      "domain": "algebra",
+      "mean_ms": 0.23131169999999998,
+      "median_ms": 0.0349835,
+      "p50_ms": 0.0349835,
+      "p95_ms": 1.076485899999998,
+      "p99_ms": 1.7034467800000002,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "MultivariateAlgebra.Identities",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 0.6593275714285713,
+      "median_ms": 0.435031,
+      "p50_ms": 0.435031,
+      "p95_ms": 1.5778172999999986,
+      "p99_ms": 1.940706659999999,
+      "skipped": 0,
+      "status": {
+        "pass": 7
+      },
+      "supported": 7,
+      "total": 7,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "MultivariateAlgebra.QuadraticForms",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 2.225513285714286,
+      "median_ms": 2.217576,
+      "p50_ms": 2.217576,
+      "p95_ms": 2.8262081999999995,
+      "p99_ms": 2.8847912399999998,
+      "skipped": 0,
+      "status": {
+        "pass": 7
+      },
+      "supported": 7,
+      "total": 7,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "MultivariateSystems.Elimination",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 12.8481358,
+      "median_ms": 12.3831385,
+      "p50_ms": 12.3831385,
+      "p95_ms": 15.885135199999999,
+      "p99_ms": 15.916723039999999,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "MultivariateSystems.Resultant",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 5.2186476,
+      "median_ms": 5.3171444999999995,
+      "p50_ms": 5.3171444999999995,
+      "p95_ms": 5.4337029,
+      "p99_ms": 5.446604580000001,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "MultivariateSystems.Triangular",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 5.5055737,
+      "median_ms": 4.957048500000001,
+      "p50_ms": 4.957048500000001,
+      "p95_ms": 8.519510749999998,
+      "p99_ms": 9.17457575,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "NumberTheory.Combinatorics",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 0.0811832,
+      "median_ms": 0.07335,
+      "p50_ms": 0.07335,
+      "p95_ms": 0.0994536,
+      "p99_ms": 0.10027472,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "NumberTheory.GMP",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 0.09567046666666666,
+      "median_ms": 0.060801,
+      "p50_ms": 0.060801,
+      "p95_ms": 0.1849631999999999,
+      "p99_ms": 0.22586223999999994,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "NumberTheory.Modular",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 0.0432366,
+      "median_ms": 0.039587000000000004,
+      "p50_ms": 0.039587000000000004,
+      "p95_ms": 0.051192600000000005,
+      "p99_ms": 0.05127612,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "Optimization.Convex2D",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 1.5892060000000001,
+      "median_ms": 1.5853039999999998,
+      "p50_ms": 1.5853039999999998,
+      "p95_ms": 1.8443848,
+      "p99_ms": 1.84948576,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "Optimization.KKT",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 1.330112,
+      "median_ms": 1.333157,
+      "p50_ms": 1.333157,
+      "p95_ms": 1.603971,
+      "p99_ms": 1.6356846,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "Optimization.Rayleigh",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 1.3205822,
+      "median_ms": 1.294533,
+      "p50_ms": 1.294533,
+      "p95_ms": 1.5224171999999998,
+      "p99_ms": 1.56661304,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "Quaternions.Algebra",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 0.228071,
+      "median_ms": 0.24331,
+      "p50_ms": 0.24331,
+      "p95_ms": 0.2653292,
+      "p99_ms": 0.26829304,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "Quaternions.Rotation",
+      "coverage_percent": 0.0,
+      "domain": "algebra",
+      "mean_ms": 0.0572576,
+      "median_ms": 0.036009,
+      "p50_ms": 0.036009,
+      "p95_ms": 0.0948886,
+      "p99_ms": 0.09586812,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "Sequences.Catalan",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 0.5621358,
+      "median_ms": 0.61412,
+      "p50_ms": 0.61412,
+      "p95_ms": 0.8891546,
+      "p99_ms": 0.92192372,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "Sequences.FibonacciPell",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 0.0831638,
+      "median_ms": 0.073015,
+      "p50_ms": 0.073015,
+      "p95_ms": 0.1413854,
+      "p99_ms": 0.15453228000000002,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "Sequences.Sums",
+      "coverage_percent": 100.0,
+      "domain": "algebra",
+      "mean_ms": 0.8856184,
+      "median_ms": 0.701806,
+      "p50_ms": 0.701806,
+      "p95_ms": 1.8364241999999997,
+      "p99_ms": 2.0397784399999996,
+      "skipped": 0,
+      "status": {
+        "pass": 5
+      },
+      "supported": 5,
+      "total": 5,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "BoostGeometry.Advanced",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.02570335,
+      "median_ms": 0.025722500000000002,
+      "p50_ms": 0.025722500000000002,
+      "p95_ms": 0.031980400000000006,
+      "p99_ms": 0.03993607999999999,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C1.1_distance_midpoint",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.016195,
+      "median_ms": 0.0155345,
+      "p50_ms": 0.0155345,
+      "p95_ms": 0.018352299999999995,
+      "p99_ms": 0.01889446,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C1.2_section_formula",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0166641,
+      "median_ms": 0.016316999999999998,
+      "p50_ms": 0.016316999999999998,
+      "p95_ms": 0.018017199999999997,
+      "p99_ms": 0.01825624,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C1.3_triangle_area",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.016889,
+      "median_ms": 0.0163945,
+      "p50_ms": 0.0163945,
+      "p95_ms": 0.019479749999999997,
+      "p99_ms": 0.020755950000000002,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C1.4_triangle_angles",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0157716,
+      "median_ms": 0.014943,
+      "p50_ms": 0.014943,
+      "p95_ms": 0.0181248,
+      "p99_ms": 0.01861216,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C1.5_betweenness",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0162342,
+      "median_ms": 0.016066,
+      "p50_ms": 0.016066,
+      "p95_ms": 0.017167,
+      "p99_ms": 0.0173438,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C1.6_projection_reflection",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.017637,
+      "median_ms": 0.017653000000000002,
+      "p50_ms": 0.017653000000000002,
+      "p95_ms": 0.0187616,
+      "p99_ms": 0.01895072,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C1.7_vector_angle",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0172234,
+      "median_ms": 0.016943999999999997,
+      "p50_ms": 0.016943999999999997,
+      "p95_ms": 0.0189064,
+      "p99_ms": 0.01919248,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C1.8_regular_polygon_circle",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.022690600000000002,
+      "median_ms": 0.022083000000000002,
+      "p50_ms": 0.022083000000000002,
+      "p95_ms": 0.0255354,
+      "p99_ms": 0.02614948,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C2.10_point_segment_distance",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0186718,
+      "median_ms": 0.016725,
+      "p50_ms": 0.016725,
+      "p95_ms": 0.0253506,
+      "p99_ms": 0.02702052,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C2.11_parallel_line_distance",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0167888,
+      "median_ms": 0.016254,
+      "p50_ms": 0.016254,
+      "p95_ms": 0.0181616,
+      "p99_ms": 0.018317919999999998,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C2.1_line_through_points",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0163067,
+      "median_ms": 0.016085500000000003,
+      "p50_ms": 0.016085500000000003,
+      "p95_ms": 0.017344549999999997,
+      "p99_ms": 0.01768331,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C2.2_line_intersection",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0179892,
+      "median_ms": 0.0175805,
+      "p50_ms": 0.0175805,
+      "p95_ms": 0.0198617,
+      "p99_ms": 0.02019794,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C2.3_parallel_perpendicular",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.015829,
+      "median_ms": 0.0156555,
+      "p50_ms": 0.0156555,
+      "p95_ms": 0.016619599999999998,
+      "p99_ms": 0.01684712,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C2.4_point_line_distance",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0165618,
+      "median_ms": 0.0163375,
+      "p50_ms": 0.0163375,
+      "p95_ms": 0.01761415,
+      "p99_ms": 0.017928430000000002,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C2.5_circle_through_three_points",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0178249,
+      "median_ms": 0.017386,
+      "p50_ms": 0.017386,
+      "p95_ms": 0.019766549999999997,
+      "p99_ms": 0.019860509999999998,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C2.6_line_circle_intersection",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0167523,
+      "median_ms": 0.016316499999999998,
+      "p50_ms": 0.016316499999999998,
+      "p95_ms": 0.019405449999999998,
+      "p99_ms": 0.02013949,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C2.7_two_circle_intersection",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0165668,
+      "median_ms": 0.016291,
+      "p50_ms": 0.016291,
+      "p95_ms": 0.017492,
+      "p99_ms": 0.0176832,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C2.8_chord_length",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.017159,
+      "median_ms": 0.017332,
+      "p50_ms": 0.017332,
+      "p95_ms": 0.0181874,
+      "p99_ms": 0.01832388,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C2.9_reflection_across_line",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0167876,
+      "median_ms": 0.016573,
+      "p50_ms": 0.016573,
+      "p95_ms": 0.0174694,
+      "p99_ms": 0.017594679999999998,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C3.1_circumcenter_law_of_sines",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0173053,
+      "median_ms": 0.01652,
+      "p50_ms": 0.01652,
+      "p95_ms": 0.020793499999999996,
+      "p99_ms": 0.021891499999999998,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C3.2_incenter_inradius",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0166955,
+      "median_ms": 0.016426,
+      "p50_ms": 0.016426,
+      "p95_ms": 0.01821845,
+      "p99_ms": 0.01854929,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C3.3_orthocenter",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0178918,
+      "median_ms": 0.017039,
+      "p50_ms": 0.017039,
+      "p95_ms": 0.0207268,
+      "p99_ms": 0.021351759999999997,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C3.4_centroid_euler_line",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.016739999999999998,
+      "median_ms": 0.016949,
+      "p50_ms": 0.016949,
+      "p95_ms": 0.0172618,
+      "p99_ms": 0.017323560000000002,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C3.5_law_of_cosines",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0154592,
+      "median_ms": 0.015221,
+      "p50_ms": 0.015221,
+      "p95_ms": 0.0162826,
+      "p99_ms": 0.01641972,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C3.6_triangle_classification",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.015168000000000001,
+      "median_ms": 0.015136,
+      "p50_ms": 0.015136,
+      "p95_ms": 0.0160512,
+      "p99_ms": 0.01613264,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C3.7_area_height_triangle_inequality",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.016483,
+      "median_ms": 0.015874,
+      "p50_ms": 0.015874,
+      "p95_ms": 0.0185254,
+      "p99_ms": 0.018956280000000002,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C4.1_polygon_area_perimeter",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0192234,
+      "median_ms": 0.019262,
+      "p50_ms": 0.019262,
+      "p95_ms": 0.0203682,
+      "p99_ms": 0.02047044,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C4.2_convex_hull",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0390313,
+      "median_ms": 0.030073500000000003,
+      "p50_ms": 0.030073500000000003,
+      "p95_ms": 0.07856029999999993,
+      "p99_ms": 0.10360406000000001,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C4.3_point_in_polygon",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.029546799999999998,
+      "median_ms": 0.0206625,
+      "p50_ms": 0.0206625,
+      "p95_ms": 0.06805249999999996,
+      "p99_ms": 0.0797849,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C4.4_regular_polygon_metrics",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0402972,
+      "median_ms": 0.022562000000000002,
+      "p50_ms": 0.022562000000000002,
+      "p95_ms": 0.09161059999999999,
+      "p99_ms": 0.10447251999999999,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C4.5_polygon_centroid",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0206876,
+      "median_ms": 0.02045,
+      "p50_ms": 0.02045,
+      "p95_ms": 0.021796000000000003,
+      "p99_ms": 0.021948000000000002,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C4.6_polygon_transform_invariants",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0199004,
+      "median_ms": 0.01985,
+      "p50_ms": 0.01985,
+      "p95_ms": 0.0209376,
+      "p99_ms": 0.02114432,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C5.1_ellipse_geometry",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0171568,
+      "median_ms": 0.0168485,
+      "p50_ms": 0.0168485,
+      "p95_ms": 0.019339949999999998,
+      "p99_ms": 0.019904790000000002,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C5.2_parabola_focus_directrix",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0166371,
+      "median_ms": 0.0162435,
+      "p50_ms": 0.0162435,
+      "p95_ms": 0.018745049999999996,
+      "p99_ms": 0.01982181,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C5.3_hyperbola_geometry",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0157249,
+      "median_ms": 0.015570500000000001,
+      "p50_ms": 0.015570500000000001,
+      "p95_ms": 0.016564699999999998,
+      "p99_ms": 0.016800139999999998,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C5.4_affine_transform_composition",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0200877,
+      "median_ms": 0.019286499999999998,
+      "p50_ms": 0.019286499999999998,
+      "p95_ms": 0.024031499999999997,
+      "p99_ms": 0.0244887,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C5.5_affine_area_scaling",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0190945,
+      "median_ms": 0.018689499999999998,
+      "p50_ms": 0.018689499999999998,
+      "p95_ms": 0.021698199999999997,
+      "p99_ms": 0.02232604,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C5.6_3d_vector_identities",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.019089000000000002,
+      "median_ms": 0.018529,
+      "p50_ms": 0.018529,
+      "p95_ms": 0.02147955,
+      "p99_ms": 0.02205591,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C5.7_line_plane_intersection",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.021260599999999998,
+      "median_ms": 0.020947999999999998,
+      "p50_ms": 0.020947999999999998,
+      "p95_ms": 0.0224684,
+      "p99_ms": 0.02263608,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C5.8_sphere_plane_cut",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0184612,
+      "median_ms": 0.018407999999999997,
+      "p50_ms": 0.018407999999999997,
+      "p95_ms": 0.0194216,
+      "p99_ms": 0.01956352,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C5.9_arc_length_integral",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.018609,
+      "median_ms": 0.017412,
+      "p50_ms": 0.017412,
+      "p95_ms": 0.022657800000000002,
+      "p99_ms": 0.02338836,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C6.1_polygon_intersection",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0283702,
+      "median_ms": 0.0252035,
+      "p50_ms": 0.0252035,
+      "p95_ms": 0.04259634999999997,
+      "p99_ms": 0.051523269999999996,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C6.2_point_polygon_distance",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.018012,
+      "median_ms": 0.017862,
+      "p50_ms": 0.017862,
+      "p95_ms": 0.0196292,
+      "p99_ms": 0.02016344,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C6.3_segment_intersection",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0176956,
+      "median_ms": 0.017024499999999998,
+      "p50_ms": 0.017024499999999998,
+      "p95_ms": 0.0204213,
+      "p99_ms": 0.02053146,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C6.4_polygon_union",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0293276,
+      "median_ms": 0.0269,
+      "p50_ms": 0.0269,
+      "p95_ms": 0.0358862,
+      "p99_ms": 0.03739484,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C6.5_3d_triangle_tetrahedron",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.018605,
+      "median_ms": 0.018298000000000002,
+      "p50_ms": 0.018298000000000002,
+      "p95_ms": 0.0203488,
+      "p99_ms": 0.020702560000000002,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C6.6_bounding_box_envelope",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.021899,
+      "median_ms": 0.021317,
+      "p50_ms": 0.021317,
+      "p95_ms": 0.023140400000000002,
+      "p99_ms": 0.02321528,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C7.1_bezier_curve",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0159484,
+      "median_ms": 0.0156795,
+      "p50_ms": 0.0156795,
+      "p95_ms": 0.01784595,
+      "p99_ms": 0.01854759,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C7.2_curvature_torsion",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.016939700000000002,
+      "median_ms": 0.017008500000000003,
+      "p50_ms": 0.017008500000000003,
+      "p95_ms": 0.018733800000000002,
+      "p99_ms": 0.01897716,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "C7.3_polyline_turning",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.019616599999999998,
+      "median_ms": 0.019864,
+      "p50_ms": 0.019864,
+      "p95_ms": 0.021280399999999998,
+      "p99_ms": 0.021319279999999996,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ComplexGeometry.ConformalAngle",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0183962,
+      "median_ms": 0.019102,
+      "p50_ms": 0.019102,
+      "p95_ms": 0.019652,
+      "p99_ms": 0.0197296,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ComplexGeometry.Inversion",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.021301,
+      "median_ms": 0.020839,
+      "p50_ms": 0.020839,
+      "p95_ms": 0.023558600000000002,
+      "p99_ms": 0.023902120000000002,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ComplexGeometry.RootsOfUnity",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0185434,
+      "median_ms": 0.018173,
+      "p50_ms": 0.018173,
+      "p95_ms": 0.0211048,
+      "p99_ms": 0.02162256,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ComplexGeometry.Stereographic",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0172384,
+      "median_ms": 0.01754,
+      "p50_ms": 0.01754,
+      "p95_ms": 0.017978,
+      "p99_ms": 0.0180604,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "DifferentialGeometry.Frenet",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.01795314285714286,
+      "median_ms": 0.017878,
+      "p50_ms": 0.017878,
+      "p95_ms": 0.019555299999999998,
+      "p99_ms": 0.02002066,
+      "skipped": 0,
+      "status": {
+        "not supported": 7
+      },
+      "supported": 0,
+      "total": 7,
+      "unsupported": 7
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "DifferentialGeometry.PlaneCurve",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0169795,
+      "median_ms": 0.016612000000000002,
+      "p50_ms": 0.016612000000000002,
+      "p95_ms": 0.018972249999999996,
+      "p99_ms": 0.019342449999999997,
+      "skipped": 0,
+      "status": {
+        "not supported": 6
+      },
+      "supported": 0,
+      "total": 6,
+      "unsupported": 6
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "DifferentialGeometry.SurfaceCurvature",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.020182571428571428,
+      "median_ms": 0.019274,
+      "p50_ms": 0.019274,
+      "p95_ms": 0.024658399999999997,
+      "p99_ms": 0.026050879999999995,
+      "skipped": 0,
+      "status": {
+        "not supported": 7
+      },
+      "supported": 0,
+      "total": 7,
+      "unsupported": 7
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "Geometry3D.LineSphere",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0216218,
+      "median_ms": 0.021723,
+      "p50_ms": 0.021723,
+      "p95_ms": 0.021917799999999998,
+      "p99_ms": 0.02193636,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "Geometry3D.Lines",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.019756000000000003,
+      "median_ms": 0.019604,
+      "p50_ms": 0.019604,
+      "p95_ms": 0.0205656,
+      "p99_ms": 0.02065472,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "Geometry3D.PlaneFromPoints",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0203452,
+      "median_ms": 0.020521,
+      "p50_ms": 0.020521,
+      "p95_ms": 0.020627200000000002,
+      "p99_ms": 0.020642240000000003,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "Geometry3D.PlaneIntersection",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.023741599999999998,
+      "median_ms": 0.022401,
+      "p50_ms": 0.022401,
+      "p95_ms": 0.027860199999999998,
+      "p99_ms": 0.02886724,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "Geometry3D.Planes",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0218414,
+      "median_ms": 0.020692000000000002,
+      "p50_ms": 0.020692000000000002,
+      "p95_ms": 0.0250168,
+      "p99_ms": 0.025772959999999998,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "Geometry3D.QuaternionSO3",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0199598,
+      "median_ms": 0.018822000000000002,
+      "p50_ms": 0.018822000000000002,
+      "p95_ms": 0.0240434,
+      "p99_ms": 0.02504388,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "Geometry3D.QuaternionSlerp",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0190666,
+      "median_ms": 0.018973,
+      "p50_ms": 0.018973,
+      "p95_ms": 0.020252400000000004,
+      "p99_ms": 0.020399280000000002,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "Geometry3D.Rodrigues",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0177086,
+      "median_ms": 0.017307000000000003,
+      "p50_ms": 0.017307000000000003,
+      "p95_ms": 0.0193384,
+      "p99_ms": 0.01973648,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "Geometry3D.RotationBetweenVectors",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0181348,
+      "median_ms": 0.017794,
+      "p50_ms": 0.017794,
+      "p95_ms": 0.019027799999999997,
+      "p99_ms": 0.019073559999999996,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "Geometry3D.SkewLines",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0211598,
+      "median_ms": 0.021227,
+      "p50_ms": 0.021227,
+      "p95_ms": 0.021536600000000003,
+      "p99_ms": 0.021568920000000002,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "Geometry3D.SphereFromPoints",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.0234292,
+      "median_ms": 0.023155,
+      "p50_ms": 0.023155,
+      "p95_ms": 0.0252926,
+      "p99_ms": 0.02571772,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "Geometry3D.Tetrahedron",
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.018975199999999998,
+      "median_ms": 0.018961000000000002,
+      "p50_ms": 0.018961000000000002,
+      "p95_ms": 0.0195698,
+      "p99_ms": 0.01965236,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "ComplexLinearAlgebra.Decompositions",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 9.861013714285715,
+      "median_ms": 1.044096,
+      "p50_ms": 1.044096,
+      "p95_ms": 55.468469199999745,
+      "p99_ms": 125.45883523999996,
+      "skipped": 0,
+      "status": {
+        "pass": 35
+      },
+      "supported": 35,
+      "total": 35,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "ComplexLinearAlgebra.HermitianUnitaryNormal",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 3.5757792,
+      "median_ms": 1.564228,
+      "p50_ms": 1.564228,
+      "p95_ms": 10.4628206,
+      "p99_ms": 10.64941796,
+      "skipped": 0,
+      "status": {
+        "pass": 25
+      },
+      "supported": 25,
+      "total": 25,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "ComplexLinearAlgebra.LinearSystems",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 9.81370116,
+      "median_ms": 9.931113,
+      "p50_ms": 9.931113,
+      "p95_ms": 19.238687599999995,
+      "p99_ms": 19.591012199999998,
+      "skipped": 0,
+      "status": {
+        "pass": 25
+      },
+      "supported": 25,
+      "total": 25,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "ComplexLinearAlgebra.MatrixFunctions",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 2.5661106,
+      "median_ms": 1.5779400000000001,
+      "p50_ms": 1.5779400000000001,
+      "p95_ms": 10.236738700000002,
+      "p99_ms": 12.636327739999995,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D1.1_matrix_multiplication",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 1.1513128000000001,
+      "median_ms": 0.889976,
+      "p50_ms": 0.889976,
+      "p95_ms": 2.4677931499999985,
+      "p99_ms": 2.9902082300000004,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D1.2_determinant_properties",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.4410731,
+      "median_ms": 0.17913,
+      "p50_ms": 0.17913,
+      "p95_ms": 1.2091656999999993,
+      "p99_ms": 1.4238819400000002,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D1.3_inverse_identities",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.9047339,
+      "median_ms": 0.8210785,
+      "p50_ms": 0.8210785,
+      "p95_ms": 1.3479497499999997,
+      "p99_ms": 1.42214755,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D1.4_rank_nullity",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.6917018,
+      "median_ms": 0.6455795,
+      "p50_ms": 0.6455795,
+      "p95_ms": 1.1672008999999997,
+      "p99_ms": 1.2987153800000002,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D1.5_trace_identities",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.3096491333333333,
+      "median_ms": 0.362201,
+      "p50_ms": 0.362201,
+      "p95_ms": 0.46783049999999987,
+      "p99_ms": 0.5251772999999998,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D1.6_matrix_powers_cayley_hamilton",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.5196435,
+      "median_ms": 0.46630950000000004,
+      "p50_ms": 0.46630950000000004,
+      "p95_ms": 0.9412377500000001,
+      "p99_ms": 1.0596419499999998,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D1.7_block_schur_complement",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.6949229333333333,
+      "median_ms": 0.6884279999999999,
+      "p50_ms": 0.6884279999999999,
+      "p95_ms": 0.9747019999999997,
+      "p99_ms": 1.0583715999999999,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D1.8_complex_adjoint_identities",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 2.1577923,
+      "median_ms": 1.5020694999999997,
+      "p50_ms": 1.5020694999999997,
+      "p95_ms": 4.6137678499999994,
+      "p99_ms": 5.067262370000001,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D2.1_square_linear_system",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.7342617,
+      "median_ms": 0.711572,
+      "p50_ms": 0.711572,
+      "p95_ms": 1.062882,
+      "p99_ms": 1.1084819999999997,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D2.2_least_squares",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.6222944,
+      "median_ms": 0.595118,
+      "p50_ms": 0.595118,
+      "p95_ms": 0.9430051999999999,
+      "p99_ms": 0.9970810399999999,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D2.3_underdetermined_min_norm",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.5233645,
+      "median_ms": 0.499165,
+      "p50_ms": 0.499165,
+      "p95_ms": 0.7861707999999998,
+      "p99_ms": 0.8660749600000001,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D2.4_singular_system_consistency",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.7172785,
+      "median_ms": 0.681504,
+      "p50_ms": 0.681504,
+      "p95_ms": 1.0442276999999995,
+      "p99_ms": 1.2005447400000002,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D2.5_tridiagonal_systems",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 2.5408212,
+      "median_ms": 2.5763049999999996,
+      "p50_ms": 2.5763049999999996,
+      "p95_ms": 3.4501924499999994,
+      "p99_ms": 3.60891609,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D2.6_cholesky_spd_systems",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.5595211999999999,
+      "median_ms": 0.5160065,
+      "p50_ms": 0.5160065,
+      "p95_ms": 1.0362643499999995,
+      "p99_ms": 1.17287607,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D2.7_lu_factorization",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.4965847,
+      "median_ms": 0.4492125,
+      "p50_ms": 0.4492125,
+      "p95_ms": 0.7622964499999999,
+      "p99_ms": 0.79011689,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D3.1_symmetric_eigen",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.44288873333333334,
+      "median_ms": 0.466822,
+      "p50_ms": 0.466822,
+      "p95_ms": 0.6379748000000001,
+      "p99_ms": 0.65225256,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D3.2_general_eigen",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.3134570666666667,
+      "median_ms": 0.270674,
+      "p50_ms": 0.270674,
+      "p95_ms": 0.4624767999999999,
+      "p99_ms": 0.53482096,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D3.3_eigenvalue_transforms",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.2782653333333333,
+      "median_ms": 0.241706,
+      "p50_ms": 0.241706,
+      "p95_ms": 0.41108619999999996,
+      "p99_ms": 0.41375964,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D3.4_spectral_functional_calculus",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.958069,
+      "median_ms": 0.48048100000000005,
+      "p50_ms": 0.48048100000000005,
+      "p95_ms": 3.3481621999999955,
+      "p99_ms": 4.910837240000001,
+      "skipped": 0,
+      "status": {
+        "pass": 10
+      },
+      "supported": 10,
+      "total": 10,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D3.5_gershgorin_disks",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.4522653,
+      "median_ms": 0.4410805,
+      "p50_ms": 0.4410805,
+      "p95_ms": 0.6838982,
+      "p99_ms": 0.7005756399999999,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D3.6_complex_hermitian",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 1.0727692,
+      "median_ms": 0.957657,
+      "p50_ms": 0.957657,
+      "p95_ms": 2.2241941500000006,
+      "p99_ms": 2.6223756299999996,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D3.7_generalized_symmetric_eigen",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 1.1791535333333334,
+      "median_ms": 0.47313499999999997,
+      "p50_ms": 0.47313499999999997,
+      "p95_ms": 3.7438899999999897,
+      "p99_ms": 9.426372399999995,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D4.1_svd_reconstruction",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.40442105,
+      "median_ms": 0.3858475,
+      "p50_ms": 0.3858475,
+      "p95_ms": 0.5757961500000001,
+      "p99_ms": 0.6696432299999998,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D4.2_moore_penrose_pseudoinverse",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.306031,
+      "median_ms": 0.29109300000000005,
+      "p50_ms": 0.29109300000000005,
+      "p95_ms": 0.4044165999999999,
+      "p99_ms": 0.44496171999999995,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D4.3_numerical_rank_svd",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 3.6342068,
+      "median_ms": 3.4096459999999995,
+      "p50_ms": 3.4096459999999995,
+      "p95_ms": 4.959342,
+      "p99_ms": 5.0438084,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D4.4_low_rank_approximation",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.4364791333333333,
+      "median_ms": 0.41157699999999997,
+      "p50_ms": 0.41157699999999997,
+      "p95_ms": 0.5829475,
+      "p99_ms": 0.5859911,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D4.5_qr_decomposition",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.43925946666666665,
+      "median_ms": 0.415521,
+      "p50_ms": 0.415521,
+      "p95_ms": 0.6423487,
+      "p99_ms": 0.64472814,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D4.6_polar_decomposition",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.36893286666666664,
+      "median_ms": 0.371241,
+      "p50_ms": 0.371241,
+      "p95_ms": 0.5371149,
+      "p99_ms": 0.5641477799999999,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D4.7_matrix_norms",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.36028804,
+      "median_ms": 0.364316,
+      "p50_ms": 0.364316,
+      "p95_ms": 0.4798725999999999,
+      "p99_ms": 0.48748296,
+      "skipped": 0,
+      "status": {
+        "pass": 25
+      },
+      "supported": 25,
+      "total": 25,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D5.1_vector_norm_equivalence",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.3128444,
+      "median_ms": 0.200899,
+      "p50_ms": 0.200899,
+      "p95_ms": 0.6041241,
+      "p99_ms": 0.6290080199999999,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D5.2_condition_numbers",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.32526044,
+      "median_ms": 0.277901,
+      "p50_ms": 0.277901,
+      "p95_ms": 0.5234855999999999,
+      "p99_ms": 0.53507312,
+      "skipped": 0,
+      "status": {
+        "pass": 25
+      },
+      "supported": 25,
+      "total": 25,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D5.3_conjugate_gradient_sparse",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.71360205,
+      "median_ms": 0.6586945,
+      "p50_ms": 0.6586945,
+      "p95_ms": 1.0213952000000004,
+      "p99_ms": 1.4658918399999992,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D5.4_backward_error_perturbation",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.3580334,
+      "median_ms": 0.34425100000000003,
+      "p50_ms": 0.34425100000000003,
+      "p95_ms": 0.47731719999999994,
+      "p99_ms": 0.6026955199999997,
+      "skipped": 0,
+      "status": {
+        "pass": 25
+      },
+      "supported": 25,
+      "total": 25,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D6.1_gmp_rational_arithmetic",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.5871344,
+      "median_ms": 0.589088,
+      "p50_ms": 0.589088,
+      "p95_ms": 0.9238734,
+      "p99_ms": 0.93108404,
+      "skipped": 0,
+      "status": {
+        "pass": 25
+      },
+      "supported": 25,
+      "total": 25,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D6.2_exact_determinant",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.18285604,
+      "median_ms": 0.119804,
+      "p50_ms": 0.119804,
+      "p95_ms": 0.5270661999999999,
+      "p99_ms": 0.7511713999999995,
+      "skipped": 0,
+      "status": {
+        "pass": 25
+      },
+      "supported": 25,
+      "total": 25,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D6.3_exact_linear_system",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.50963,
+      "median_ms": 0.527069,
+      "p50_ms": 0.527069,
+      "p95_ms": 0.61332175,
+      "p99_ms": 0.62125235,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D6.4_gmp_number_theory",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.1131152,
+      "median_ms": 0.10395599999999999,
+      "p50_ms": 0.10395599999999999,
+      "p95_ms": 0.15009255000000005,
+      "p99_ms": 0.18553210999999994,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D6.5_mpfr_high_precision_det",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.28355885000000003,
+      "median_ms": 0.1654315,
+      "p50_ms": 0.1654315,
+      "p95_ms": 0.6781057000000001,
+      "p99_ms": 0.7715659399999998,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D6.6_mpfr_inverse_and_conditioning",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.42522585,
+      "median_ms": 0.435528,
+      "p50_ms": 0.435528,
+      "p95_ms": 0.4668175500000001,
+      "p99_ms": 0.5422331099999999,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D7.1_matrix_exponential",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.44915588,
+      "median_ms": 0.503236,
+      "p50_ms": 0.503236,
+      "p95_ms": 0.7431249999999999,
+      "p99_ms": 0.8001671199999998,
+      "skipped": 0,
+      "status": {
+        "pass": 25
+      },
+      "supported": 25,
+      "total": 25,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D7.2_matrix_sqrt_log_power",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.64948035,
+      "median_ms": 0.5516639999999999,
+      "p50_ms": 0.5516639999999999,
+      "p95_ms": 1.3017219000000002,
+      "p99_ms": 1.4830715799999996,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D7.3_diagonal_matrix_functions",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 1.3288887333333332,
+      "median_ms": 1.341579,
+      "p50_ms": 1.341579,
+      "p95_ms": 1.9934626,
+      "p99_ms": 2.0100173199999998,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D7.4_kronecker_product",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.3244711,
+      "median_ms": 0.2966215,
+      "p50_ms": 0.2966215,
+      "p95_ms": 0.41501455,
+      "p99_ms": 0.43017731,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D7.5_matrix_calculus_autodiff",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.3172275,
+      "median_ms": 0.25778500000000004,
+      "p50_ms": 0.25778500000000004,
+      "p95_ms": 0.47229415000000013,
+      "p99_ms": 0.6478868299999997,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D7.6_vandermonde_circulant",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.10083905,
+      "median_ms": 0.0993615,
+      "p50_ms": 0.0993615,
+      "p95_ms": 0.1583755,
+      "p99_ms": 0.16528389999999998,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D8.1_stochastic_markov",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 2.9984971333333332,
+      "median_ms": 2.664345,
+      "p50_ms": 2.664345,
+      "p95_ms": 5.297624099999999,
+      "p99_ms": 5.664422419999999,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D8.2_orthogonal_rotation",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 2.4914077333333333,
+      "median_ms": 2.449597,
+      "p50_ms": 2.449597,
+      "p95_ms": 4.0146916,
+      "p99_ms": 4.05772872,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D8.3_projection_matrices",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.31730233333333335,
+      "median_ms": 0.337251,
+      "p50_ms": 0.337251,
+      "p95_ms": 0.39968139999999996,
+      "p99_ms": 0.40107467999999996,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "D8.4_graph_laplacian_matrix_tree",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.11782726666666667,
+      "median_ms": 0.105325,
+      "p50_ms": 0.105325,
+      "p95_ms": 0.24765839999999997,
+      "p99_ms": 0.25949568,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "MatrixAnalysis.JordanDefective",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 3.894017666666667,
+      "median_ms": 1.6029069999999999,
+      "p50_ms": 1.6029069999999999,
+      "p95_ms": 10.9030698,
+      "p99_ms": 10.991575560000001,
+      "skipped": 0,
+      "status": {
+        "pass": 15
+      },
+      "supported": 15,
+      "total": 15,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "MatrixEquations.SylvesterLyapunov",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 5.18146595,
+      "median_ms": 5.307354500000001,
+      "p50_ms": 5.307354500000001,
+      "p95_ms": 7.88257395,
+      "p99_ms": 8.52896839,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "NumericalLinearAlgebra.SparseIterative",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 2.3788403000000002,
+      "median_ms": 1.8429555,
+      "p50_ms": 1.8429555,
+      "p95_ms": 4.952656450000001,
+      "p99_ms": 6.251533689999998,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "category": "TensorAlgebra.HadamardKronecker",
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 0.9602838499999999,
+      "median_ms": 0.7508604999999999,
+      "p50_ms": 0.7508604999999999,
+      "p95_ms": 1.99800015,
+      "p99_ms": 2.2269448299999994,
+      "skipped": 0,
+      "status": {
+        "pass": 20
+      },
+      "supported": 20,
+      "total": 20,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B1.1_separable_equations",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.2400298,
+      "median_ms": 0.22197499999999998,
+      "p50_ms": 0.22197499999999998,
+      "p95_ms": 0.42922599999999994,
+      "p99_ms": 0.5000102799999998,
+      "skipped": 0,
+      "status": {
+        "not supported": 25
+      },
+      "supported": 0,
+      "total": 25,
+      "unsupported": 25
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B1.2_first_order_linear",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.10293240000000001,
+      "median_ms": 0.082717,
+      "p50_ms": 0.082717,
+      "p95_ms": 0.1470874,
+      "p99_ms": 0.15098648,
+      "skipped": 0,
+      "status": {
+        "not supported": 25
+      },
+      "supported": 0,
+      "total": 25,
+      "unsupported": 25
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B1.3_homogeneous_equations",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.11992735,
+      "median_ms": 0.1066075,
+      "p50_ms": 0.1066075,
+      "p95_ms": 0.1865341,
+      "p99_ms": 0.19798121999999999,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B1.4_exact_equations",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0333311,
+      "median_ms": 0.033234,
+      "p50_ms": 0.033234,
+      "p95_ms": 0.03555755,
+      "p99_ms": 0.03582431,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B1.5_integrating_factor",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.2096222,
+      "median_ms": 0.186954,
+      "p50_ms": 0.186954,
+      "p95_ms": 0.3082706,
+      "p99_ms": 0.34646191999999987,
+      "skipped": 0,
+      "status": {
+        "not supported": 25
+      },
+      "supported": 0,
+      "total": 25,
+      "unsupported": 25
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B1.6_bernoulli_equations",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.34003016,
+      "median_ms": 0.33042,
+      "p50_ms": 0.33042,
+      "p95_ms": 0.49274159999999995,
+      "p99_ms": 0.5442051199999999,
+      "skipped": 0,
+      "status": {
+        "not supported": 25
+      },
+      "supported": 0,
+      "total": 25,
+      "unsupported": 25
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B1.7_initial_value_problems",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.23757945,
+      "median_ms": 0.2233035,
+      "p50_ms": 0.2233035,
+      "p95_ms": 0.30714985000000006,
+      "p99_ms": 0.31512756999999997,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B2.1_distinct_real_roots",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 1.61817715,
+      "median_ms": 1.5023715,
+      "p50_ms": 1.5023715,
+      "p95_ms": 2.1023547500000004,
+      "p99_ms": 2.5440021499999994,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B2.2_repeated_root",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 1.4889828666666667,
+      "median_ms": 1.417012,
+      "p50_ms": 1.417012,
+      "p95_ms": 1.8420859999999997,
+      "p99_ms": 2.15955,
+      "skipped": 0,
+      "status": {
+        "not supported": 15
+      },
+      "supported": 0,
+      "total": 15,
+      "unsupported": 15
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B2.3_complex_roots",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 2.08025685,
+      "median_ms": 2.0729430000000004,
+      "p50_ms": 2.0729430000000004,
+      "p95_ms": 2.1943806,
+      "p99_ms": 2.19562092,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B2.4_polynomial_rhs",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0268214,
+      "median_ms": 0.026116,
+      "p50_ms": 0.026116,
+      "p95_ms": 0.030344199999999998,
+      "p99_ms": 0.030878439999999997,
+      "skipped": 0,
+      "status": {
+        "not supported": 15
+      },
+      "supported": 0,
+      "total": 15,
+      "unsupported": 15
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B2.5_nonhomogeneous_exp_trig",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.03278866666666667,
+      "median_ms": 0.032721,
+      "p50_ms": 0.032721,
+      "p95_ms": 0.0346271,
+      "p99_ms": 0.03558302,
+      "skipped": 0,
+      "status": {
+        "not supported": 15
+      },
+      "supported": 0,
+      "total": 15,
+      "unsupported": 15
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B2.6_euler_cauchy",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0362117,
+      "median_ms": 0.033074,
+      "p50_ms": 0.033074,
+      "p95_ms": 0.04441205000000001,
+      "p99_ms": 0.05266640999999998,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B2.7_boundary_value_problems",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.017722533333333332,
+      "median_ms": 0.016771,
+      "p50_ms": 0.016771,
+      "p95_ms": 0.022914999999999994,
+      "p99_ms": 0.0257598,
+      "skipped": 0,
+      "status": {
+        "not supported": 15
+      },
+      "supported": 0,
+      "total": 15,
+      "unsupported": 15
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B3.1_third_order_constant_coefficients",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.03009175,
+      "median_ms": 0.029523999999999998,
+      "p50_ms": 0.029523999999999998,
+      "p95_ms": 0.032535400000000006,
+      "p99_ms": 0.03729907999999999,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B3.2_fourth_order_constant_coefficients",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0608136,
+      "median_ms": 0.060724,
+      "p50_ms": 0.060724,
+      "p95_ms": 0.062492599999999995,
+      "p99_ms": 0.06375288,
+      "skipped": 0,
+      "status": {
+        "not supported": 25
+      },
+      "supported": 0,
+      "total": 25,
+      "unsupported": 25
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B3.3_reduction_of_order",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.03256492,
+      "median_ms": 0.028002,
+      "p50_ms": 0.028002,
+      "p95_ms": 0.0406162,
+      "p99_ms": 0.06719459999999994,
+      "skipped": 0,
+      "status": {
+        "not supported": 25
+      },
+      "supported": 0,
+      "total": 25,
+      "unsupported": 25
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B3.4_systems_of_odes",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0333368,
+      "median_ms": 0.030310499999999997,
+      "p50_ms": 0.030310499999999997,
+      "p95_ms": 0.04059925000000003,
+      "p99_ms": 0.06878384999999995,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B3.5_coupled_systems_conversion",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0379991,
+      "median_ms": 0.035866499999999996,
+      "p50_ms": 0.035866499999999996,
+      "p95_ms": 0.053426100000000004,
+      "p99_ms": 0.05395962,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B4.1_stiff_scalar_relaxation",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 1.0722206,
+      "median_ms": 1.063117,
+      "p50_ms": 1.063117,
+      "p95_ms": 1.1469434,
+      "p99_ms": 1.1800246799999998,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B4.2_stiff_linear_systems",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.8408803333333333,
+      "median_ms": 0.8390930000000001,
+      "p50_ms": 0.8390930000000001,
+      "p95_ms": 0.9138635,
+      "p99_ms": 0.9175791,
+      "skipped": 0,
+      "status": {
+        "not supported": 15
+      },
+      "supported": 0,
+      "total": 15,
+      "unsupported": 15
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B4.3_stiff_nonlinear_tracking",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 1.00150652,
+      "median_ms": 0.976886,
+      "p50_ms": 0.976886,
+      "p95_ms": 1.1378451999999997,
+      "p99_ms": 1.16402284,
+      "skipped": 0,
+      "status": {
+        "not supported": 25
+      },
+      "supported": 0,
+      "total": 25,
+      "unsupported": 25
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B4.4_implicit_method_stability",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.82320124,
+      "median_ms": 0.834289,
+      "p50_ms": 0.834289,
+      "p95_ms": 0.8863717999999999,
+      "p99_ms": 0.9152945199999999,
+      "skipped": 0,
+      "status": {
+        "not supported": 25
+      },
+      "supported": 0,
+      "total": 25,
+      "unsupported": 25
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B4.5_boundary_layers",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.05091044,
+      "median_ms": 0.025623,
+      "p50_ms": 0.025623,
+      "p95_ms": 0.1111822,
+      "p99_ms": 0.14321619999999993,
+      "skipped": 0,
+      "status": {
+        "not supported": 25
+      },
+      "supported": 0,
+      "total": 25,
+      "unsupported": 25
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B5.1_nonlinear_autonomous",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.09926205,
+      "median_ms": 0.048202,
+      "p50_ms": 0.048202,
+      "p95_ms": 0.22378060000000002,
+      "p99_ms": 0.24581451999999993,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B5.2_riccati_equations",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0279978,
+      "median_ms": 0.027453,
+      "p50_ms": 0.027453,
+      "p95_ms": 0.0302921,
+      "p99_ms": 0.03111922,
+      "skipped": 0,
+      "status": {
+        "not supported": 15
+      },
+      "supported": 0,
+      "total": 15,
+      "unsupported": 15
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B5.3_nonlinear_second_order",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.03646204,
+      "median_ms": 0.036954,
+      "p50_ms": 0.036954,
+      "p95_ms": 0.0387488,
+      "p99_ms": 0.039408359999999996,
+      "skipped": 0,
+      "status": {
+        "not supported": 25
+      },
+      "supported": 0,
+      "total": 25,
+      "unsupported": 25
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B5.4_pendulum_energy",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0449674,
+      "median_ms": 0.044362,
+      "p50_ms": 0.044362,
+      "p95_ms": 0.0568062,
+      "p99_ms": 0.05767564,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B5.5_lotka_volterra",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0922726,
+      "median_ms": 0.0456135,
+      "p50_ms": 0.0456135,
+      "p95_ms": 0.20233540000000003,
+      "p99_ms": 0.22021667999999997,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B6.1_convergence_orders",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.026582733333333334,
+      "median_ms": 0.019269,
+      "p50_ms": 0.019269,
+      "p95_ms": 0.050608899999999936,
+      "p99_ms": 0.08454097999999996,
+      "skipped": 0,
+      "status": {
+        "not supported": 15
+      },
+      "supported": 0,
+      "total": 15,
+      "unsupported": 15
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B6.2_adaptive_rk45_dopri5",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0328292,
+      "median_ms": 0.020845000000000002,
+      "p50_ms": 0.020845000000000002,
+      "p95_ms": 0.1001837,
+      "p99_ms": 0.10072634,
+      "skipped": 0,
+      "status": {
+        "not supported": 15
+      },
+      "supported": 0,
+      "total": 15,
+      "unsupported": 15
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B6.3_adaptive_error_control",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.01850095,
+      "median_ms": 0.017931000000000002,
+      "p50_ms": 0.017931000000000002,
+      "p95_ms": 0.0210691,
+      "p99_ms": 0.02257542,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B6.4_gsl_odeiv2_crosscheck",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 1.1891605,
+      "median_ms": 1.1812545000000003,
+      "p50_ms": 1.1812545000000003,
+      "p95_ms": 2.2713688,
+      "p99_ms": 2.27408656,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B6.5_symplectic_integrator",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.03233905,
+      "median_ms": 0.0322905,
+      "p50_ms": 0.0322905,
+      "p95_ms": 0.0354764,
+      "p99_ms": 0.03622728,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B7.1_radioactive_decay_newton_cooling",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.09764880000000001,
+      "median_ms": 0.080012,
+      "p50_ms": 0.080012,
+      "p95_ms": 0.2465811500000001,
+      "p99_ms": 0.35415382999999984,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B7.2_population_growth",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0983988,
+      "median_ms": 0.0985565,
+      "p50_ms": 0.0985565,
+      "p95_ms": 0.13462645,
+      "p99_ms": 0.13477008999999998,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B7.3_spring_damper",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.038943649999999996,
+      "median_ms": 0.0363215,
+      "p50_ms": 0.0363215,
+      "p95_ms": 0.04645350000000002,
+      "p99_ms": 0.06892669999999997,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B7.4_rlc_circuit",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0615766,
+      "median_ms": 0.059795,
+      "p50_ms": 0.059795,
+      "p95_ms": 0.06828920000000001,
+      "p99_ms": 0.08014823999999997,
+      "skipped": 0,
+      "status": {
+        "not supported": 20
+      },
+      "supported": 0,
+      "total": 20,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B7.5_mixing_tank",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.1820614,
+      "median_ms": 0.17864300000000002,
+      "p50_ms": 0.17864300000000002,
+      "p95_ms": 0.19767619999999994,
+      "p99_ms": 0.21767603999999996,
+      "skipped": 0,
+      "status": {
+        "not supported": 15
+      },
+      "supported": 0,
+      "total": 15,
+      "unsupported": 15
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "B7.6_series_solution",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.017425866666666668,
+      "median_ms": 0.017065999999999998,
+      "p50_ms": 0.017065999999999998,
+      "p95_ms": 0.0195262,
+      "p99_ms": 0.020368439999999998,
+      "skipped": 0,
+      "status": {
+        "not supported": 15
+      },
+      "supported": 0,
+      "total": 15,
+      "unsupported": 15
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ODEExt.ComplexForced",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0312752,
+      "median_ms": 0.030862,
+      "p50_ms": 0.030862,
+      "p95_ms": 0.032267199999999996,
+      "p99_ms": 0.03229504,
+      "skipped": 0,
+      "status": {
+        "not supported": 5
+      },
+      "supported": 0,
+      "total": 5,
+      "unsupported": 5
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ODEExt.ComplexNonlinear",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0225237,
+      "median_ms": 0.021957499999999998,
+      "p50_ms": 0.021957499999999998,
+      "p95_ms": 0.02491705,
+      "p99_ms": 0.02545381,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ODEExt.ComplexScalar",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0215276,
+      "median_ms": 0.020732,
+      "p50_ms": 0.020732,
+      "p95_ms": 0.024580849999999998,
+      "p99_ms": 0.02491457,
+      "skipped": 0,
+      "status": {
+        "not supported": 10
+      },
+      "supported": 0,
+      "total": 10,
+      "unsupported": 10
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ODEExt.ComplexSystems",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0588364,
+      "median_ms": 0.059987,
+      "p50_ms": 0.059987,
+      "p95_ms": 0.063033,
+      "p99_ms": 0.06398759999999999,
+      "skipped": 0,
+      "status": {
+        "not supported": 25
+      },
+      "supported": 0,
+      "total": 25,
+      "unsupported": 25
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ODEExt.Coupled3D",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.05013957142857143,
+      "median_ms": 0.049595,
+      "p50_ms": 0.049595,
+      "p95_ms": 0.0519325,
+      "p99_ms": 0.0521881,
+      "skipped": 0,
+      "status": {
+        "not supported": 7
+      },
+      "supported": 0,
+      "total": 7,
+      "unsupported": 7
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ODEExt.DelayDifferential",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.01785892,
+      "median_ms": 0.017574000000000003,
+      "p50_ms": 0.017574000000000003,
+      "p95_ms": 0.0197678,
+      "p99_ms": 0.021169679999999996,
+      "skipped": 0,
+      "status": {
+        "not supported": 25
+      },
+      "supported": 0,
+      "total": 25,
+      "unsupported": 25
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ODEExt.EulerTop",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0376895,
+      "median_ms": 0.0373475,
+      "p50_ms": 0.0373475,
+      "p95_ms": 0.039070999999999995,
+      "p99_ms": 0.039283,
+      "skipped": 0,
+      "status": {
+        "not supported": 6
+      },
+      "supported": 0,
+      "total": 6,
+      "unsupported": 6
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ODEExt.Forced3D",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.058928714285714286,
+      "median_ms": 0.058147000000000004,
+      "p50_ms": 0.058147000000000004,
+      "p95_ms": 0.061329999999999996,
+      "p99_ms": 0.061428399999999994,
+      "skipped": 0,
+      "status": {
+        "not supported": 7
+      },
+      "supported": 0,
+      "total": 7,
+      "unsupported": 7
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ODEExt.HighDimensional",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.06343293333333333,
+      "median_ms": 0.063321,
+      "p50_ms": 0.063321,
+      "p95_ms": 0.0654566,
+      "p99_ms": 0.06604012,
+      "skipped": 0,
+      "status": {
+        "not supported": 15
+      },
+      "supported": 0,
+      "total": 15,
+      "unsupported": 15
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ODEExt.HighOrder",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.05860768,
+      "median_ms": 0.058138,
+      "p50_ms": 0.058138,
+      "p95_ms": 0.0609752,
+      "p99_ms": 0.061746279999999994,
+      "skipped": 0,
+      "status": {
+        "not supported": 25
+      },
+      "supported": 0,
+      "total": 25,
+      "unsupported": 25
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ODEExt.OscillatorChain",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0860238,
+      "median_ms": 0.08517,
+      "p50_ms": 0.08517,
+      "p95_ms": 0.0898726,
+      "p99_ms": 0.09076412,
+      "skipped": 0,
+      "status": {
+        "not supported": 15
+      },
+      "supported": 0,
+      "total": 15,
+      "unsupported": 15
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ODEExt.PDESeparation",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.0264284,
+      "median_ms": 0.027614,
+      "p50_ms": 0.027614,
+      "p95_ms": 0.0341154,
+      "p99_ms": 0.03483504,
+      "skipped": 0,
+      "status": {
+        "not supported": 25
+      },
+      "supported": 0,
+      "total": 25,
+      "unsupported": 25
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "category": "ODEExt.SturmLiouville",
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.40335716,
+      "median_ms": 0.370601,
+      "p50_ms": 0.370601,
+      "p95_ms": 0.5742138,
+      "p99_ms": 0.59238388,
+      "skipped": 0,
+      "status": {
+        "not supported": 25
+      },
+      "supported": 0,
+      "total": 25,
+      "unsupported": 25
+    }
+  ],
+  "cost_class": "",
+  "coverage": 56.57142857142857,
+  "coverage_percent": 56.57142857142857,
+  "domains": [
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "coverage_percent": 98.0,
+      "domain": "algebra",
+      "mean_ms": 11.955517093,
+      "median_ms": 3.6977675000000003,
+      "p50_ms": 3.6977675000000003,
+      "p95_ms": 54.305657249999925,
+      "p99_ms": 99.37022421999998,
+      "skipped": 0,
+      "status": {
+        "not supported": 20,
+        "pass": 980
+      },
+      "supported": 980,
+      "total": 1000,
+      "unsupported": 20
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "coverage_percent": 0.0,
+      "domain": "geometry",
+      "mean_ms": 0.019584918,
+      "median_ms": 0.01795,
+      "p50_ms": 0.01795,
+      "p95_ms": 0.02730835,
+      "p99_ms": 0.04200702999999993,
+      "skipped": 0,
+      "status": {
+        "not supported": 500
+      },
+      "supported": 0,
+      "total": 500,
+      "unsupported": 500
+    },
+    {
+      "accuracy_on_supported_percent": 100.0,
+      "coverage_percent": 100.0,
+      "domain": "linear_algebra",
+      "mean_ms": 1.529037593,
+      "median_ms": 0.490497,
+      "p50_ms": 0.490497,
+      "p95_ms": 5.3093537499999925,
+      "p99_ms": 14.724475469999971,
+      "skipped": 0,
+      "status": {
+        "pass": 1000
+      },
+      "supported": 1000,
+      "total": 1000,
+      "unsupported": 0
+    },
+    {
+      "accuracy_on_supported_percent": 0.0,
+      "coverage_percent": 0.0,
+      "domain": "ode",
+      "mean_ms": 0.272262839,
+      "median_ms": 0.058461500000000007,
+      "p50_ms": 0.058461500000000007,
+      "p95_ms": 1.4269228500000002,
+      "p99_ms": 2.23619917,
+      "skipped": 0,
+      "status": {
+        "not supported": 1000
+      },
+      "supported": 0,
+      "total": 1000,
+      "unsupported": 1000
+    }
+  ],
+  "engine": "sympy",
+  "engine_version": "sympy-1.14.0",
+  "environment": {
+    "cwd": "/home/RooTx/Desktop/mathematical-benchmark",
+    "keep_pass_payloads": false,
+    "peak_rss_kb": 158452.0
+  },
+  "generated_at": "2026-12-30T08:47:52.812Z",
+  "hard_failures": 0,
+  "oracle_mode": "live",
+  "peak_rss_kb": 158452.0,
+  "profile": "full",
+  "run_id": "18f5fbca5fc3827e",
+  "schema_version": "2",
+  "seed": 20261224,
+  "skipped": 0,
+  "summary": {
+    "Crash": 0,
+    "ERROR": 0,
+    "FAIL": 0,
+    "INVALID_TEST": 0,
+    "OOM": 0,
+    "TIMEOUT": 0,
+    "not supported": 1520,
+    "pass": 1980,
+    "wrong engine answer": 0
+  },
+  "supported": 1980,
+  "timing": {
+    "iqr_ms": 1.8703245000000002,
+    "mad_ms": 0.36145000000000005,
+    "mean_ms": 3.933317138285714,
+    "median_ms": 0.38061,
+    "p50_ms": 0.38061,
+    "p95_ms": 16.973608349999957,
+    "p99_ms": 84.71708392000001,
+    "total_elapsed_ms": 13766.609983999977
+  },
+  "total": 3500,
+  "unsupported": 1520
+}

@@ -1,0 +1,50 @@
+{
+  "license": "GPL-3.0-or-later",
+  "spec_version": 1,
+  "markers": {
+    "__set__": {
+      "description": "Marks an array as an unordered set. Duplicates are ignored and cardinality is compared after deduplication.",
+      "example": {"__set__": [{"x": 1, "y": 2}, {"x": 3, "y": 4}]}
+    },
+    "__multiset__": {
+      "description": "Marks an array as an unordered multiset. Multiplicity is preserved and elements are matched by bipartite matching within tolerance.",
+      "example": {"__multiset__": [1, 1, 2]}
+    }
+  },
+  "common_fields": {
+    "solutions": {"type": "array", "shape": "objects", "description": "Canonical solution rows, e.g. [{x:..,y:..,z:..}]. Use __set__ for unordered systems."},
+    "finite_solutions": {"type": "array", "description": "Finite solution set; empty array means no solution."},
+    "solution_set": {"type": "array", "description": "Canonical solution set; empty array means no solution."},
+    "root_set": {"type": "array", "description": "Polynomial roots with multiplicity; unordered matching with tolerance."},
+    "gcd": {"type": "integer"},
+    "gcd_fib": {"type": "integer"},
+    "cassini": {"type": "integer", "description": "+1 or -1 Cassini sign."},
+    "is_prime": {"type": "boolean"},
+    "inverse": {"type": "integer"},
+    "binomial": {"type": "integer"},
+    "value": {"type": "number|string", "description": "Scalar or symbolic result."},
+    "catalan": {"type": "integer"},
+    "stirling": {"type": "integer"},
+    "sum": {"type": "number|string"},
+    "fermat": {"type": "integer"},
+    "wilson_minus_one": {"type": "boolean"},
+    "p": {"type": "integer"},
+    "a": {"type": "integer"},
+    "poly": {"type": "string"},
+    "factorization": {"type": "string|object"},
+    "mod": {"type": "integer"},
+    "x": {"type": "number|string", "description": "First state component or polynomial variable."},
+    "y": {"type": "number|string", "description": "Second state component."},
+    "theta": {"type": "number", "description": "Pendulum angle at the requested time."},
+    "omega": {"type": "number", "description": "Pendulum angular velocity at the requested time."},
+    "legendre": {"type": "integer", "description": "-1, 0 or 1 Legendre symbol."},
+    "primitive_root": {"type": "integer"},
+    "conjugate": {"type": "array", "description": "Quaternion conjugate [w,x,y,z]."},
+    "expanded": {"type": "object", "description": "Expanded expression coefficients or terms."},
+    "factored": {"type": "object", "description": "Factored expression structure."},
+    "simplified": {"type": "object", "description": "Simplified residuals or canonical expression."},
+    "convergent": {"type": "boolean"},
+    "limit": {"type": "number|string"},
+    "series_value": {"type": "number|string"}
+  }
+}

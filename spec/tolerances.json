@@ -1,0 +1,13 @@
+{
+  "license": "GPL-3.0-or-later",
+  "spec_version": 1,
+  "tolerances": {
+    "exact": {"abs": 0.0, "rel": 0.0, "description": "No numeric approximation."},
+    "strict": {"abs": 1e-12, "rel": 1e-12, "description": "Exact rational/float identities."},
+    "numeric_standard": {"abs": 1e-9, "rel": 1e-8, "description": "Default numeric comparison when tolerances are omitted for numeric comparators."},
+    "numeric_tight": {"abs": 1e-9, "rel": 1e-8, "description": "Tight numeric checks."},
+    "numeric_moderate": {"abs": 1e-6, "rel": 1e-6, "description": "Moderate numeric checks."},
+    "numeric_coarse": {"abs": 1e-5, "rel": 1e-5, "description": "Coarse numeric checks for iterative or sampled results."},
+    "ode_numeric": {"abs": 1e-4, "rel": 1e-3, "description": "ODE numerical integration checks."}
+  }
+}

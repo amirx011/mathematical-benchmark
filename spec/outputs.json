@@ -1,0 +1,37 @@
+{
+  "license": "GPL-3.0-or-later",
+  "spec_version": 1,
+  "outputs": {
+    "answer_object": {
+      "solution": "optional human-readable string",
+      "fields": "structured canonical field object",
+      "candidates": "optional array of alternate representations"
+    },
+    "canonical_shapes": {
+      "solutions": {"solutions": {"__set__": [{"x": 0, "y": 0}]}},
+      "no_solution": {"finite_solutions": []},
+      "root_set": {"root_set": [1, 1, 2]},
+      "gcd": {"gcd": 12},
+      "fibonacci_identities": {"gcd_fib": 1, "cassini": 1},
+      "primality": {"is_prime": true},
+      "modular_inverse": {"inverse": 4},
+      "binomial": {"binomial": 10},
+      "sequence_value": {"value": 55},
+      "catalan": {"catalan": 42},
+      "stirling": {"stirling": 25},
+      "sum": {"sum": 5050},
+      "fermat_wilson": {"fermat": 1, "wilson_minus_one": true, "p": 7, "a": 2},
+      "fp_polynomial": {"poly": "x^2+1", "factorization": "(x+2)(x+3)", "mod": 5},
+      "crt": {"x": 123, "mod": 1001},
+      "legendre": {"legendre": 1, "a": 2, "p": 7},
+      "primitive_root": {"primitive_root": 3, "p": 7},
+      "quaternion_conjugate": {"conjugate": [1, -2, -3, -4]},
+      "expansion": {"expanded": {"coefficients": []}},
+      "factorization": {"factored": {"factors": []}},
+      "simplification": {"simplified": {"residual": "0"}},
+      "limit": {"limit": 2},
+      "series_convergence": {"convergent": true},
+      "series_sum": {"series_value": 1.5}
+    }
+  }
+}

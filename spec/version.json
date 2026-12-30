@@ -1,0 +1,13 @@
+{
+  "license": "GPL-3.0-or-later",
+  "name": "mathematical-benchmark-canonical-spec",
+  "spec_version": 1,
+  "catalog": {
+    "operations": "operations.json",
+    "inputs": "inputs.json",
+    "outputs": "outputs.json",
+    "comparators": "comparators.json",
+    "tolerances": "tolerances.json",
+    "fields": "fields.json"
+  }
+}

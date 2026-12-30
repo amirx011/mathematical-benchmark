@@ -1,0 +1,22 @@
+{
+  "license": "GPL-3.0-or-later",
+  "spec_version": 1,
+  "comparators": {
+    "exact": {"type": "structured", "description": "Exact JSON value comparison; structured objects match recursively against fields and support markers."},
+    "exact_int": {"type": "exact", "description": "Exact integer equality."},
+    "exact_rational": {"type": "exact", "description": "Exact rational equality."},
+    "exact_string": {"type": "exact", "description": "Exact string equality after canonical trimming."},
+    "discrete_exact": {"type": "exact", "description": "Exact integer/discrete answer comparison."},
+    "bool_exact": {"type": "exact", "description": "Exact boolean comparison."},
+    "fields": {"type": "structured", "aliases": ["named", "named_values", "topic_fields"], "description": "Structured named-field comparison with nested objects, arrays and markers."},
+    "root_set": {"type": "multiset", "description": "Unordered root multiset with numeric tolerance and multiplicity."},
+    "interval_set": {"type": "set", "description": "Unordered union of intervals."},
+    "symbolic": {"type": "symbolic", "description": "Symbolic equivalence or residual check."},
+    "symbolic_samples": {"type": "samples", "description": "Numeric agreement at sample points."},
+    "symbolic_samples_up_to_constant": {"type": "samples", "description": "Numeric agreement at sample points, with additive constant ignored."},
+    "real_tol": {"type": "numeric", "description": "Real scalar or array comparison within absolute/relative tolerance."},
+    "complex_tol": {"type": "numeric", "description": "Complex scalar or array comparison within tolerance."},
+    "vector_tol": {"type": "numeric", "description": "Vector comparison within tolerance."},
+    "matrix_tol": {"type": "numeric", "description": "Matrix comparison within tolerance."}
+  }
+}

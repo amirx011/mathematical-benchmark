@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+# Build trees and tool caches
+build/
+build-*/
+.cache/
+compile_commands.json
+
+# Python
+__pycache__/
+*.pyc
+
+# CI-generated logs and SARIF files
+reports/clang-tidy.log
+reports/codeql-*.log
+reports/codeql-*.sarif

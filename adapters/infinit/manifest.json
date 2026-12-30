@@ -1,0 +1,1351 @@
+{
+  "schema_version": "2",
+  "engine": "infinit",
+  "rules": [
+    {
+      "capability": "A7.6_log_complex_equivalence",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: calc:simplify expands log product/power identities via expandLogIdentities/expLogRules and answer is compared"
+    },
+    {
+      "capability": "A8.6_convergence_divergence#divergent_geometric",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: calc:series_test classifies divergent geometric series through classifySeries and answer is compared"
+    },
+    {
+      "capability": "A8.6_convergence_divergence#divergent_p_series",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: calc:series_test classifies divergent p-series through classifySeries and answer is compared"
+    },
+    {
+      "capability": "ComplexAlgebra.DeMoivre",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: calc simplify/expand and solve_complex expose complex trig identities and roots of unity"
+    },
+    {
+      "capability": "ComplexAlgebra.Polynomials",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: calc solve_complex exposes complex-coefficient root solving and answer is compared"
+    },
+    {
+      "capability": "ComplexAlgebra.Series",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: calc sums and partial fractions expose complex series semantics and answer is compared"
+    },
+    {
+      "capability": "ComplexAnalysis.Derivatives",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: complex_analysis topic route exposes Cauchy-Riemann/derivative semantics and answer is compared"
+    },
+    {
+      "capability": "ComplexAnalysis.Harmonic",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: complex_analysis topic route exposes harmonic semantics and answer is compared"
+    },
+    {
+      "capability": "ComplexAnalysis.Transcendental",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: complex_analysis topic route exposes transcendental semantics and answer is compared"
+    },
+    {
+      "capability": "ComplexAnalysis.CauchyIntegral",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: complex_analysis topic route exposes Cauchy integral semantics and answer is compared"
+    },
+    {
+      "capability": "ComplexAnalysis.Residue",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: complex_analysis topic route exposes residue semantics and answer is compared"
+    },
+    {
+      "capability": "MultivariateSystems.Elimination",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: calc solve_system exposes nonlinear elimination and answer is compared"
+    },
+    {
+      "capability": "MultivariateSystems.Triangular",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: calc solve_system exposes triangular nonlinear systems and answer is compared"
+    },
+    {
+      "capability": "MultivariateSystems.Resultant",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: geom_resultant_elim topic route exposes resultant/GCD semantics and answer is compared"
+    },
+    {
+      "capability": "Inequalities.Classical",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: calc_inequality_verify topic route exposes AM-GM/Cauchy/SOS inequality semantics and answer is compared"
+    },
+    {
+      "capability": "Optimization.Rayleigh",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: opt_rayleigh topic route exposes extremal Rayleigh semantics and answer is compared"
+    },
+    {
+      "capability": "Optimization.KKT",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: opt_kkt_qp topic route exposes KKT QP semantics and answer is compared"
+    },
+    {
+      "capability": "Optimization.Convex2D",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: opt_convex_2d topic route exposes convex quadratic semantics and answer is compared"
+    },
+    {
+      "capability": "Quaternions.Algebra",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: calc qmul/qconj/qnorm/qinv expose quaternion algebra and answer is compared"
+    },
+    {
+      "capability": "FiniteFields.FermatWilson",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: discrete_finite_field topic route exposes Fermat/Wilson semantics and answer is compared"
+    },
+    {
+      "capability": "FiniteFields.Polynomials",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: discrete_finite_field topic route exposes F_p polynomial factorization and answer is compared"
+    },
+    {
+      "capability": "FiniteFields.QuadraticResidues",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: discrete_finite_field topic route exposes Legendre/quadratic residue semantics and answer is compared"
+    },
+    {
+      "capability": "FiniteFields.Multiplicative",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: discrete_finite_field topic route exposes primitive-root/order semantics and answer is compared"
+    },
+    {
+      "capability": "B5.3_nonlinear_second_order",
+      "state": "NOT_EXPOSED",
+      "reason": "nonlinear second-order closed-form y(x) solutions are not exposed; the core only returns an implicit energy first integral"
+    },
+    {
+      "capability": "ODEExt.ComplexScalar",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: ode_complex topic route integrates complex scalar IVPs and answer is compared"
+    },
+    {
+      "capability": "ODEExt.ComplexNonlinear",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: ode_complex topic route integrates complex nonlinear IVPs and answer is compared"
+    },
+    {
+      "capability": "ODEExt.ComplexForced",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: ode_complex topic route integrates complex forced IVPs and answer is compared"
+    },
+    {
+      "capability": "ODEExt.ComplexSystems",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: ode_complex topic route integrates complex linear systems and answer is compared"
+    },
+    {
+      "capability": "ODEExt.HighOrder",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: direct ODE route solves 5th/6th-order constant-coefficient IVPs and returns a comparable symbolic solution"
+    },
+    {
+      "capability": "ODEExt.DelayDifferential",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: ode_dde topic route solves delay differential equations by method of steps and answer is compared"
+    },
+    {
+      "capability": "ComplexGeometry.Inversion",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: geom_complex_plane inversion case exposes the map and answer is compared"
+    },
+    {
+      "capability": "ComplexGeometry.Stereographic",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: geom_complex_plane stereographic case exposes the projection and answer is compared"
+    },
+    {
+      "capability": "ComplexGeometry.RootsOfUnity",
+      "state": "NOT_EXPOSED",
+      "reason": "geom_complex_plane has no roots_of_unity case; complex roots-of-unity geometry is not exposed"
+    },
+    {
+      "capability": "D1.7_block_schur_complement",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: linalg_schur_polar block_complement exposes the missing Schur complement block and answer is compared"
+    },
+    {
+      "capability": "D3.5_gershgorin_disks",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: linalg_gershgorin topic route exposes Gershgorin disk semantics and answer is compared"
+    },
+    {
+      "capability": "D6.1_gmp_rational_arithmetic",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: linalg_det evaluates the small rational payload with exact arithmetic and answer is compared"
+    },
+    {
+      "capability": "D6.2_exact_determinant",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: linalg_det evaluates exact rational/integer determinants and answer is compared"
+    },
+    {
+      "capability": "D6.3_exact_linear_system",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: linear_solve evaluates exact rational systems and answer is compared"
+    },
+    {
+      "capability": "D6.4_gmp_number_theory",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: discrete_gcd exposes exact integer GCD / B\u00e9zout arithmetic and answer is compared"
+    },
+    {
+      "capability": "D6.5_mpfr_high_precision_det",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: linalg_det evaluates the small rational determinant payload exactly and answer is compared"
+    },
+    {
+      "capability": "D6.6_mpfr_inverse_and_conditioning",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: linalg_inverse evaluates exact rational inverses and answer is compared"
+    },
+    {
+      "capability": "D7.4_kronecker_product",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: linalg_tensor_ops topic route exposes Kronecker/Hadamard semantics and answer is compared"
+    },
+    {
+      "capability": "D7.5_matrix_calculus_autodiff",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: linalg_matrix_calculus topic route exposes dual-number matrix derivatives and answer is compared"
+    },
+    {
+      "capability": "D7.6_vandermonde_circulant",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: linalg_structured topic route exposes Vandermonde/circulant semantics and answer is compared"
+    },
+    {
+      "capability": "D8.1_stochastic_markov",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: linalg_markov topic route exposes stationary/Markov semantics and answer is compared"
+    },
+    {
+      "capability": "D8.2_orthogonal_rotation",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: linalg_orthogonal topic route exposes orthogonal/rotation matrix semantics and answer is compared"
+    },
+    {
+      "capability": "D8.4_graph_laplacian_matrix_tree",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: linalg_graph topic route exposes Laplacian/spectral graph semantics and answer is compared"
+    },
+    {
+      "capability": "TensorAlgebra.HadamardKronecker",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: linalg_tensor_ops topic route exposes Hadamard/Kronecker tensor semantics and answer is compared"
+    },
+    {
+      "capability": "ComplexLinearAlgebra.Decompositions#complex_svd",
+      "state": "NOT_EXPOSED",
+      "reason": "complex SVD decomposition is not exposed by the public ABI: internal complexSvd is not public and linalg_svd/linalg_numeric_svd reject complex inputs"
+    },
+    {
+      "capability": "ComplexLinearAlgebra.MatrixFunctions#integer_power",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: linalg_power accepts symbolic/complex matrices and integer exponent k, and answer is compared"
+    },
+    {
+      "capability": "C1.1_distance_midpoint",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: geometry route exposes these semantics and the answer is compared"
+    },
+    {
+      "capability": "C1.5_betweenness",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: geometry route exposes these semantics and the answer is compared"
+    },
+    {
+      "capability": "C2.3_parallel_perpendicular",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: geometry route exposes these semantics and the answer is compared"
+    },
+    {
+      "capability": "C2.6_line_circle_intersection",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: geometry route exposes these semantics and the answer is compared"
+    },
+    {
+      "capability": "C2.8_chord_length",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: geometry route exposes these semantics and the answer is compared"
+    },
+    {
+      "capability": "C2.10_point_segment_distance",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: geometry route exposes these semantics and the answer is compared"
+    },
+    {
+      "capability": "C2.11_parallel_line_distance",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: geometry route exposes these semantics and the answer is compared"
+    },
+    {
+      "capability": "C6.2_point_polygon_distance",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: geometry route exposes these semantics and the answer is compared"
+    },
+    {
+      "capability": "C6.3_segment_intersection",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: geometry route exposes these semantics and the answer is compared"
+    },
+    {
+      "capability": "C6.4_polygon_union",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: geometry route exposes these semantics and the answer is compared"
+    },
+    {
+      "capability": "C6.5_3d_triangle_tetrahedron",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: geometry route exposes these semantics and the answer is compared"
+    },
+    {
+      "capability": "C6.6_bounding_box_envelope",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: geometry route exposes these semantics and the answer is compared"
+    },
+    {
+      "capability": "C7.3_polyline_turning",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: geometry route exposes these semantics and the answer is compared"
+    },
+    {
+      "capability": "ComplexGeometry.ConformalAngle",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: exposed core geometry/transform route and answer is compared"
+    },
+    {
+      "capability": "ComplexGeometry.Mobius",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: exposed core geometry/transform route and answer is compared"
+    },
+    {
+      "capability": "Geometry3D.Lines",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: exposed core geometry/transform route and answer is compared"
+    },
+    {
+      "capability": "Geometry3D.LineSphere",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: exposed core geometry/transform route and answer is compared"
+    },
+    {
+      "capability": "Geometry3D.Tetrahedron",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: exposed core geometry/transform route and answer is compared"
+    },
+    {
+      "capability": "Geometry3D.QuaternionSO3",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: exposed core geometry/transform route and answer is compared"
+    },
+    {
+      "capability": "Geometry3D.QuaternionSlerp",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: exposed core geometry/transform route and answer is compared"
+    },
+    {
+      "capability": "Geometry3D.RotationBetweenVectors",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: exposed core geometry/transform route and answer is compared"
+    },
+    {
+      "capability": "Quaternions.Rotation",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: exposed core geometry/transform route and answer is compared"
+    },
+    {
+      "capability": "A2.6_complex_roots",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: calc solve_complex returns complex roots and answer is compared"
+    },
+    {
+      "capability": "A3.1_complex_arithmetic",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: exposed calc route returns a comparable answer"
+    },
+    {
+      "capability": "A3.2_complex_polynomial_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: exposed calc route returns a comparable answer"
+    },
+    {
+      "capability": "A3.3_conjugate_polar_modulus",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: exposed calc route returns a comparable answer"
+    },
+    {
+      "capability": "A3.4_roots_of_unity",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: exposed calc route returns a comparable answer"
+    },
+    {
+      "capability": "A3.5_complex_exp_log_euler",
+      "state": "SUPPORTED",
+      "reason": "reviewed supported: exposed calc route returns a comparable answer"
+    },
+    {
+      "capability": "A1.1_linear_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A1.2_quadratic_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A1.3_polynomial_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A1.4_rational_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A1.5_radical_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A1.6_absolute_value_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A1.7_polynomial_inequalities",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A1.8_systems_of_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A2.1_cubic_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A2.2_quartic_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A2.3_higher_degree_polynomials",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A2.4_repeated_roots_multiplicity",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A2.5_polynomial_factorization",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A4.1_exponential_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A4.2_logarithmic_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A4.3_trigonometric_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A4.4_inverse_trigonometric",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A4.5_hyperbolic_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A4.6_mixed_transcendental",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A5.1_polynomial_integration",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A5.2_integration_by_parts",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A5.3_rational_partial_fractions",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A5.4_trigonometric_integration",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A5.5_exponential_logarithmic_integrals",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A5.6_radical_integrals",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A5.7_inverse_trigonometric_integrals",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A5.8_definite_improper_integrals",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A6.1_polynomial_higher_derivatives",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A6.2_product_rule",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A6.3_quotient_rule",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A6.4_chain_rule",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A6.5_trig_derivatives",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A6.6_exponential_logarithmic_derivatives",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A6.7_parametric_implicit_differentiation",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A7.1_polynomial_expansion",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A7.2_factorization",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A7.3_rational_simplification",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A7.4_radical_simplification",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A7.5_trigonometric_identities",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A8.1_finite_limits",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A8.2_unbounded_limits",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A8.3_one_sided_limits",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A8.4_indeterminate_lhopital",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A8.5_taylor_maclaurin_series",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "A8.6_convergence_divergence",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "NumberTheory.GMP",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "NumberTheory.Modular",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "NumberTheory.Combinatorics",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "Sequences.FibonacciPell",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "Combinatorics.Binomial",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "Sequences.Catalan",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "Combinatorics.Stirling",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "Sequences.Sums",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "FiniteFields.CRT",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "MultivariateAlgebra.Identities",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "MultivariateAlgebra.QuadraticForms",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B1.1_separable_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B1.2_first_order_linear",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B1.3_homogeneous_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B1.4_exact_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B1.5_integrating_factor",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B1.6_bernoulli_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B1.7_initial_value_problems",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B2.1_distinct_real_roots",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B2.2_repeated_root",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B2.3_complex_roots",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B2.4_polynomial_rhs",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B2.5_nonhomogeneous_exp_trig",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B2.6_euler_cauchy",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B2.7_boundary_value_problems",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B3.1_third_order_constant_coefficients",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B3.2_fourth_order_constant_coefficients",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B3.3_reduction_of_order",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B3.4_systems_of_odes",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B3.5_coupled_systems_conversion",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B4.1_stiff_scalar_relaxation",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B4.2_stiff_linear_systems",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B4.3_stiff_nonlinear_tracking",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B4.4_implicit_method_stability",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B4.5_boundary_layers",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B5.1_nonlinear_autonomous",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B5.2_riccati_equations",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B5.4_pendulum_energy",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B5.5_lotka_volterra",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B6.1_convergence_orders",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B6.2_adaptive_rk45_dopri5",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B6.3_adaptive_error_control",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B6.4_gsl_odeiv2_crosscheck",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B6.5_symplectic_integrator",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B7.1_radioactive_decay_newton_cooling",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B7.2_population_growth",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B7.3_spring_damper",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B7.4_rlc_circuit",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B7.5_mixing_tank",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "B7.6_series_solution",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "ODEExt.Coupled3D",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "ODEExt.Forced3D",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "ODEExt.EulerTop",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "ODEExt.HighDimensional",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "ODEExt.OscillatorChain",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "ODEExt.SturmLiouville",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "ODEExt.PDESeparation",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C1.2_section_formula",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C1.3_triangle_area",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C1.4_triangle_angles",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C1.6_projection_reflection",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C1.7_vector_angle",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C1.8_regular_polygon_circle",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C2.1_line_through_points",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C2.2_line_intersection",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C2.4_point_line_distance",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C2.5_circle_through_three_points",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C2.7_two_circle_intersection",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C2.9_reflection_across_line",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C3.1_circumcenter_law_of_sines",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C3.2_incenter_inradius",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C3.3_orthocenter",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C3.4_centroid_euler_line",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C3.5_law_of_cosines",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C3.6_triangle_classification",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C3.7_area_height_triangle_inequality",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C4.1_polygon_area_perimeter",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C4.2_convex_hull",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C4.3_point_in_polygon",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C4.4_regular_polygon_metrics",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C4.5_polygon_centroid",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C4.6_polygon_transform_invariants",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C5.1_ellipse_geometry",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C5.2_parabola_focus_directrix",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C5.3_hyperbola_geometry",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C5.4_affine_transform_composition",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C5.5_affine_area_scaling",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C5.6_3d_vector_identities",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C5.7_line_plane_intersection",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C5.8_sphere_plane_cut",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C5.9_arc_length_integral",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C6.1_polygon_intersection",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C7.1_bezier_curve",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "C7.2_curvature_torsion",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "Geometry3D.Planes",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "Geometry3D.SkewLines",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "Geometry3D.PlaneIntersection",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "Geometry3D.PlaneFromPoints",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "Geometry3D.SphereFromPoints",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "Geometry3D.Rodrigues",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "DifferentialGeometry.Frenet",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "DifferentialGeometry.PlaneCurve",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "DifferentialGeometry.SurfaceCurvature",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "BoostGeometry.Advanced",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D1.1_matrix_multiplication",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D1.2_determinant_properties",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D1.3_inverse_identities",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D1.4_rank_nullity",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D1.5_trace_identities",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D1.6_matrix_powers_cayley_hamilton",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D1.8_complex_adjoint_identities",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D2.1_square_linear_system",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D2.2_least_squares",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D2.3_underdetermined_min_norm",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D2.4_singular_system_consistency",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D2.5_tridiagonal_systems",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D2.6_cholesky_spd_systems",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D2.7_lu_factorization",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D3.1_symmetric_eigen",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D3.2_general_eigen",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D3.3_eigenvalue_transforms",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D3.4_spectral_functional_calculus",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D3.6_complex_hermitian",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D3.7_generalized_symmetric_eigen",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D4.1_svd_reconstruction",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D4.2_moore_penrose_pseudoinverse",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D4.3_numerical_rank_svd",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D4.4_low_rank_approximation",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D4.5_qr_decomposition",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D4.6_polar_decomposition",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D4.7_matrix_norms",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D5.1_vector_norm_equivalence",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D5.2_condition_numbers",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D5.3_conjugate_gradient_sparse",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D5.4_backward_error_perturbation",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D7.1_matrix_exponential",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D7.2_matrix_sqrt_log_power",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D7.3_diagonal_matrix_functions",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "D8.3_projection_matrices",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "ComplexLinearAlgebra.LinearSystems",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "ComplexLinearAlgebra.Decompositions",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "ComplexLinearAlgebra.HermitianUnitaryNormal",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "ComplexLinearAlgebra.MatrixFunctions",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "MatrixEquations.SylvesterLyapunov",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "NumericalLinearAlgebra.SparseIterative",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "MatrixAnalysis.JordanDefective",
+      "state": "SUPPORTED",
+      "reason": "reviewed default: capability route is exercised and answer compared"
+    }
+  ]
+}

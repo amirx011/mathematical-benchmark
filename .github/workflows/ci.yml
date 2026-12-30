@@ -1,0 +1,183 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  JOBS: "2"
+
+jobs:
+  build-and-test:
+    name: Release build, ctest, and SymPy verification
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install build and verification dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            cmake g++ make libeigen3-dev libboost-all-dev \
+            libgsl-dev libgmp-dev libmpfr-dev nlohmann-json3-dev
+          python3 -m pip install --upgrade pip
+          python3 -m pip install sympy==1.14.0 numpy scipy jsonschema
+      - name: Build, ctest, and verify SymPy reports
+        env:
+          MB_ENGINE: sympy
+        run: bash scripts/ci_release_verify.sh
+      - name: Build capability matrix
+        run: python3 scripts/build_capability_matrix.py --engine sympy --output build/capability_matrix.sympy.json
+      - name: Upload verification artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sympy-verification-reports
+          if-no-files-found: ignore
+          path: |
+            reports/results.sympy.*
+            reports/summary.sympy.json
+            reports/VERIFICATION_REPORT.sympy.md
+            build/capability_matrix.sympy.json
+
+  clang-tidy:
+    name: clang-tidy static analysis
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build and clang-tidy dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            cmake g++ make libeigen3-dev libboost-all-dev \
+            libgsl-dev libgmp-dev libmpfr-dev nlohmann-json3-dev \
+            clang-tidy clang-tools
+      - name: Configure and build compile commands
+        run: |
+          cmake -S . -B build/tidy \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+          cmake --build build/tidy -j"${JOBS}" --target mathematical_benchmark
+      - name: Run clang-tidy gate
+        run: |
+          set -euo pipefail
+          mkdir -p reports
+          TIDY_RUNNER="$(command -v run-clang-tidy || true)"
+          if [ -z "$TIDY_RUNNER" ]; then
+            TIDY_RUNNER="$(find /usr/lib/llvm-* /usr/share -name run-clang-tidy.py -type f 2>/dev/null | sort -V | tail -n1)"
+          fi
+          if [ -z "$TIDY_RUNNER" ]; then
+            echo "run-clang-tidy not found" >&2
+            exit 2
+          fi
+          if [ -x "$TIDY_RUNNER" ]; then
+            RUNNER=("$TIDY_RUNNER")
+          else
+            RUNNER=(python3 "$TIDY_RUNNER")
+          fi
+          "${RUNNER[@]}" -p build/tidy -j "${JOBS}" -quiet \
+            -warnings-as-errors='bugprone-*,clang-analyzer-*' \
+            '^(.*/)?(src|suites)/' 2>&1 | tee reports/clang-tidy.log
+      - name: Upload clang-tidy log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: clang-tidy-log
+          if-no-files-found: ignore
+          path: reports/clang-tidy.log
+
+  sanitizers:
+    name: ASan + UBSan verification
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install sanitizer and verification dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            cmake clang make libeigen3-dev libboost-all-dev \
+            libgsl-dev libgmp-dev libmpfr-dev nlohmann-json3-dev
+          python3 -m pip install --upgrade pip
+          python3 -m pip install sympy==1.14.0 numpy scipy jsonschema
+      - name: Run sanitizer verification
+        env:
+          MB_ENGINE: sympy
+        run: bash scripts/ci_sanitizers.sh
+      - name: Upload sanitizer report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sanitizer-reports
+          if-no-files-found: ignore
+          path: build/sanitize-out/reports/*
+
+  codeql:
+    name: CodeQL (${{ matrix.language }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    permissions:
+      contents: read
+      security-events: write
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - language: cpp
+            build-mode: manual
+          - language: python
+            build-mode: none
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install C++ build dependencies
+        if: matrix.language == 'cpp'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            cmake g++ make libeigen3-dev libboost-all-dev \
+            libgsl-dev libgmp-dev libmpfr-dev nlohmann-json3-dev
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@v3
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: ${{ matrix.build-mode }}
+      - name: Build C++ for CodeQL
+        if: matrix.language == 'cpp'
+        run: |
+          cmake -S . -B build/codeql \
+            -DCMAKE_BUILD_TYPE=None \
+            -DENABLE_OPTIMIZATION=OFF \
+            -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+          cmake --build build/codeql -j"${JOBS}"
+      - name: Run CodeQL analysis
+        uses: github/codeql-action/analyze@v3
+        with:
+          category: /language:${{ matrix.language }}
+          upload: false
+          output: reports/codeql-${{ matrix.language }}.sarif
+      - name: Check SARIF error gate
+        run: python3 scripts/check_sarif.py reports/codeql-${{ matrix.language }}.sarif
+      - name: Upload SARIF artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: codeql-${{ matrix.language }}-sarif
+          if-no-files-found: ignore
+          path: reports/codeql-${{ matrix.language }}.sarif

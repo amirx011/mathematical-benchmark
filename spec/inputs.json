@@ -1,0 +1,161 @@
+{
+  "license": "GPL-3.0-or-later",
+  "spec_version": 1,
+  "inputs": {
+    "calc_problem": {
+      "operations": ["calc.*"],
+      "fields": {
+        "expression": "string",
+        "action": "optional string (solve_complex, solve_system, expand, factor, simplify, limit, series_test, sum, qconj, taylor, complex_cholesky)",
+        "explicit_numeric": "optional boolean"
+      }
+    },
+    "ode_direct": {
+      "operation": "ode.solve",
+      "fields": {"input": "string"}
+    },
+    "ode_numeric": {
+      "operations": ["ode.numeric", "ode.numeric_system", "ode.stiff", "ode.complex", "ode.nonlinear_pendulum", "ode.predator_prey", "ode.dde"],
+      "fields": {
+        "f": "rhs string", "f1": "system component string", "g": "gravity", "L": "length",
+        "rhs": "delay differential equation text", "history": "history function or value",
+        "tau": "delay", "steps_per_tau": "optional integer",
+        "x0": "initial independent variable", "xend": "final independent variable",
+        "y0": "initial value", "z0": "complex or second initial value",
+        "t0": "initial time", "tend": "final time", "t": "evaluation time",
+        "theta0": "initial angle", "omega0": "initial angular velocity",
+        "v0": "optional initial velocity", "atol": "optional absolute tolerance",
+        "rtol": "optional relative tolerance", "h": "optional step size"
+      }
+    },
+    "ode_ivp": {
+      "operation": "ode.ivp",
+      "fields": {
+        "equation": "explicit first-order ODE string",
+        "unknown": "dependent variable name",
+        "variable": "independent variable name",
+        "parameters": "object of numeric model parameters",
+        "initial_conditions": "object mapping derivative order (y0, dy0, ...) to value",
+        "at": "evaluation point"
+      }
+    },
+    "ode_boundary": {
+      "operations": ["ode.bvp_symbolic", "ode.bvp_nonhomogeneous", "ode.sturm_liouville"],
+      "fields": {
+        "equation": "explicit ODE string", "f": "forcing function", "p": "coefficient function",
+        "q": "zeroth-order coefficient", "w": "weight function", "a": "left endpoint",
+        "b": "right endpoint", "alpha": "left boundary value", "beta": "right boundary value",
+        "alpha1": "left Robin coefficient", "alpha2": "left Robin value",
+        "beta1": "right Robin coefficient", "beta2": "right Robin value",
+        "N": "term or grid count", "K": "eigenvalue index"
+      }
+    },
+    "ode_series_convergence": {
+      "operations": ["ode.series_solution", "ode.numerical_convergence"],
+      "fields": {
+        "p": "coefficient of y", "q": "coefficient of y'", "terms": "series term count",
+        "x0": "series/initial point", "exact": "exact solution string", "f": "ODE rhs string",
+        "h": "step size", "method": "numeric integrator name", "n": "step count", "y0": "initial value"
+      }
+    },
+    "pde_solve": {
+      "operation": "pde.solve",
+      "fields": {
+        "equation": "canonical PDE string",
+        "initial_condition": "initial profile string",
+        "initial_velocity": "optional wave initial velocity string",
+        "boundary_condition": "boundary data string",
+        "parameters": "object of PDE coefficients (for example alpha or c)",
+        "spatial_domain": "[start, end] interval",
+        "spatial_domain_x": "[start, end] x interval",
+        "spatial_domain_y": "[start, end] y interval",
+        "time": "evaluation time", "evaluation_point": "spatial evaluation point",
+        "terms": "series term count"
+      }
+    },
+    "geometry_topics": {
+      "operations": ["geom.*"],
+      "fields": {
+        "a": "point [x, y]", "b": "point [x, y]", "c": "point [x, y]", "d": "point [x, y]",
+        "point": "point [x, y] or [x, y, z]", "line_a": "first point on a line",
+        "line_b": "second point on a line", "m": "section numerator", "n": "section denominator",
+        "p": "betweenness or polynomial parameter", "vertices": "array of 2D/3D vertices",
+        "polygon": "array of [x, y] points", "polygon_a": "first polygon", "polygon_b": "second polygon",
+        "points": "array of [x, y] points", "center": "circle center [x, y]", "radius": "circle radius",
+        "r1": "first circle radius", "r2": "second circle radius",
+        "c1": "first circle center, or general line coefficient c",
+        "c2": "second circle center, or second-line coefficient c",
+        "a1": "general line coefficient a or first line field",
+        "b1": "general line coefficient b or second line field",
+        "a2": "second-line coefficient a", "b2": "second-line coefficient b",
+        "matrix": "homogeneous transform", "t": "curve parameter", "var": "differentiation variable",
+        "at": "evaluation parameter", "form": "coordinate differential form",
+        "u0": "first surface parameter", "v0": "second surface parameter",
+        "x": "coordinate function", "y": "coordinate function", "z": "coordinate function",
+        "f": "surface or scalar function", "kind": "transform kind", "case": "subcase selector"
+      }
+    },
+    "linalg_topics": {
+      "operations": ["linalg.*"],
+      "fields": {
+        "matrix": "2D numeric array", "rhs": "array", "n": "dimension",
+        "m": "rows/columns", "matrix_a": "2D array", "matrix_b": "2D array",
+        "matrix_c": "2D array", "matrix_q": "2D array", "basis": "2D basis array",
+        "mod": "modulus", "method": "optional method selector",
+        "operation": "matrix operation selector", "order": "matrix/tensor order",
+        "power": "matrix exponent", "target_rank": "optional integer",
+        "oversample": "optional integer", "power_iterations": "optional integer",
+        "max_iter": "optional integer", "tol": "optional tolerance",
+        "nodes": "graph nodes", "edges": "graph edges", "laplacian": "graph Laplacian",
+        "split": "optional split dimension", "mode": "optional projection mode"
+      }
+    },
+    "norm_topics": {
+      "operations": ["linalg.norm", "linalg.numeric_norm"],
+      "fields": {"matrix": "2D array or row-vector payload", "vector": "array", "p": "norm order"}
+    },
+    "finite_fields": {
+      "operations": ["discrete.finite_field", "discrete.isprime", "discrete.crt", "discrete.gcd", "discrete.modinv"],
+      "fields": {
+        "p": "prime modulus", "a": "integer residue/base", "b": "integer",
+        "mods": "moduli array", "rems": "remainders array", "moduli": "moduli array",
+        "residues": "remainders array", "poly": "polynomial coefficient list or expression",
+        "task": "finite-field task selector", "var": "polynomial variable", "m": "modulus"
+      }
+    },
+    "symbolic_actions": {
+      "operations": ["calc.expand", "calc.factor", "calc.simplify", "calc.limit", "calc.series_test", "calc.sum", "calc.taylor", "calc.solve_complex", "calc.solve_system", "calc.qconj", "calc.complex_cholesky"],
+      "fields": {
+        "expression": "string", "action": "string", "var": "variable name",
+        "point": "limit point", "direction": "optional string", "terms": "series/sum bounds",
+        "n": "index upper bound or parameter", "kind": "optional convergence-test kind"
+      }
+    },
+    "discrete_combinatorics": {
+      "operations": ["discrete.gcd", "discrete.isprime", "discrete.modinv", "discrete.crt", "discrete.catalan", "discrete.combinations", "discrete.stirling", "discrete.recurrence", "discrete.finite_field"],
+      "fields": {
+        "a": "integer", "b": "integer", "m": "integer modulus", "n": "integer",
+        "k": "integer parameter", "mods": "moduli array", "rems": "remainders array",
+        "poly": "polynomial expression", "task": "recurrence or field task",
+        "initials": "recurrence initial values", "coeffs": "recurrence coefficients",
+        "index": "recurrence index"
+      }
+    },
+    "inequality_optimization": {
+      "operations": ["ineq.verify", "opt.rayleigh", "opt.convex_2d", "opt.kkt_qp"],
+      "fields": {
+        "expr": "inequality expression", "kind": "inequality family", "values": "substitution values",
+        "matrix": "symmetric matrix", "v": "Rayleigh test vector", "c": "linear objective vector",
+        "matrix_q": "quadratic objective matrix", "matrix_a": "constraint matrix", "rhs": "constraint rhs"
+      }
+    },
+    "analysis_complex": {
+      "operation": "analysis.complex",
+      "fields": {
+        "case": "complex-analysis case selector", "R": "radius", "r": "radius parameter",
+        "order": "pole or derivative order", "z0": "center point", "x0": "upper limit",
+        "y0": "lower limit", "f": "function expression"
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+---
+# Static analysis policy for the Mathematical Benchmark C++ sources.
+# The CI clang-tidy gate upgrades bugprone-* and clang-analyzer-*
+# diagnostics to errors; the remaining families are enabled as review warnings.
+# clang-tidy 23's static analyzer still emits diagnostics located inside
+# Boost/Eigen system headers despite SystemHeaders: false and
+# ExcludeHeaderFilterRegex. The four noisy analyzer checks below were the only
+# third-party false positives in the baseline run; local dangling-reference
+# bugs were fixed directly (see algebra_a7a8.cpp limit lambdas). The rest of
+# clang-analyzer-* remains enabled as an error gate.
+Checks: >
+  bugprone-*,
+  clang-analyzer-*,
+  modernize-*,
+  performance-*,
+  readability-*,
+  -modernize-use-trailing-return-type,
+  -modernize-use-nodiscard,
+  -modernize-avoid-c-arrays,
+  -readability-identifier-length,
+  -readability-magic-numbers,
+  -readability-function-cognitive-complexity,
+  -readability-isolate-declaration,
+  -readability-braces-around-statements,
+  -bugprone-easily-swappable-parameters,
+  -bugprone-implicit-widening-of-multiplication-result,
+  -bugprone-narrowing-conversions,
+  -bugprone-exception-escape,
+  -bugprone-signed-bitwise,
+  -readability-trailing-comma,
+  -readability-math-missing-parentheses,
+  -readability-implicit-bool-conversion,
+  -performance-unnecessary-value-param,
+  -performance-unnecessary-copy-initialization,
+  -modernize-use-auto,
+  -modernize-loop-convert,
+  -clang-analyzer-core.StackAddressEscape,
+  -clang-analyzer-security.ArrayBound,
+  -clang-analyzer-core.uninitialized.UndefReturn,
+  -clang-analyzer-optin.portability.UnixAPI
+HeaderFilterRegex: '(^|/)(src|suites)/|(^|/)mathematical-benchmark/include/'
+ExcludeHeaderFilterRegex: '^(/usr|/opt|/lib|/lib64)/'
+FormatStyle: file
+SystemHeaders: false
+WarningsAsErrors: ''
+UseColor: false

@@ -1,0 +1,76 @@
+{
+  "schema_version": "2",
+  "engine": "fixture",
+  "rules": [
+    {
+      "capability": "A1.1_linear_equations",
+      "state": "SUPPORTED",
+      "reason": "fixture linear equations support"
+    },
+    {
+      "capability": "A7.6_log_complex_equivalence",
+      "state": "SUPPORTED",
+      "reason": "fixture log identity support"
+    },
+    {
+      "capability": "A8.6_convergence_divergence#divergent_geometric",
+      "state": "SUPPORTED",
+      "reason": "fixture divergent geometric series support"
+    },
+    {
+      "capability": "A8.6_convergence_divergence#divergent_p_series",
+      "state": "SUPPORTED",
+      "reason": "fixture divergent p-series support"
+    },
+    {
+      "capability": "A8.6_convergence_divergence",
+      "state": "SUPPORTED",
+      "reason": "fixture convergence categories"
+    },
+    {
+      "capability": "B5.3_nonlinear_second_order",
+      "state": "NOT_EXPOSED",
+      "reason": "fixture nonlinear second-order closed form is not exposed"
+    },
+    {
+      "capability": "ComplexGeometry.RootsOfUnity",
+      "state": "NOT_EXPOSED",
+      "reason": "fixture roots-of-unity geometry is not exposed"
+    },
+    {
+      "capability": "ComplexLinearAlgebra.Decompositions",
+      "state": "SUPPORTED",
+      "reason": "fixture complex decomposition categories"
+    },
+    {
+      "capability": "ComplexLinearAlgebra.Decompositions#complex_svd",
+      "state": "NOT_EXPOSED",
+      "reason": "fixture complex SVD is not exposed"
+    },
+    {
+      "capability": "ComplexLinearAlgebra.MatrixFunctions",
+      "state": "SUPPORTED",
+      "reason": "fixture complex matrix function categories"
+    },
+    {
+      "capability": "ComplexLinearAlgebra.MatrixFunctions#integer_power",
+      "state": "SUPPORTED",
+      "reason": "fixture complex integer powers"
+    },
+    {
+      "capability": "D2.1_square_linear_system",
+      "state": "SUPPORTED",
+      "reason": "fixture square linear systems"
+    },
+    {
+      "capability": "D6.1_gmp_rational_arithmetic",
+      "state": "SUPPORTED",
+      "reason": "fixture exact rational arithmetic"
+    },
+    {
+      "capability": "ODEExt.DelayDifferential",
+      "state": "SUPPORTED",
+      "reason": "fixture delay differential equations"
+    }
+  ]
+}
