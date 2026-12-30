@@ -120,8 +120,8 @@ python3 reports/compare_report.py \
     -warnings-as-errors='bugprone-*,clang-analyzer-*' \
     '^(.*/)?(src|suites)/'
   ```
-  `.clang-tidy` documents the four noisy analyzer suppressions
-  (`StackAddressEscape`, `ArrayBound`, `UndefReturn`, `UnixAPI`). Keep
+  `.clang-tidy` documents the five noisy analyzer suppressions
+  (`StackAddressEscape`, `ArrayBound`, `UndefReturn`, `UnixAPI`, `unix.Malloc`). Keep
   `bugprone-*` and remaining `clang-analyzer-*` checks as error gates.
 - Sanitizers:
   ```bash

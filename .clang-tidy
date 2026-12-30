@@ -4,9 +4,9 @@
 # The CI clang-tidy gate upgrades bugprone-* and clang-analyzer-*
 # diagnostics to errors; the remaining families are enabled as review warnings.
 # clang-tidy's static analyzer still emits diagnostics located inside
-# Boost/Eigen system headers despite SystemHeaders: false. The four noisy
+# Boost/Eigen system headers despite SystemHeaders: false. The five noisy
 # analyzer checks below were the only third-party false positives in the
-# baseline run; local dangling-reference bugs were fixed directly (see
+# baseline runs; local dangling-reference bugs were fixed directly (see
 # algebra_a7a8.cpp limit lambdas). The rest of clang-analyzer-* remains
 # enabled as an error gate.
 Checks: >
@@ -38,7 +38,8 @@ Checks: >
   -clang-analyzer-core.StackAddressEscape,
   -clang-analyzer-security.ArrayBound,
   -clang-analyzer-core.uninitialized.UndefReturn,
-  -clang-analyzer-optin.portability.UnixAPI
+  -clang-analyzer-optin.portability.UnixAPI,
+  -clang-analyzer-unix.Malloc
 HeaderFilterRegex: '(^|/)(src|suites)/|(^|/)mathematical-benchmark/include/'
 FormatStyle: file
 SystemHeaders: false
