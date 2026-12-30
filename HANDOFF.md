@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 # HANDOFF — Engine-agnostic decoupling refactoring
 
-Last updated: 2026-12-30 (refactoring and Phase 5 verification complete)
+Last updated: 2026-12-30 (GitHub Actions CI green on `main`)
 
 ## Status
 
@@ -27,7 +27,9 @@ as a standalone adapter that is never linked into `mathematical_benchmark`.
   in `src/ include/ reports/` (and zero legacy `core_*` report keys).
 - `grep -rn "infinit_core\|linalg_\|geom_\|calc:" suites/` returns no matches.
 - Nothing under `../infinit` was modified.
-- No downloads or uploads were performed.
+- Repository is published publicly at
+  `https://github.com/amirx011/mathematical-benchmark`; the local Jenkins
+  installation was left untouched.
 
 ## Key implementation details
 
@@ -76,6 +78,14 @@ as a standalone adapter that is never linked into `mathematical_benchmark`.
     HTML, and JSON comparison outputs.
 - `bash -n` passed for all scripts; `spec/*.json` and
   `reports/results.schema.json` parse cleanly.
+- GitHub Actions CI run
+  `https://github.com/amirx011/mathematical-benchmark/actions/runs/52754331407`
+  passed all five jobs on `main`:
+  - Release build, ctest, and SymPy verification (6m09s)
+  - clang-tidy static analysis (26m02s), compatible with Ubuntu 24.04's
+    clang-tidy 18
+  - ASan + UBSan verification (13m34s)
+  - CodeQL (Python, 41s) and CodeQL (C++, 18m09s)
 
 ## Current artifacts
 
