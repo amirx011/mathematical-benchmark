@@ -423,7 +423,8 @@ void register_D2() {
                "A x=b and x lies in row space (orthogonal to kernel)",
                "Eigen JacobiSVD solve + kernel orthogonality",
                [=]() -> Outcome {
-                   Vec x = A.jacobiSvd<Eigen::ComputeThinU | Eigen::ComputeThinV>().solve(b);
+                   Eigen::JacobiSVD<Mat> svd(A, Eigen::ComputeThinU | Eigen::ComputeThinV);
+                   Vec x = svd.solve(b);
                    check_true((A * x - b).norm() < 1e-8 * (1 + b.norm()), "system residual");
                    // Any kernel perturbation must increase norm.
                    Vec z = Vec::Zero(n);

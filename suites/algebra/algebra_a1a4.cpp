@@ -936,7 +936,7 @@ void register_A3() {
 void register_A4() {
     auto solve_bisect = [](const std::function<double(double)>& f, double lo, double hi,
                            double expected, double* root_out) {
-        boost::math::uintmax_t maxit = 200;
+        std::uintmax_t maxit = 200;
         auto r = boost::math::tools::toms748_solve(f, lo, hi, boost::math::tools::eps_tolerance<double>(60), maxit);
         double root = (r.first + r.second) / 2;
         check_close(root, expected, 1e-5, "root near constructed solution");

@@ -171,13 +171,13 @@ jobs:
         with:
           category: /language:${{ matrix.language }}
           upload: false
-          output: reports/codeql-${{ matrix.language }}.sarif
+          output: reports/codeql-${{ matrix.language }}
       - name: Check SARIF error gate
-        run: python3 scripts/check_sarif.py reports/codeql-${{ matrix.language }}.sarif
+        run: python3 scripts/check_sarif.py reports/codeql-${{ matrix.language }}/${{ matrix.language }}.sarif
       - name: Upload SARIF artifact
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: codeql-${{ matrix.language }}-sarif
           if-no-files-found: ignore
-          path: reports/codeql-${{ matrix.language }}.sarif
+          path: reports/codeql-${{ matrix.language }}/${{ matrix.language }}.sarif

@@ -14,3 +14,4 @@ __pycache__/
 reports/clang-tidy.log
 reports/codeql-*.log
 reports/codeql-*.sarif
+reports/codeql-*/
