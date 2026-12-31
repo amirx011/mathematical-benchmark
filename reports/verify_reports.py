@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Validate generated Mathematical Benchmark reports for internal consistency and schema.
 
-The canonical Phase 2 artifacts are `results.<engine>.jsonl` (one test result per
+The canonical artifacts are `results.<engine>.jsonl` (one test result per
 line), the compact `summary.<engine>.json`, the streamed CSV/Markdown reports and
 the compatibility `results.<engine>.json`.  When the JSONL stream exists it is
 validated line-by-line so verification memory does not grow with report size.
@@ -32,6 +32,12 @@ ALLOWED_FAILURE_KINDS = {
     "wrong_symbolic_expression", "malformed_response", "engine_runtime_error",
     "request_rejected_on_supported_capability", "timeout", "engine_crash", "oom",
 }
+VALID_PROFILES = {
+    "full", "all", "default", "fast", "ci", "light", "standard",
+    "heavy", "stress", "micro",
+}
+VALID_COST_CLASSES = {"micro", "standard", "heavy", "stress"}
+VALID_ORACLE_MODES = {"live", "record", "replay"}
 CSV_HEADER = [
     "id", "domain", "category", "difficulty", "status", "elapsed_ms", "error",
     "output", "engine_backend", "engine_route", "engine_status", "engine_request",
@@ -67,7 +73,10 @@ def classify_capability(value):
 
 
 def check_record(r, index, ids_seen, counts, coverage, errors,
-                 domain_counts=None):
+                 domain_counts=None, expected_records=None):
+    oracle_source = r.get("oracle_source", "")
+    if oracle_source not in ("", "live", "cache"):
+        errors.append(f"{r.get('id')!r}: invalid oracle_source {oracle_source!r}")
     st = r.get("status")
     if st not in counts:
         errors.append(f"result {index} has invalid status {st!r}")
@@ -77,6 +86,20 @@ def check_record(r, index, ids_seen, counts, coverage, errors,
     if domain_counts is not None:
         dom = str(r.get("domain", ""))
         domain_counts[dom] = domain_counts.get(dom, 0) + 1
+    if expected_records is not None and rid in expected_records:
+        exp_domain, exp_category, exp_difficulty = expected_records[rid]
+        if str(r.get("domain", "")) != exp_domain:
+            errors.append(
+                f"{rid}: domain {r.get('domain')!r} != expected registry {exp_domain!r}"
+            )
+        if str(r.get("category", "")) != exp_category:
+            errors.append(
+                f"{rid}: category {r.get('category')!r} != expected registry {exp_category!r}"
+            )
+        if str(r.get("difficulty", "")) != exp_difficulty:
+            errors.append(
+                f"{rid}: difficulty {r.get('difficulty')!r} != expected registry {exp_difficulty!r}"
+            )
     if rid in ids_seen:
         errors.append(f"duplicate test ID in results: {rid!r}")
     else:
@@ -156,7 +179,7 @@ def iter_jsonl(path):
 
 
 def verify_streaming(root, engine, schema, jsonl_path, summary_path, json_path,
-                     csv_path, md_path, args, errors):
+                     csv_path, md_path, args, errors, expected_records=None):
     if not summary_path.exists():
         errors.append(f"missing {summary_path}")
         return None, []
@@ -185,6 +208,7 @@ def verify_streaming(root, engine, schema, jsonl_path, summary_path, json_path,
         errors.append(f"{summary_path.name} missing run_id metadata")
     if summary.get("engine") not in (None, engine):
         errors.append(f"{summary_path.name} engine mismatch: {summary.get('engine')!r} != {engine!r}")
+    check_summary_metadata(summary, summary_path.name, errors)
 
     item_validator = None
     if schema is not None:
@@ -227,7 +251,7 @@ def verify_streaming(root, engine, schema, jsonl_path, summary_path, json_path,
                     schema_errors += 1
                     break
             check_record(rec, index, ids_seen, counts, coverage, errors,
-                         domain_counts)
+                         domain_counts, expected_records)
             if classify_capability(rec.get("engine_capability_state")) == "supported" and rec.get("status") == "pass":
                 supported_passes += 1
             ids.append(rec.get("id"))
@@ -260,10 +284,7 @@ def verify_streaming(root, engine, schema, jsonl_path, summary_path, json_path,
     if getattr(args, "expected_total", None) is not None and total != args.expected_total:
         errors.append(f"expected {args.expected_total} results, got {total}")
     expected_domains = getattr(args, "expected_domain_counts", None)
-    if expected_domains:
-        for dom, expected_count in expected_domains.items():
-            if domain_counts.get(dom, 0) != expected_count:
-                errors.append(f"domain {dom}: expected {expected_count} results, got {domain_counts.get(dom, 0)}")
+    check_domains(domain_counts, expected_domains, "results", errors)
 
     summary_counts = summary.get("summary", {})
     for s in STATUSES:
@@ -338,6 +359,7 @@ def verify_streaming(root, engine, schema, jsonl_path, summary_path, json_path,
             elif int(m.group(1)) != counts[st]:
                 errors.append(f"Markdown count for {label}: {m.group(1)} != {counts[st]}")
 
+    check_local_failures(counts, args, errors)
     if schema_errors:
         errors.append(f"{schema_errors} JSONL record(s) failed schema validation")
     return {"generated_at": generated_at, "run_id": run_id,
@@ -346,6 +368,81 @@ def verify_streaming(root, engine, schema, jsonl_path, summary_path, json_path,
 
 def schema_path_name(count, rec):
     return rec.get("id", f"record-{count}") if isinstance(rec, dict) else f"record-{count}"
+
+
+def check_summary_metadata(summary, name, errors):
+    if "profile" in summary and summary.get("profile") not in VALID_PROFILES:
+        errors.append(f"{name} has invalid profile metadata: {summary.get('profile')!r}")
+    if "cost_class" in summary:
+        raw = summary.get("cost_class")
+        if not isinstance(raw, str):
+            errors.append(f"{name} has non-string cost_class metadata: {raw!r}")
+        elif raw:
+            classes = [item.strip() for item in raw.split(",") if item.strip()]
+            if not classes:
+                errors.append(f"{name} has empty cost_class metadata list: {raw!r}")
+            for cost_class in classes:
+                if cost_class not in VALID_COST_CLASSES:
+                    errors.append(
+                        f"{name} has invalid cost_class metadata entry: {cost_class!r}"
+                    )
+    if "oracle_mode" in summary and summary.get("oracle_mode") not in VALID_ORACLE_MODES:
+        errors.append(
+            f"{name} has invalid oracle_mode metadata: {summary.get('oracle_mode')!r}"
+        )
+    if "oracle_cache" in summary and summary.get("oracle_cache") is not None \
+            and not isinstance(summary.get("oracle_cache"), str):
+        errors.append(
+            f"{name} has invalid oracle_cache metadata: {summary.get('oracle_cache')!r}"
+        )
+
+
+def check_domains(domain_counts, expected_domains, label, errors):
+    if not expected_domains:
+        return
+    for dom, expected_count in expected_domains.items():
+        if domain_counts.get(dom, 0) != expected_count:
+            errors.append(
+                f"{label} domain {dom}: expected {expected_count} results, "
+                f"got {domain_counts.get(dom, 0)}"
+            )
+    unexpected = sorted(set(domain_counts) - set(expected_domains))
+    if unexpected:
+        errors.append(f"{label} unexpected domains: {unexpected}")
+
+
+def check_local_failures(counts, args, errors):
+    if not getattr(args, "forbid_local_failures", False):
+        return
+    for status in ("FAIL", "ERROR", "TIMEOUT", "INVALID_TEST", "Crash", "OOM"):
+        if counts.get(status, 0):
+            errors.append(
+                f"--forbid-local-failures: found {counts[status]} result(s) with status {status}"
+            )
+
+
+def load_expected_registry(path: Path):
+    if not path.is_file():
+        raise ValueError(f"expected registry file not found: {path}")
+    total = 0
+    domain_counts = {}
+    records = {}
+    for line_no, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split("|")
+        if len(parts) != 4 or not parts[0] or not parts[1] or not parts[2]:
+            raise ValueError(f"malformed registry row {path}:{line_no}: {raw!r}")
+        test_id, domain, category, difficulty = parts
+        if test_id in records:
+            raise ValueError(f"duplicate test ID in expected registry {path}:{line_no}: {test_id!r}")
+        records[test_id] = (domain, category, difficulty)
+        total += 1
+        domain_counts[domain] = domain_counts.get(domain, 0) + 1
+    if total == 0:
+        raise ValueError(f"expected registry file is empty: {path}")
+    return total, domain_counts, records
 
 
 def finish(errors):
@@ -371,6 +468,10 @@ def main() -> int:
                     help="optional strict expected result count")
     ap.add_argument("--expected-domain-counts", default="",
                     help="optional strict per-domain counts, e.g. algebra=1000,ode=1000")
+    ap.add_argument("--expected-registry", default="",
+                    help="strictly match result IDs/counts against a registry golden TSV")
+    ap.add_argument("--forbid-local-failures", action="store_true",
+                    help="fail when any FAIL/ERROR/TIMEOUT/INVALID_TEST/Crash/OOM result exists")
     ap.add_argument("--binary", default="",
                     help="explicit binary path for artifact freshness checks")
     ap.add_argument("--strict-run-id", action="store_true",
@@ -395,6 +496,30 @@ def main() -> int:
     root = Path(args.root)
     engine = args.engine
     errors = []
+    expected_records = None
+    if args.expected_registry:
+        try:
+            reg_total, reg_domains, expected_records = load_expected_registry(
+                Path(args.expected_registry))
+        except (OSError, ValueError) as exc:
+            print(f"Report verification FAILED: {exc}", file=sys.stderr)
+            return 1
+        if args.expected_total is not None and args.expected_total != reg_total:
+            print(
+                "Report verification FAILED: --expected-total "
+                f"{args.expected_total} conflicts with expected registry total {reg_total}",
+                file=sys.stderr,
+            )
+            return 1
+        if args.expected_domain_counts and args.expected_domain_counts != reg_domains:
+            print(
+                "Report verification FAILED: --expected-domain-counts conflicts "
+                "with expected registry domain counts",
+                file=sys.stderr,
+            )
+            return 1
+        args.expected_total = reg_total
+        args.expected_domain_counts = dict(reg_domains)
 
     schema_file = root / "reports" / "results.schema.json"
     if not schema_file.exists():
@@ -416,7 +541,8 @@ def main() -> int:
     ids = []
     if jsonl_path.exists():
         meta, ids = verify_streaming(root, engine, schema, jsonl_path, summary_path,
-                                     json_path, csv_path, md_path, args, errors)
+                                     json_path, csv_path, md_path, args, errors,
+                                     expected_records)
     else:
         # Legacy JSON-only validation path.
         if not json_path.exists():
@@ -436,6 +562,7 @@ def main() -> int:
             errors.append(f"{json_path.name} missing run_id metadata")
         if data.get("engine") not in (None, engine):
             errors.append(f"{json_path.name} engine mismatch: {data.get('engine')!r} != {engine!r}")
+        check_summary_metadata(data, json_path.name, errors)
         results = data.get("results", [])
         counts = {s: 0 for s in STATUSES}
         coverage = {"supported": 0, "unsupported": 0, "skipped": 0}
@@ -443,7 +570,7 @@ def main() -> int:
         ids_seen = set()
         for index, rec in enumerate(results):
             check_record(rec, index, ids_seen, counts, coverage, errors,
-                         domain_counts)
+                         domain_counts, expected_records)
             ids.append(rec.get("id"))
         total = len(results)
         if data.get("total") != total:
@@ -451,10 +578,7 @@ def main() -> int:
         if getattr(args, "expected_total", None) is not None and total != args.expected_total:
             errors.append(f"expected {args.expected_total} results, got {total}")
         expected_domains = getattr(args, "expected_domain_counts", None)
-        if expected_domains:
-            for dom, expected_count in expected_domains.items():
-                if domain_counts.get(dom, 0) != expected_count:
-                    errors.append(f"domain {dom}: expected {expected_count} results, got {domain_counts.get(dom, 0)}")
+        check_domains(domain_counts, expected_domains, "results", errors)
         summary_counts = data.get("summary", {})
         for s in STATUSES:
             if summary_counts.get(s, 0) != counts[s]:
@@ -515,8 +639,24 @@ def main() -> int:
                     errors.append(f"Markdown summary missing row for {label}")
                 elif int(m.group(1)) != counts[st]:
                     errors.append(f"Markdown count for {label}: {m.group(1)} != {counts[st]}")
+        check_local_failures(counts, args, errors)
         meta = {"generated_at": generated_at, "run_id": run_id,
                 "engine": data.get("engine")}
+
+    if expected_records is not None:
+        expected_ids = set(expected_records)
+        actual_ids = set(ids)
+        if actual_ids != expected_ids:
+            missing = sorted(expected_ids - actual_ids)
+            extra = sorted(actual_ids - expected_ids)
+            details = []
+            if missing:
+                details.append(f"missing {len(missing)} (first: {missing[0]})")
+            if extra:
+                details.append(f"unexpected {len(extra)} (first: {extra[0]})")
+            errors.append(
+                "result IDs do not match expected registry: " + ", ".join(details)
+            )
 
     generated_at = (meta or {}).get("generated_at", "")
     run_id = (meta or {}).get("run_id", "")
@@ -583,9 +723,8 @@ def main() -> int:
                 errors.append(f"dataset IDs total/unique mismatch: {len(all_dataset_ids)} / {len(set(all_dataset_ids))}")
             elif sorted(all_dataset_ids) != sorted(ids):
                 errors.append("dataset IDs do not match results IDs")
-            for dom, expected_count in args.expected_domain_counts.items():
-                if dataset_domain_counts.get(dom, 0) != expected_count:
-                    errors.append(f"dataset domain {dom}: expected {expected_count} tests, got {dataset_domain_counts.get(dom, 0)}")
+            check_domains(dataset_domain_counts, args.expected_domain_counts,
+                          "dataset", errors)
         else:
             print(f"Note: datasets/ absent under custom root {root}; skipping dataset consistency check.")
 

@@ -195,7 +195,7 @@
     {
       "capability": "D6.4_gmp_number_theory",
       "state": "SUPPORTED",
-      "reason": "reviewed supported: discrete_gcd exposes exact integer GCD / B\u00e9zout arithmetic and answer is compared"
+      "reason": "reviewed supported: discrete_gcd exposes exact integer GCD / Bézout arithmetic and answer is compared"
     },
     {
       "capability": "D6.5_mpfr_high_precision_det",
@@ -1346,6 +1346,1681 @@
       "capability": "MatrixAnalysis.JordanDefective",
       "state": "SUPPORTED",
       "reason": "reviewed default: capability route is exercised and answer compared"
+    },
+    {
+      "capability": "Statistics.Conditioning",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Statistics.Conditioning capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Statistics.ContinuousDistributions",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Statistics.ContinuousDistributions capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Statistics.Descriptive",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Statistics.Descriptive capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Statistics.DiscreteDistributions",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Statistics.DiscreteDistributions capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Statistics.Estimation",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Statistics.Estimation capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Statistics.HypothesisTests",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Statistics.HypothesisTests capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Statistics.MarkovMoments",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Statistics.MarkovMoments capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Statistics.MoreDistributions",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Statistics.MoreDistributions capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Statistics.Regression",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Statistics.Regression capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "MultivariableCalculus.ChainRule",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the MultivariableCalculus.ChainRule capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "MultivariableCalculus.CoordinateJacobians",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the MultivariableCalculus.CoordinateJacobians capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "MultivariableCalculus.HamiltonianGradient",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the MultivariableCalculus.HamiltonianGradient capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "MultivariableCalculus.HessianSchwarz",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the MultivariableCalculus.HessianSchwarz capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "MultivariableCalculus.ImplicitFunction",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the MultivariableCalculus.ImplicitFunction capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "MultivariableCalculus.LagrangeMultipliers",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the MultivariableCalculus.LagrangeMultipliers capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "MultivariableCalculus.MultipleIntegrals",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the MultivariableCalculus.MultipleIntegrals capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "MultivariableCalculus.PartialGradient",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the MultivariableCalculus.PartialGradient capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "MultivariableCalculus.SaddlePoints",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the MultivariableCalculus.SaddlePoints capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "MultivariableCalculus.VectorCalculus",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the MultivariableCalculus.VectorCalculus capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.Bell",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.Bell capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.BooleanAlgebra",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.BooleanAlgebra capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.Catalan",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.Catalan capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.Combinations",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.Combinations capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.Crt",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.Crt capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.Derangements",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.Derangements capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.EulerPhi",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.EulerPhi capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.Factorization",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.Factorization capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.FermatWilsonEuler",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.FermatWilsonEuler capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.Gcd",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.Gcd capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.GeneratingFunctions",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.GeneratingFunctions capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.GenfuncConvolution",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.GenfuncConvolution capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.GraphColoring",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.GraphColoring capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.GraphFloyd",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.GraphFloyd capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.GraphLaplacianSpanningTrees",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.GraphLaplacianSpanningTrees capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.GraphMst",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.GraphMst capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.GraphShortestPath",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.GraphShortestPath capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.GraphStructure",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.GraphStructure capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.GroupPermutation",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.GroupPermutation capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.GroupStructure",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.GroupStructure capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.GroupSubgroup",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.GroupSubgroup capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.LinearDiophantine",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.LinearDiophantine capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.MobiusMu",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.MobiusMu capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.ModularInverse",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.ModularInverse capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.Partitions",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.Partitions capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.PellEquations",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.PellEquations capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.Permutations",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.Permutations capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.PolynomialFactorizationModP",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.PolynomialFactorizationModP capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.Primality",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.Primality capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.PrimitiveRootModP",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.PrimitiveRootModP capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.QuadraticResidues",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.QuadraticResidues capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.Recurrence",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.Recurrence capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.RelationProperties",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.RelationProperties capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.SetOperations",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.SetOperations capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "Discrete.Stirling",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the Discrete.Stirling capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ComplexAnalysis.AnalyticAndTopological",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ComplexAnalysis.AnalyticAndTopological capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ComplexAnalysis.Arithmetic",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ComplexAnalysis.Arithmetic capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ComplexAnalysis.BranchCuts",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ComplexAnalysis.BranchCuts capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ComplexAnalysis.CauchyIntegralFormula",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ComplexAnalysis.CauchyIntegralFormula capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ComplexAnalysis.CauchyRiemann",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ComplexAnalysis.CauchyRiemann capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ComplexAnalysis.ConformalMappings",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ComplexAnalysis.ConformalMappings capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ComplexAnalysis.DeMoivre",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ComplexAnalysis.DeMoivre capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ComplexAnalysis.Division",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ComplexAnalysis.Division capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ComplexAnalysis.HarmonicConjugates",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ComplexAnalysis.HarmonicConjugates capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ComplexAnalysis.MobiusTransformations",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ComplexAnalysis.MobiusTransformations capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ComplexAnalysis.ModulusArgument",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ComplexAnalysis.ModulusArgument capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ComplexAnalysis.PolynomialRoots",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ComplexAnalysis.PolynomialRoots capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ComplexAnalysis.Powers",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ComplexAnalysis.Powers capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ComplexAnalysis.ResidueTheorem",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ComplexAnalysis.ResidueTheorem capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ComplexAnalysis.RootsOfUnity",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ComplexAnalysis.RootsOfUnity capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ComplexAnalysis.TranscendentalFunctions",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ComplexAnalysis.TranscendentalFunctions capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ComplexAnalysis.TranscendentalTopics",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ComplexAnalysis.TranscendentalTopics capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.Annulus",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.Annulus capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.Burgers",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.Burgers capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.Characteristics",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.Characteristics capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.Classify",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.Classify capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.ClassifyVariable",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.ClassifyVariable capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.Convolution",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.Convolution capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.Dalembert",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.Dalembert capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.DiscreteConvolution",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.DiscreteConvolution capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.Disk",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.Disk capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.FirstOrder",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.FirstOrder capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.FourierSeries",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.FourierSeries capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.FourierTransform",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.FourierTransform capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.HeatKernel",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.HeatKernel capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.HeatNumeric",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.HeatNumeric capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.HeatSeries",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.HeatSeries capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.Helmholtz",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.Helmholtz capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.InverseLaplace",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.InverseLaplace capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.LaplaceSeries",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.LaplaceSeries capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.LaplaceTransform",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.LaplaceTransform capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.MethodOfLines",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.MethodOfLines capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.Parseval",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.Parseval capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.PoissonNumeric",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.PoissonNumeric capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.Quasilinear",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.Quasilinear capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.Separation",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.Separation capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.Sphere",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.Sphere capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.StepAndImpulse",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.StepAndImpulse capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.TransformDerivatives",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.TransformDerivatives capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.WaveNumeric",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.WaveNumeric capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.WaveSeries",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.WaveSeries capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "PDE.ZTransform",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the PDE.ZTransform capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Conditioning.BackwardError",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Conditioning.BackwardError capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Conditioning.Cancellation",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Conditioning.Cancellation capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Conditioning.FloatingPoint",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Conditioning.FloatingPoint capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Differentiation.Central",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Differentiation.Central capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Differentiation.Forward",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Differentiation.Forward capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Differentiation.Richardson",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Differentiation.Richardson capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Interpolation.Chebyshev",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Interpolation.Chebyshev capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Interpolation.DividedDifferences",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Interpolation.DividedDifferences capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Interpolation.Lagrange",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Interpolation.Lagrange capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Interpolation.Runge",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Interpolation.Runge capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Interpolation.Spline",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Interpolation.Spline capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.LinearAlgebra.Cholesky",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.LinearAlgebra.Cholesky capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.LinearAlgebra.Eigen",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.LinearAlgebra.Eigen capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.LinearAlgebra.Inverse",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.LinearAlgebra.Inverse capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.LinearAlgebra.LU",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.LinearAlgebra.LU capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.LinearAlgebra.LeastSquares",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.LinearAlgebra.LeastSquares capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.LinearAlgebra.QR",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.LinearAlgebra.QR capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.LinearAlgebra.SVD",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.LinearAlgebra.SVD capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.LinearAlgebra.Solve",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.LinearAlgebra.Solve capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Optimization.Convex2D",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Optimization.Convex2D capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Optimization.GradientNewton",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Optimization.GradientNewton capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Optimization.KktQp",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Optimization.KktQp capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Optimization.LinearProgramming",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Optimization.LinearProgramming capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Quadrature.AdaptiveSimpson",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Quadrature.AdaptiveSimpson capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Quadrature.GaussKronrod",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Quadrature.GaussKronrod capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Quadrature.GaussLegendre",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Quadrature.GaussLegendre capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.Quadrature.Romberg",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.Quadrature.Romberg capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.RootFinding.Bisection",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.RootFinding.Bisection capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.RootFinding.Brent",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.RootFinding.Brent capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.RootFinding.MultiRoot",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.RootFinding.MultiRoot capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.RootFinding.Newton",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.RootFinding.Newton capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "NUM.RootFinding.Secant",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the NUM.RootFinding.Secant capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ADV.DomainTraps.ComplexRoots",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ADV.DomainTraps.ComplexRoots capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ADV.DomainTraps.QuadraticRoots",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ADV.DomainTraps.QuadraticRoots capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ADV.DomainTraps.Singularity",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ADV.DomainTraps.Singularity capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ADV.LinearAlgebra.NearSingular",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ADV.LinearAlgebra.NearSingular capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ADV.NumericLimits.Delicate",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ADV.NumericLimits.Delicate capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ADV.SpecialFunctions.Bessel",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ADV.SpecialFunctions.Bessel capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ADV.SpecialFunctions.BesselSeries",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ADV.SpecialFunctions.BesselSeries capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ADV.SpecialFunctions.CoverageGap",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ADV.SpecialFunctions.CoverageGap capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ADV.SpecialFunctions.ErfNumeric",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ADV.SpecialFunctions.ErfNumeric capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ADV.SpecialFunctions.GaussianIntegral",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ADV.SpecialFunctions.GaussianIntegral capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ADV.SpecialFunctions.Legendre",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ADV.SpecialFunctions.Legendre capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ADV.SpecialFunctions.OrthogonalSeries",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ADV.SpecialFunctions.OrthogonalSeries capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ADV.SymbolicIdentity.Algebraic",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ADV.SymbolicIdentity.Algebraic capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ADV.SymbolicStress.NonElementary",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ADV.SymbolicStress.NonElementary capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ADV.SymbolicStress.Wester",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ADV.SymbolicStress.Wester capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ADV.SyntaxRejection.Malformed",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ADV.SyntaxRejection.Malformed capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ALG.apart",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ALG.apart capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ALG.elimination_groebner",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ALG.elimination_groebner capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ALG.expand",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ALG.expand capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ALG.factor",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ALG.factor capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ALG.inequalities",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ALG.inequalities capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ALG.linear_systems",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ALG.linear_systems capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ALG.multivariate_systems",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ALG.multivariate_systems capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ALG.multivariate_unsupported",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ALG.multivariate_unsupported capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ALG.roots_polynomial",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ALG.roots_polynomial capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ALG.roots_quadratic",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ALG.roots_quadratic capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ALG.roots_rational_radical_abs",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ALG.roots_rational_radical_abs capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ALG.simplify",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ALG.simplify capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ALG.sums",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ALG.sums capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ALG.transcendental_equations",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ALG.transcendental_equations capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.antiderivatives_symbolic_families",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.antiderivatives_symbolic_families capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.arc_length_volume_revolution",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.arc_length_volume_revolution capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.cauchy_principal_value",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.cauchy_principal_value capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.continuity_differentiability",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.continuity_differentiability capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.definite_integrals",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.definite_integrals capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.derivatives_implicit_parametric_log",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.derivatives_implicit_parametric_log capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.derivatives_rules_higher",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.derivatives_rules_higher capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.divergent_integrals",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.divergent_integrals capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.finite_sums",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.finite_sums capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.improper_integrals",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.improper_integrals capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.convergent_sums",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.convergent_sums capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.laurent_series",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.laurent_series capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.limits_advanced",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.limits_advanced capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.limits_finite",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.limits_finite capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.non_elementary_gap",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.non_elementary_gap capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.optimization_extrema_concavity",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.optimization_extrema_concavity capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.series_convergence_radius",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.series_convergence_radius capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.tangent_normal",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.tangent_normal capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "CAL.taylor_maclaurin",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the CAL.taylor_maclaurin capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_arc_reparam",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_arc_reparam capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_barycentric",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_barycentric capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_bezier_spline",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_bezier_spline capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_christoffel",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_christoffel capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_circle_theorems",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_circle_theorems capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_conic_classify",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_conic_classify capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_conic_properties",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_conic_properties capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_convex_hull",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_convex_hull capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_coords_convert",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_coords_convert capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_curve_2d_diff",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_curve_2d_diff capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_first_fundamental",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_first_fundamental capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_frenet_3d",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_frenet_3d capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_geodesics",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_geodesics capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_global_surface",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_global_surface capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_isoclines",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_isoclines capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_least_squares_fit",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_least_squares_fit capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_line_2d",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_line_2d capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_line_plane_3d",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_line_plane_3d capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_mesh_simplify",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_mesh_simplify capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_osculating_evolute",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_osculating_evolute capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_phase_geometry",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_phase_geometry capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_polygon_clip",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_polygon_clip capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_polygon_metrics",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_polygon_metrics capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_projective_2d",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_projective_2d capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_quadratic_form",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_quadratic_form capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_quadric_classify",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_quadric_classify capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_resultant_elim",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_resultant_elim capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_riemann_metric",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_riemann_metric capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_second_fundamental",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_second_fundamental capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_similarity_ratios",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_similarity_ratios capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_so3_slerp",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_so3_slerp capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_solids_3d",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_solids_3d capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_sphere_3d",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_sphere_3d capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_surface_curvature",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_surface_curvature capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_surface_curves",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_surface_curves capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_surface_tangent",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_surface_tangent capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_transform_2d",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_transform_2d capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_transform_3d",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_transform_3d capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_triangle_centers",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_triangle_centers capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_triangle_solver",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_triangle_solver capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_vectors_3d",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_vectors_3d capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "GEO.geom_voronoi_delaunay",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the GEO.geom_voronoi_delaunay capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.cholesky_pd",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.cholesky_pd capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.complex_hermitian",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.complex_hermitian capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.determinant",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.determinant capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.diagonalization",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.diagonalization capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.eigen_transforms",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.eigen_transforms capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.generalized_eigen",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.generalized_eigen capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.gershgorin",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.gershgorin capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.gram_schmidt",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.gram_schmidt capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.higham_conditioning",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.higham_conditioning capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.inverse",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.inverse capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.iterative_eigen",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.iterative_eigen capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.iterative_solve",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.iterative_solve capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.jordan_form",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.jordan_form capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.least_squares",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.least_squares capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.linear_solve",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.linear_solve capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.low_rank",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.low_rank capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.lu_decomposition",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.lu_decomposition capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.lyapunov_equations",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.lyapunov_equations capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.markov_chains",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.markov_chains capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.matrix_calculus",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.matrix_calculus capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.matrix_exponential",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.matrix_exponential capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.matrix_functions",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.matrix_functions capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.matrix_multiply",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.matrix_multiply capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.matrix_norms",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.matrix_norms capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.matrix_power",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.matrix_power capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.numeric_inverse",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.numeric_inverse capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.orthogonal_matrices",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.orthogonal_matrices capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.orthogonal_projection",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.orthogonal_projection capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.preconditioning",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.preconditioning capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.qr_decomposition",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.qr_decomposition capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.rank",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.rank capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.regularization",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.regularization capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.rref",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.rref capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.schur_polar",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.schur_polar capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.sparse_solve",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.sparse_solve capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.structured_matrices",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.structured_matrices capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.svd_decomposition",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.svd_decomposition capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.sylvester_equation",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.sylvester_equation capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.symmetric_eigen",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.symmetric_eigen capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.tensor_products",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.tensor_products capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.trace",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.trace capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.transpose",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the LA.transpose capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.allee_effect",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.allee_effect capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.bernoulli",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.bernoulli capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.bessel_series",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.bessel_series capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.boundary_layer",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.boundary_layer capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.bvp_two_point",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.bvp_two_point capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.circuit",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.circuit capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.clairaut",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.clairaut capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.complex_ode",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.complex_ode capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.cooling",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.cooling capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.coupled_oscillators",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.coupled_oscillators capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.coupled_systems_nd",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.coupled_systems_nd capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.d_operator",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.d_operator capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.dde",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.dde capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.direct_integration",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.direct_integration capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.error_convergence",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.error_convergence capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.euler",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.euler capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.euler_equations",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.euler_equations capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.exact",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.exact capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.falling_body",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.falling_body capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.growth_decay",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.growth_decay capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.heun",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.heun capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.higher_order",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.higher_order capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.homogeneous",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.homogeneous capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.integrating_factor",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.integrating_factor capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.kamke_corpus",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.kamke_corpus capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.laplace_ivp",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.laplace_ivp capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.linear",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.linear capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.linear_cc",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.linear_cc capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.linear_higher",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.linear_higher capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.linear_system",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.linear_system capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.logistic",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.logistic capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.logistic_harvesting",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.logistic_harvesting capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.matrix_eigen",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.matrix_eigen capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.mixing",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.mixing capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.multi_tank_mixing",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.multi_tank_mixing capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.multistep",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.multistep capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.nonlinear_pendulum",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.nonlinear_pendulum capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.nonlinear_stability",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.nonlinear_stability capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.ode_linear",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.ode_linear capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.ode_numeric",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.ode_numeric capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.ode_stiff",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.ode_stiff capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.orthogonal_series",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.orthogonal_series capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.phase_portrait",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.phase_portrait capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.predator_prey",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.predator_prey capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.quadratic_drag",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.quadratic_drag capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.reduction_of_order",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.reduction_of_order capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.riccati",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.riccati capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.rk4",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.rk4 capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.seir",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.seir capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.separable",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.separable capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.series_frobenius",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.series_frobenius capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.series_power",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.series_power capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.series_singular_points",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.series_singular_points capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.singular_solutions",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.singular_solutions capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.sir",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.sir capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.special_bessel",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.special_bessel capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.special_legendre",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.special_legendre capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.spring_mass",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.spring_mass capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.sturm_liouville",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.sturm_liouville capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.system_complex_eigen",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.system_complex_eigen capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.system_fundamental",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.system_fundamental capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.system_nonhomogeneous",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.system_nonhomogeneous capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.system_repeated",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.system_repeated capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.system_rk4",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.system_rk4 capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.system_theory",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.system_theory capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.torricelli",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.torricelli capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.undetermined_coefficients",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.undetermined_coefficients capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.variation_of_parameters",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.variation_of_parameters capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.wronskian",
+      "state": "NOT_EXPOSED",
+      "reason": "infinit adapter does not expose the ODE.wronskian capability yet; the suite contract exists but no adapter translation or evaluator is wired."
     }
   ]
 }

@@ -1,36 +1,10 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-#include "answer_compare.hpp"
-#include "capability_manifest.hpp"
+// Unit tests: core comparator/manifest checks and test entry point.
+#include "unit_test_common.hpp"
 
-#include <cmath>
-#include <iostream>
-#include <string>
-#include <nlohmann/json.hpp>
+void test_unit_extended();
 
-static int failures = 0;
-static int checks = 0;
-
-static void expect_eq(const std::string& name, bool got, bool want) {
-    ++checks;
-    if (got != want) {
-        ++failures;
-        std::cerr << "FAIL: " << name << " (got " << (got ? "true" : "false")
-                  << ", want " << (want ? "true" : "false") << ")\n";
-    }
-}
-
-static std::string answer(const std::string& solution, const std::string& functions = "[]") {
-    return std::string("{\"solution\":") + nlohmann::json(solution).dump() +
-           ",\"functions\":" + functions + ",\"finite_solutions\":[]}";
-}
-
-static const capability_manifest::Manifest& neutral_manifest() {
-    static const capability_manifest::Manifest manifest = capability_manifest::Manifest::from_file(
-        capability_manifest::find_repo_path("tests/fixtures/sample_manifest.json"));
-    return manifest;
-}
-
-int main() {
+void test_unit_core() {
     using namespace answer_compare;
 
     // Exact scalar / rational.
@@ -423,6 +397,157 @@ int main() {
                       "{\"fields\":{\"x\":42,\"mod\":1001}}",
                       "exact", 0.0, 0.0).match, true);
 
+    // Discrete structured contract shapes (Phase 1.3).
+    expect_eq("discrete combinatorics fields pass",
+              compare("{\"binomial\":120,\"catalan\":42,\"is_prime\":true}",
+                      "{\"fields\":{\"binomial\":120,\"catalan\":42,\"is_prime\":true,\"extra\":9}}",
+                      "fields", 0.0, 0.0).match, true);
+    expect_eq("discrete combinatorics wrong value",
+              compare("{\"binomial\":120}", "{\"fields\":{\"binomial\":119}}",
+                      "fields", 0.0, 0.0).match, false);
+    expect_eq("discrete graph unreachable null distance pass",
+              compare("{\"reachable\":false,\"distance\":null,\"path\":[]}",
+                      "{\"fields\":{\"reachable\":false,\"distance\":null,\"path\":[]}}",
+                      "fields", 0.0, 0.0).match, true);
+    expect_eq("discrete graph reachable rejects null distance",
+              compare("{\"reachable\":true,\"distance\":5,\"path\":[0,2,3]}",
+                      "{\"fields\":{\"reachable\":true,\"distance\":null,\"path\":[0,2,3]}}",
+                      "fields", 0.0, 0.0).match, false);
+    expect_eq("discrete graph path order is significant",
+              compare("{\"path\":[0,2,3]}",
+                      "{\"fields\":{\"path\":[0,3,2]}}",
+                      "fields", 0.0, 0.0).match, false);
+    expect_eq("discrete relation structured pass",
+              compare("{\"reflexive\":true,\"equivalence\":true,"
+                      "\"classification\":\"equivalence relation\",\"closure\":[[1,1],[1,1]]}",
+                      "{\"fields\":{\"reflexive\":true,\"equivalence\":true,"
+                      "\"classification\":\"equivalence relation\",\"closure\":[[1,1],[1,1]]}}",
+                      "fields", 0.0, 0.0).match, true);
+    expect_eq("discrete relation closure wrong",
+              compare("{\"closure\":[[1,1],[1,1]]}",
+                      "{\"fields\":{\"closure\":[[1,0],[1,1]]}}",
+                      "fields", 0.0, 0.0).match, false);
+    expect_eq("discrete set output pass",
+              compare("{\"result\":[1,2,3],\"power_set_size\":8}",
+                      "{\"fields\":{\"result\":[1,2,3],\"power_set_size\":8}}",
+                      "fields", 0.0, 0.0).match, true);
+    expect_eq("discrete spanning tree count wrong",
+              compare("{\"spanning_trees\":8}",
+                      "{\"fields\":{\"spanning_trees\":9}}",
+                      "fields", 0.0, 0.0).match, false);
+    expect_eq("discrete malformed answer rejected",
+              compare("{\"binomial\":120}", "{not json",
+                      "fields", 0.0, 0.0).match, false);
+
+    // Complex analysis structured contracts and local oracle validation (Phase 1.4).
+    expect_eq("manifest complex arithmetic supported",
+              manifest.resolve("ComplexAnalysis.Arithmetic", 0).supported(), true);
+    expect_eq("manifest complex mobius supported",
+              manifest.resolve("ComplexAnalysis.MobiusTransformations", 0).supported(), true);
+    expect_eq("manifest complex polynomial roots supported",
+              manifest.resolve("ComplexAnalysis.PolynomialRoots", 0).supported(), true);
+    expect_eq("manifest complex legacy fixture still not exposed",
+              manifest.resolve("ComplexGeometry.RootsOfUnity", 0).state ==
+                  capability_manifest::State::NotExposed, true);
+    expect_eq("complex arithmetic pair field pass",
+              compare(R"({"value":[5,1]})",
+                      R"({"fields":{"value":[5.0000001,1.0000001],"extra":7}})",
+                      "fields", 1e-6, 1e-6).match, true);
+    expect_eq("complex arithmetic pair wrong imaginary",
+              compare(R"({"value":[5,1]})",
+                      R"({"fields":{"value":[5,2]}})",
+                      "fields", 1e-6, 1e-6).match, false);
+    expect_eq("complex modulus and argument pass",
+              compare(R"({"modulus":5,"argument":0.927295218})",
+                      R"({"fields":{"modulus":5.0000001,"argument":0.9272953}})",
+                      "fields", 1e-5, 1e-5).match, true);
+    expect_eq("complex modulus wrong",
+              compare(R"({"modulus":5})",
+                      R"({"fields":{"modulus":4.9}})",
+                      "fields", 1e-6, 1e-6).match, false);
+    expect_eq("complex polynomial root multiset pass",
+              compare(R"({"root_set":{"__multiset__":[[0,1],[0,-1]]}})",
+                      R"({"fields":{"root_set":[[0,-1],[0,1]]}})",
+                      "fields", 1e-6, 1e-6).match, true);
+    expect_eq("complex polynomial root multiset wrong multiplicity",
+              compare(R"({"root_set":{"__multiset__":[[0,1],[0,1]]}})",
+                      R"({"fields":{"root_set":[[0,1],[0,-1]]}})",
+                      "fields", 1e-6, 1e-6).match, false);
+    expect_eq("complex Mobius nested fields pass",
+              compare(R"({"determinant":[-1,0],"images":[[0,1],[1,0]],"cross_ratio_before":[1,0],"cross_ratio_after":[1,0],"fixed_points":{"__multiset__":[[1,0],[-1,0]]}})",
+                      R"({"fields":{"determinant":[-1,0],"images":[[0,1],[1,0]],"cross_ratio_before":[1,0],"cross_ratio_after":[1,0],"fixed_points":[[-1,0],[1,0]]}})",
+                      "fields", 1e-6, 1e-6).match, true);
+    expect_eq("complex Mobius wrong image rejected",
+              compare(R"({"images":[[0,1],[1,0]]})",
+                      R"({"fields":{"images":[[0,2],[1,0]]}})",
+                      "fields", 1e-6, 1e-6).match, false);
+    expect_eq("complex malformed answer rejected",
+              compare(R"({"value":[5,1]})", "{not json",
+                      "fields", 1e-6, 1e-6).match, false);
+
+    {
+        using cpx::validate_complex_oracle;
+        auto pass_ok = [&](const std::string& op, const nlohmann::json& params,
+                           const std::string& expected) {
+            try {
+                return !validate_complex_oracle(op, params, expected).empty();
+            } catch (...) {
+                return false;
+            }
+        };
+        auto rejects = [&](const std::string& op, const nlohmann::json& params,
+                           const std::string& expected) {
+            try {
+                (void)validate_complex_oracle(op, params, expected);
+                return false;
+            } catch (const harness::ValidationError&) {
+                return true;
+            } catch (...) {
+                return false;
+            }
+        };
+        expect_eq("complex oracle arithmetic pass",
+                  pass_ok("complex.arithmetic",
+                          {{"case", "evaluate"},
+                           {"expression", "(2 + 3*i)*(1 - i)"}},
+                          R"({"value":[5,1]})"), true);
+        expect_eq("complex oracle arithmetic wrong rejected",
+                  rejects("complex.arithmetic",
+                          {{"case", "evaluate"},
+                           {"expression", "(2 + 3*i)*(1 - i)"}},
+                          R"({"value":[5,2]})"), true);
+        expect_eq("complex oracle malformed expected rejected",
+                  rejects("complex.arithmetic",
+                          {{"case", "evaluate"},
+                           {"expression", "(2 + 3*i)*(1 - i)"}},
+                          "{not json"), true);
+        expect_eq("complex oracle polynomial roots pass",
+                  pass_ok("complex.roots",
+                          {{"case", "polynomial_roots"},
+                           {"coefficients", {{1.0, 0.0}, {0.0, 0.0}, {1.0, 0.0}}}},
+                          R"({"root_set":{"__multiset__":[[0,1],[0,-1]]}})"), true);
+        expect_eq("complex oracle polynomial roots wrong rejected",
+                  rejects("complex.roots",
+                          {{"case", "polynomial_roots"},
+                           {"coefficients", {{1.0, 0.0}, {0.0, 0.0}, {1.0, 0.0}}}},
+                          R"({"root_set":{"__multiset__":[[0,1],[0,2]]}})"), true);
+        expect_eq("complex oracle Laurent coefficients pass",
+                  pass_ok("complex.laurent",
+                          {{"case", "laurent"}, {"f", "exp(z)/z^3"},
+                           {"min_power", -3}, {"max_power", 1}},
+                          R"({"coefficients":[[1,0],[1,0],[0.5,0],[0.1666666667,0],[0.0416666667,0]]})"), true);
+        expect_eq("complex oracle Laurent coefficients wrong rejected",
+                  rejects("complex.laurent",
+                          {{"case", "laurent"}, {"f", "exp(z)/z^3"},
+                           {"min_power", -3}, {"max_power", 1}},
+                          R"({"coefficients":[[1,0],[1,0],[0.5,0],[0.2,0],[0.0416666667,0]]})"), true);
+    }
+
+}
+
+int main() {
+    test_unit_core();
+    test_unit_extended();
     std::cout << "Unit checks: " << checks - failures << "/" << checks << " passed\n";
     return failures ? 1 : 0;
 }

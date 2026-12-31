@@ -33,9 +33,14 @@ def check_file(path: Path) -> list[str]:
         data = json.loads(path.read_text(encoding="utf-8"))
     except Exception as exc:  # pragma: no cover - defensive CLI handling
         return [f"{path}: cannot read SARIF: {exc}"]
+    if not isinstance(data, dict) or not isinstance(data.get("runs"), list) or not data["runs"]:
+        return [f"{path}: malformed SARIF: missing non-empty runs array"]
 
     problems: list[str] = []
     for run_index, run in enumerate(data.get("runs", [])):
+        if not isinstance(run, dict):
+            problems.append(f"{path} run#{run_index}: run entry is not an object")
+            continue
         defaults = _rule_levels(run)
         for result in run.get("results", []) or []:
             rule_id = str(result.get("ruleId") or result.get("rule", {}).get("id") or "")

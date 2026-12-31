@@ -457,6 +457,674 @@
     "ineq.verify": {
       "description": "Inequality verification.",
       "profile": "core"
+    },
+    "algebra.apart": {
+      "description": "Partial-fraction decomposition of a rational expression.",
+      "profile": "extended"
+    },
+    "algebra.eliminate": {
+      "description": "Eliminate variables using resultants or Groebner bases.",
+      "profile": "extended"
+    },
+    "algebra.solve_inequality": {
+      "description": "Solve a univariate inequality and return its interval solution set.",
+      "profile": "core"
+    },
+    "algebra.solve_equation": {
+      "description": "Solve a univariate rational, radical, absolute-value, or transcendental equation.",
+      "profile": "core"
+    },
+    "ode.system_solve": {
+      "description": "Solve a linear or nonlinear system of ordinary differential equations.",
+      "profile": "core"
+    },
+    "ode.wronskian": {
+      "description": "Compute the Wronskian of a list of functions.",
+      "profile": "core"
+    },
+    "ode.phase_portrait": {
+      "description": "Compute phase-plane equilibrium, stability, and trajectory invariants.",
+      "profile": "extended"
+    },
+    "ode.stability": {
+      "description": "Analyze local or Lyapunov stability of an ODE or equilibrium.",
+      "profile": "extended"
+    },
+    "ode.bvp_two_point": {
+      "description": "Solve a two-point boundary-value problem numerically or symbolically.",
+      "profile": "extended"
+    },
+    "ode.laplace_solve": {
+      "description": "Solve a linear initial-value ODE using Laplace transforms.",
+      "profile": "extended"
+    },
+    "special.bessel": {
+      "description": "Evaluate Bessel or modified Bessel functions and recurrence identities.",
+      "profile": "core"
+    },
+    "special.legendre": {
+      "description": "Evaluate Legendre or associated Legendre functions and recurrence identities.",
+      "profile": "core"
+    },
+    "special.erf": {
+      "description": "Evaluate error, complementary error, and Gaussian-integral functions.",
+      "profile": "core"
+    },
+    "special.orthogonal_series": {
+      "description": "Expand a function in a classical orthogonal-polynomial series.",
+      "profile": "extended"
+    },
+    "geom.barycentric": {
+      "description": "Barycentric coordinates and weighted triangle interpolation.",
+      "profile": "core"
+    },
+    "geom.circle_power": {
+      "description": "Power of a point, radical axis, and circle incidence invariants.",
+      "profile": "core"
+    },
+    "geom.conic_classify": {
+      "description": "Classify a general conic from its quadratic coefficients.",
+      "profile": "core"
+    },
+    "geom.coordinate_transform": {
+      "description": "Convert coordinates between Cartesian, polar, cylindrical, and spherical systems.",
+      "profile": "core"
+    },
+    "geom.surface_fundamental": {
+      "description": "Compute first and second fundamental forms of a parametric surface.",
+      "profile": "extended"
+    },
+    "geom.christoffel_symbols": {
+      "description": "Compute Christoffel symbols and covariant derivatives of a metric.",
+      "profile": "extended"
+    },
+    "geom.riemann_metric": {
+      "description": "Compute Riemann-curvature or metric tensor invariants of a surface.",
+      "profile": "extended"
+    },
+    "geom.geodesic": {
+      "description": "Compute geodesic equations or geodesic trajectories on a surface.",
+      "profile": "extended"
+    },
+    "geom.surface_tangent": {
+      "description": "Compute tangent and normal vectors to a parametric surface.",
+      "profile": "extended"
+    },
+    "geom.surface_global": {
+      "description": "Compute global surface invariants such as area, boundary, and total curvature.",
+      "profile": "extended"
+    },
+    "geom.isocline": {
+      "description": "Compute isoclines and slope-field geometry of a planar ODE.",
+      "profile": "extended"
+    },
+    "geom.least_squares_fit": {
+      "description": "Fit polynomial or affine geometric models by least squares.",
+      "profile": "core"
+    },
+    "geom.line_2d": {
+      "description": "Planar line geometry including distance, angle, and intersection.",
+      "profile": "core"
+    },
+    "geom.mesh_simplify": {
+      "description": "Simplify a polygonal or triangular mesh to a target element count.",
+      "profile": "extended"
+    },
+    "geom.osculating_circle": {
+      "description": "Compute osculating circles, curvature, and evolute of a planar curve.",
+      "profile": "extended"
+    },
+    "geom.phase_geometry": {
+      "description": "Phase-plane geometry for a planar vector field or ODE system.",
+      "profile": "extended"
+    },
+    "geom.polygon_clip": {
+      "description": "Clip polygons against a convex window and return the clipped boundary.",
+      "profile": "core"
+    },
+    "geom.projective_transform": {
+      "description": "Projective plane transformations, cross-ratios, and incidence invariants.",
+      "profile": "extended"
+    },
+    "geom.quadratic_form": {
+      "description": "Classify and diagonalize planar or spatial quadratic forms.",
+      "profile": "core"
+    },
+    "geom.quadric_classify": {
+      "description": "Classify a three-dimensional quadric from its implicit coefficients.",
+      "profile": "extended"
+    },
+    "geom.similarity_ratio": {
+      "description": "Compute similarity ratios and geometric scaling factors.",
+      "profile": "core"
+    },
+    "geom.so3_interpolation": {
+      "description": "Interpolate spatial rotations on SO(3) using slerp or Euler/quaternion maps.",
+      "profile": "extended"
+    },
+    "geom.solid_metrics": {
+      "description": "Compute volume, surface area, and invariants of three-dimensional solids.",
+      "profile": "core"
+    },
+    "geom.centroid": {
+      "description": "Compute centroid or area-weighted center of a geometric figure.",
+      "profile": "core"
+    },
+    "geom.voronoi_diagram": {
+      "description": "Compute planar Voronoi or Delaunay nearest-neighbor structures.",
+      "profile": "extended"
+    },
+    "linalg.cholesky": {
+      "description": "Cholesky factorization of a Hermitian positive-definite matrix.",
+      "profile": "core"
+    },
+    "linalg.transpose": {
+      "description": "Matrix transpose or conjugate transpose.",
+      "profile": "core"
+    },
+    "linalg.symmetric_eigen": {
+      "description": "Eigenvalues and eigenvectors of a symmetric or Hermitian matrix.",
+      "profile": "core"
+    },
+    "linalg.iterative_eigen": {
+      "description": "Iterative approximation of dominant eigenvalues and eigenvectors.",
+      "profile": "extended"
+    },
+    "linalg.iterative_solve": {
+      "description": "Iterative linear-system solution methods.",
+      "profile": "extended"
+    },
+    "linalg.conditioning": {
+      "description": "Condition numbers, backward-error bounds, and perturbation sensitivity.",
+      "profile": "core"
+    },
+    "linalg.regularization": {
+      "description": "Regularized linear least-squares systems such as Tikhonov or ridge solvers.",
+      "profile": "extended"
+    },
+    "linalg.preconditioning": {
+      "description": "Construct or apply a preconditioner for iterative linear solvers.",
+      "profile": "extended"
+    },
+    "linalg.matrix_exponential": {
+      "description": "Compute the matrix exponential or a related matrix function.",
+      "profile": "core"
+    },
+    "linalg.lyapunov": {
+      "description": "Solve a continuous or discrete Lyapunov matrix equation.",
+      "profile": "extended"
+    },
+    "linalg.sylvester": {
+      "description": "Solve a Sylvester matrix equation.",
+      "profile": "extended"
+    },
+    "linalg.gram_schmidt": {
+      "description": "Orthonormalize a vector set using Gram-Schmidt or modified Gram-Schmidt.",
+      "profile": "core"
+    },
+    "calc.derivative": {
+      "description": "Compute explicit, implicit, parametric, or higher-order derivatives.",
+      "profile": "core"
+    },
+    "calc.integral": {
+      "description": "Compute definite, indefinite, improper, singular, or principal-value integrals.",
+      "profile": "core"
+    },
+    "calc.principal_value": {
+      "description": "Compute a Cauchy principal value integral.",
+      "profile": "extended"
+    },
+    "calc.arc_length": {
+      "description": "Compute arc length of a planar or spatial curve.",
+      "profile": "core"
+    },
+    "calc.volume_of_revolution": {
+      "description": "Compute volume generated by rotating a planar region about an axis.",
+      "profile": "core"
+    },
+    "calc.continuity": {
+      "description": "Analyze continuity, differentiability, and one-sided behavior at a point.",
+      "profile": "core"
+    },
+    "calc.extrema": {
+      "description": "Find critical points, extrema, and concavity intervals of a univariate function.",
+      "profile": "core"
+    },
+    "calc.tangent_line": {
+      "description": "Compute tangent and normal lines to a curve at a point.",
+      "profile": "core"
+    },
+    "calc.series_radius": {
+      "description": "Compute convergence radius and interval of a power series.",
+      "profile": "core"
+    },
+    "calc.laurent_series": {
+      "description": "Compute Laurent or Frobenius series expansions around a singular point.",
+      "profile": "extended"
+    },
+    "calc.implicit_derivative": {
+      "description": "Compute derivatives defined implicitly by an equation.",
+      "profile": "core"
+    },
+    "calc.parametric_derivative": {
+      "description": "Compute derivatives of parametrically defined curves.",
+      "profile": "core"
+    },
+    "stat.pdf": {
+      "description": "Probability mass or density function evaluation for a named distribution.",
+      "profile": "core"
+    },
+    "stat.cdf": {
+      "description": "Cumulative distribution, survival, or quantile function evaluation.",
+      "profile": "core"
+    },
+    "stat.quantile": {
+      "description": "Distribution quantile or inverse cumulative probability evaluation.",
+      "profile": "core"
+    },
+    "stat.moments": {
+      "description": "Distribution moments, expectation, variance, and moment-generating functions.",
+      "profile": "core"
+    },
+    "stat.hypothesis_test": {
+      "description": "Compute a test statistic, p-value, critical value, and rejection decision.",
+      "profile": "core"
+    },
+    "stat.confidence_interval": {
+      "description": "Compute a confidence interval for a population parameter.",
+      "profile": "core"
+    },
+    "stat.regression": {
+      "description": "Fit simple, multiple, or polynomial ordinary least-squares regression models.",
+      "profile": "core"
+    },
+    "stat.descriptive": {
+      "description": "Compute descriptive statistics of a sample or dataset.",
+      "profile": "core"
+    },
+    "stat.correlation": {
+      "description": "Compute Pearson, Spearman, or rank correlation coefficients.",
+      "profile": "core"
+    },
+    "stat.conditional_probability": {
+      "description": "Compute Bayesian posterior, total probability, and conditional probabilities.",
+      "profile": "core"
+    },
+    "stat.joint_distribution": {
+      "description": "Compute joint, marginal, covariance, and conditional distribution summaries.",
+      "profile": "core"
+    },
+    "stat.markov_chain": {
+      "description": "Compute Markov-chain transition, absorption, and stationary quantities.",
+      "profile": "extended"
+    },
+    "stat.proportion_test": {
+      "description": "Perform a hypothesis test or interval estimate for a proportion.",
+      "profile": "core"
+    },
+    "stat.estimation": {
+      "description": "Compute point or interval parameter estimators from data.",
+      "profile": "core"
+    },
+    "mvc.gradient": {
+      "description": "Compute the gradient of a multivariate scalar function.",
+      "profile": "core"
+    },
+    "mvc.partial_derivative": {
+      "description": "Compute partial derivatives of a multivariate function.",
+      "profile": "core"
+    },
+    "mvc.hessian": {
+      "description": "Compute the Hessian matrix of second partial derivatives.",
+      "profile": "core"
+    },
+    "mvc.jacobian": {
+      "description": "Compute the Jacobian matrix of a vector-valued map or coordinate transform.",
+      "profile": "core"
+    },
+    "mvc.chain_rule": {
+      "description": "Apply the multivariate chain rule to composite functions.",
+      "profile": "core"
+    },
+    "mvc.implicit_derivative": {
+      "description": "Compute multivariate derivatives defined implicitly.",
+      "profile": "core"
+    },
+    "mvc.divergence": {
+      "description": "Compute divergence of a vector field.",
+      "profile": "core"
+    },
+    "mvc.curl": {
+      "description": "Compute curl of a three-dimensional vector field.",
+      "profile": "core"
+    },
+    "mvc.laplacian": {
+      "description": "Compute the Laplacian of a scalar field.",
+      "profile": "core"
+    },
+    "mvc.multiple_integral": {
+      "description": "Compute multiple integrals over planar or spatial regions.",
+      "profile": "core"
+    },
+    "mvc.line_integral": {
+      "description": "Compute scalar or vector line integrals along a curve.",
+      "profile": "extended"
+    },
+    "mvc.critical_points": {
+      "description": "Classify critical points and saddle points of a multivariate function.",
+      "profile": "core"
+    },
+    "mvc.lagrange_multipliers": {
+      "description": "Solve constrained optimization problems using Lagrange multipliers.",
+      "profile": "extended"
+    },
+    "mvc.vector_field": {
+      "description": "Compute vector-field potentials, fluxes, and Hamiltonian gradients.",
+      "profile": "core"
+    },
+    "mvc.coordinate_transform": {
+      "description": "Transform derivatives and Jacobians between coordinate systems.",
+      "profile": "core"
+    },
+    "discrete.graph_paths": {
+      "description": "Compute shortest paths, distances, and path properties in a graph.",
+      "profile": "core"
+    },
+    "discrete.spanning_tree": {
+      "description": "Compute spanning-tree counts, Laplacian invariants, and tree structure.",
+      "profile": "core"
+    },
+    "discrete.graph_structure": {
+      "description": "Compute graph connectedness, degrees, and structural invariants.",
+      "profile": "core"
+    },
+    "discrete.graph_coloring": {
+      "description": "Compute chromatic number or colorings of a graph.",
+      "profile": "extended"
+    },
+    "discrete.logic_sat": {
+      "description": "Evaluate propositional formulas, satisfiability, and normal-form operations.",
+      "profile": "core"
+    },
+    "discrete.boolean_expression": {
+      "description": "Evaluate boolean algebra expressions and truth assignments.",
+      "profile": "core"
+    },
+    "discrete.relation": {
+      "description": "Compute properties of binary relations and directed graphs.",
+      "profile": "core"
+    },
+    "discrete.set_operations": {
+      "description": "Compute union, intersection, difference, and set identities.",
+      "profile": "core"
+    },
+    "discrete.group_order": {
+      "description": "Compute group order, element orders, and group structure invariants.",
+      "profile": "core"
+    },
+    "discrete.permutation_group": {
+      "description": "Compute permutation group closure, cycle structure, and orbits.",
+      "profile": "core"
+    },
+    "discrete.subgroup": {
+      "description": "Enumerate or test subgroups generated by a set of elements.",
+      "profile": "extended"
+    },
+    "discrete.euler_phi": {
+      "description": "Compute Euler totient and related multiplicative arithmetic functions.",
+      "profile": "core"
+    },
+    "discrete.factorization": {
+      "description": "Compute prime factorization and divisor structure of an integer.",
+      "profile": "core"
+    },
+    "discrete.mobius": {
+      "description": "Compute the Moebius function and divisor-sum identities.",
+      "profile": "extended"
+    },
+    "discrete.modular_power": {
+      "description": "Compute modular powers and Fermat/Wilson/Euler identities.",
+      "profile": "core"
+    },
+    "discrete.diophantine": {
+      "description": "Solve linear, Pell, and related Diophantine equations.",
+      "profile": "core"
+    },
+    "discrete.partitions": {
+      "description": "Compute integer partitions, Bell numbers, derangements, and related enumerations.",
+      "profile": "extended"
+    },
+    "discrete.permutations": {
+      "description": "Count permutations, r-permutations, and combinatorial orderings.",
+      "profile": "core"
+    },
+    "discrete.generating_function": {
+      "description": "Construct and convolve ordinary or exponential generating functions.",
+      "profile": "extended"
+    },
+    "discrete.quadratic_residues": {
+      "description": "Compute Legendre/Jacobi symbols, quadratic residues, and roots mod p.",
+      "profile": "core"
+    },
+    "discrete.primitive_root": {
+      "description": "Find primitive roots modulo a prime or prime power.",
+      "profile": "core"
+    },
+    "discrete.polynomial_factorization": {
+      "description": "Factor polynomials over a prime finite field.",
+      "profile": "core"
+    },
+    "complex.arithmetic": {
+      "description": "Complex arithmetic, modulus, argument, conjugate, and division.",
+      "profile": "core"
+    },
+    "complex.roots": {
+      "description": "Compute polynomial complex roots or roots of unity.",
+      "profile": "core"
+    },
+    "complex.powers": {
+      "description": "Compute complex powers, roots, and De Moivre identities.",
+      "profile": "core"
+    },
+    "complex.transcendental": {
+      "description": "Evaluate and simplify complex elementary transcendental functions.",
+      "profile": "extended"
+    },
+    "complex.laurent": {
+      "description": "Compute Laurent series, poles, and order of singularities.",
+      "profile": "core"
+    },
+    "complex.conformal": {
+      "description": "Analyze conformal mappings, angles, and local scale factors.",
+      "profile": "core"
+    },
+    "complex.branch_cut": {
+      "description": "Analyze branch cuts and branch choices of multi-valued complex functions.",
+      "profile": "core"
+    },
+    "complex.contour_integral": {
+      "description": "Evaluate complex contour integrals and Cauchy integral formulas.",
+      "profile": "core"
+    },
+    "complex.residue": {
+      "description": "Compute residues at isolated poles and the residue theorem.",
+      "profile": "core"
+    },
+    "complex.cauchy_riemann": {
+      "description": "Verify Cauchy-Riemann equations and analyticity.",
+      "profile": "core"
+    },
+    "complex.harmonic_conjugate": {
+      "description": "Find harmonic conjugates and analytic completions of harmonic functions.",
+      "profile": "extended"
+    },
+    "complex.mobius": {
+      "description": "Analyze Mobius transformations, cross-ratios, and fixed points.",
+      "profile": "extended"
+    },
+    "pde.heat_ivp": {
+      "description": "Solve a heat-equation initial-boundary-value problem.",
+      "profile": "core"
+    },
+    "pde.wave_ivp": {
+      "description": "Solve a wave-equation initial-boundary-value problem.",
+      "profile": "core"
+    },
+    "pde.laplace_bvp": {
+      "description": "Solve a Laplace boundary-value problem in a rectangular or radial domain.",
+      "profile": "core"
+    },
+    "pde.transport": {
+      "description": "Solve first-order transport or advection equations by characteristics.",
+      "profile": "core"
+    },
+    "pde.classify": {
+      "description": "Classify second-order PDEs as elliptic, parabolic, or hyperbolic.",
+      "profile": "core"
+    },
+    "pde.fourier_series": {
+      "description": "Compute Fourier series coefficients and truncated series values.",
+      "profile": "core"
+    },
+    "pde.fourier_transform": {
+      "description": "Compute Fourier transforms and inverse transforms.",
+      "profile": "core"
+    },
+    "pde.laplace_transform": {
+      "description": "Compute Laplace transforms of functions, derivatives, and steps/impulses.",
+      "profile": "core"
+    },
+    "pde.inverse_laplace": {
+      "description": "Compute inverse Laplace transforms and series solutions.",
+      "profile": "core"
+    },
+    "pde.z_transform": {
+      "description": "Compute Z transforms and inverse Z transforms of discrete sequences.",
+      "profile": "core"
+    },
+    "pde.convolution": {
+      "description": "Compute continuous or discrete convolutions and convolution theorem identities.",
+      "profile": "core"
+    },
+    "pde.parseval": {
+      "description": "Verify Parseval identities for Fourier or orthogonal expansions.",
+      "profile": "core"
+    },
+    "pde.helmholtz": {
+      "description": "Solve Helmholtz boundary-value problems on rectangular domains.",
+      "profile": "extended"
+    },
+    "pde.poisson_bvp": {
+      "description": "Solve Poisson boundary-value problems symbolically or numerically.",
+      "profile": "core"
+    },
+    "pde.characteristics": {
+      "description": "Solve first-order PDEs using characteristics or quasi-linear methods.",
+      "profile": "core"
+    },
+    "pde.burgers": {
+      "description": "Solve viscous or inviscid Burgers equations.",
+      "profile": "extended"
+    },
+    "pde.heat_kernel": {
+      "description": "Compute heat-kernel evolution and fundamental-solution quantities.",
+      "profile": "extended"
+    },
+    "pde.disk_bvp": {
+      "description": "Solve harmonic boundary-value problems on a disk.",
+      "profile": "extended"
+    },
+    "pde.annulus_bvp": {
+      "description": "Solve boundary-value problems on an annulus.",
+      "profile": "extended"
+    },
+    "pde.sphere_bvp": {
+      "description": "Solve boundary-value problems on a spherical surface.",
+      "profile": "extended"
+    },
+    "pde.heat_numeric": {
+      "description": "Numerically solve the heat equation on a spatial grid.",
+      "profile": "extended"
+    },
+    "pde.wave_numeric": {
+      "description": "Numerically solve the wave equation on a spatial grid.",
+      "profile": "extended"
+    },
+    "pde.mol": {
+      "description": "Solve a PDE using the method of lines.",
+      "profile": "extended"
+    },
+    "num.root_finding": {
+      "description": "Find real or complex roots using bisection, Newton, secant, Brent, or multi-root methods.",
+      "profile": "core"
+    },
+    "num.quadrature": {
+      "description": "Compute numerical integrals using quadrature rules.",
+      "profile": "core"
+    },
+    "num.interpolation": {
+      "description": "Construct and evaluate polynomial, Chebyshev, Newton, Lagrange, or spline interpolants.",
+      "profile": "core"
+    },
+    "num.conditioning": {
+      "description": "Analyze floating-point conditioning, cancellation, and backward error.",
+      "profile": "core"
+    },
+    "num.optimization": {
+      "description": "Solve numerical unconstrained, constrained, linear, or quadratic optimization problems.",
+      "profile": "core"
+    },
+    "num.linear_algebra": {
+      "description": "Perform numerical matrix factorizations and linear-system solves.",
+      "profile": "core"
+    },
+    "num.differentiation": {
+      "description": "Compute numerical derivatives using forward, central, or Richardson schemes.",
+      "profile": "core"
+    },
+    "num.floating_point": {
+      "description": "Analyze floating-point error, precision, and overflow/underflow behavior.",
+      "profile": "extended"
+    },
+    "adv.ill_conditioned": {
+      "description": "Evaluate or solve ill-conditioned linear systems with certified error bounds.",
+      "profile": "core"
+    },
+    "adv.cancellation": {
+      "description": "Detect and evaluate catastrophic cancellation cases.",
+      "profile": "core"
+    },
+    "adv.overflow_underflow": {
+      "description": "Detect and handle overflow, underflow, and extreme-exponent arithmetic.",
+      "profile": "core"
+    },
+    "adv.degenerate_geom": {
+      "description": "Handle degenerate geometric configurations and singularity traps.",
+      "profile": "core"
+    },
+    "adv.numeric_limit": {
+      "description": "Evaluate numerically delicate limits and asymptotic behavior.",
+      "profile": "extended"
+    },
+    "adv.special_function_gap": {
+      "description": "Probe special-function coverage boundaries and unsupported forms.",
+      "profile": "extended"
+    },
+    "adv.syntax_rejection": {
+      "description": "Reject malformed or ambiguous mathematical syntax deterministically.",
+      "profile": "core"
+    },
+    "adv.domain_trap": {
+      "description": "Detect branch, domain, and singularity traps in symbolic evaluation.",
+      "profile": "core"
+    },
+    "adv.symbolic_identity": {
+      "description": "Verify or refute delicate symbolic identities.",
+      "profile": "core"
+    },
+    "adv.symbolic_stress": {
+      "description": "Stress symbolic engines with adversarial CAS identity cases.",
+      "profile": "extended"
     }
   }
 }

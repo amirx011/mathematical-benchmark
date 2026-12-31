@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Configure/build the release binary, run ctest, then optionally verify any
-# requested external engines and generate comparison reports.
+# Run static gates, configure/build the release binary, run ctest and binary
+# gates, then optionally verify any requested external engines and generate
+# comparison reports.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -9,12 +10,15 @@ BUILD_DIR="${BUILD_DIR:-build}"
 JOBS="${JOBS:-2}"
 CMAKE_BUILD_TYPE="${CMAKE_BUILD_TYPE:-Release}"
 
+bash scripts/verify_gates.sh --static-only
+
 # shellcheck disable=SC2086
 cmake -S . -B "$BUILD_DIR" \
   -DCMAKE_BUILD_TYPE="$CMAKE_BUILD_TYPE" \
   ${CMAKE_FLAGS:-}
 cmake --build "$BUILD_DIR" -j"$JOBS"
 ctest --test-dir "$BUILD_DIR" --output-on-failure
+bash scripts/verify_gates.sh --skip-static "$BUILD_DIR/mathematical_benchmark"
 
 mkdir -p reports datasets
 
@@ -59,7 +63,14 @@ run_verify() {
     exit "$rc"
   fi
   python3 reports/verify_reports.py --engine "$engine" --root . \
-    --binary "$BUILD_DIR/mathematical_benchmark"
+    --binary "$BUILD_DIR/mathematical_benchmark" \
+    --expected-registry tests/golden/registry.tsv \
+    --forbid-local-failures --strict-run-id
+  local matrix="reports/capability_matrix.${engine}.json"
+  python3 scripts/build_capability_matrix.py --engine "$engine" \
+    --expected-registry tests/golden/registry.tsv --output "$matrix"
+  python3 scripts/build_capability_matrix.py --engine "$engine" \
+    --expected-registry tests/golden/registry.tsv --output "$matrix" --check
 }
 
 for engine in "${ENGINES[@]}"; do

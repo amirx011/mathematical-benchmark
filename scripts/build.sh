@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Build, run ctest, optionally regenerate reports/datasets and verify them.
+# Build, run mandatory gates and ctest, optionally regenerate reports/datasets
+# and verify them.
 #
 # Usage:
-#   scripts/build.sh              configure/build, ctest, verify selected engine
+#   scripts/build.sh              configure/build, ctest, gates, verify selected engine
 #   scripts/build.sh --clean      remove build and generated reports first
-#   scripts/build.sh --build-only configure/build and run ctest only
+#   scripts/build.sh --build-only configure/build, ctest, and gates only
 # Environment:
 #   MB_ENGINE=sympy               selected engine id (default sympy)
 #   MB_ENGINE_CMD=...             override subprocess engine command
@@ -46,15 +47,18 @@ if [ "$CLEAN" -eq 1 ]; then
   rm -f reports/results.json reports/results.csv reports/VERIFICATION_REPORT.md
 fi
 
+bash scripts/verify_gates.sh --static-only
+
 # shellcheck disable=SC2086
 cmake -S . -B "$BUILD_DIR" \
   -DCMAKE_BUILD_TYPE="$CMAKE_BUILD_TYPE" \
   ${CMAKE_FLAGS:-}
 cmake --build "$BUILD_DIR" -j"$JOBS"
 ctest --test-dir "$BUILD_DIR" --output-on-failure
+bash scripts/verify_gates.sh --skip-static "$BUILD_DIR/mathematical_benchmark"
 
 if [ "$BUILD_ONLY" -eq 1 ]; then
-  echo "Build and core tests complete."
+  echo "Build, core tests, and mandatory gates complete."
   exit 0
 fi
 
@@ -80,5 +84,12 @@ if [ "$rc" -ge 2 ]; then
 fi
 
 python3 reports/verify_reports.py --engine "$ENGINE" --root . \
-  --binary "$BUILD_DIR/mathematical_benchmark"
-echo "Build, core tests, report generation, and verification complete."
+  --binary "$BUILD_DIR/mathematical_benchmark" \
+  --expected-registry tests/golden/registry.tsv \
+  --forbid-local-failures --strict-run-id
+MATRIX="reports/capability_matrix.${ENGINE}.json"
+python3 scripts/build_capability_matrix.py --engine "$ENGINE" \
+  --expected-registry tests/golden/registry.tsv --output "$MATRIX"
+python3 scripts/build_capability_matrix.py --engine "$ENGINE" \
+  --expected-registry tests/golden/registry.tsv --output "$MATRIX" --check
+echo "Build, core tests, report generation, capability matrix, and verification complete."

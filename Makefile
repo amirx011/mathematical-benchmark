@@ -8,7 +8,7 @@ CMAKE_FLAGS ?=
 CMAKE_CONFIGURE_FLAGS := -S . -B $(BUILD_DIR) $(CMAKE_FLAGS)
 
 .PHONY: all configure build run test unit-test pipeline-test exit-code-test \
-	test-all clean
+	static-gates gates scale-gate refresh-reports check test-all clean
 
 all: build
 
@@ -18,7 +18,7 @@ configure:
 build: configure
 	$(CMAKE) --build $(BUILD_DIR) -j$(JOBS)
 
-run: build
+run: build gates
 	./$(BUILD_DIR)/mathematical_benchmark --engine sympy \
 		--cmd "python3 adapters/sympy/adapter.py" --emit-datasets --report-dir .
 
@@ -33,8 +33,23 @@ pipeline-test: build
 exit-code-test: build
 	bash tests/exit_code_tests.sh $(BUILD_DIR)/mathematical_benchmark
 
-test-all: build
-	$(CMAKE) --build $(BUILD_DIR) --target test
+static-gates:
+	bash scripts/verify_gates.sh --static-only
+
+gates: build
+	bash scripts/verify_gates.sh --skip-static $(BUILD_DIR)/mathematical_benchmark
+
+scale-gate: build
+	python3 scripts/check_scale_budgets.py --binary $(BUILD_DIR)/mathematical_benchmark
+
+refresh-reports: build
+	bash scripts/refresh_reports.sh
+
+check: test-all
+
+test-all: static-gates build
+	ctest --test-dir $(BUILD_DIR) --output-on-failure
+	bash scripts/verify_gates.sh --skip-static $(BUILD_DIR)/mathematical_benchmark
 
 clean:
 	rm -rf $(BUILD_DIR)

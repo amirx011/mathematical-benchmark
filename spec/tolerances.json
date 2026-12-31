@@ -8,6 +8,10 @@
     "numeric_tight": {"abs": 1e-9, "rel": 1e-8, "description": "Tight numeric checks."},
     "numeric_moderate": {"abs": 1e-6, "rel": 1e-6, "description": "Moderate numeric checks."},
     "numeric_coarse": {"abs": 1e-5, "rel": 1e-5, "description": "Coarse numeric checks for iterative or sampled results."},
-    "ode_numeric": {"abs": 1e-4, "rel": 1e-3, "description": "ODE numerical integration checks."}
+    "ode_numeric": {"abs": 1e-4, "rel": 1e-3, "description": "ODE numerical integration checks."},
+    "statistics": {"abs": 1e-7, "rel": 1e-7, "description": "Probability, moments, test statistics, and regression coefficients."},
+    "numeric_iterative": {"abs": 1e-6, "rel": 1e-6, "description": "Iterative numerical methods (roots, linear solvers, optimization)."},
+    "pde_grid": {"abs": 1e-2, "rel": 1e-2, "description": "Grid-based numerical PDE and Fourier series comparisons."},
+    "adversarial_high_precision": {"abs": 1e-12, "rel": 1e-12, "description": "High-precision adversarial and conditioning probes."}
   }
 }

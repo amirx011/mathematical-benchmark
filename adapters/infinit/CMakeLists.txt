@@ -30,6 +30,10 @@ find_package(Threads REQUIRED)
 
 add_library(mb_adapter_infinit MODULE
   infinit_adapter.cpp
+  infinit_request.cpp
+  infinit_extract.cpp
+  infinit_normalize.cpp
+  infinit_runtime.cpp
   plugin.cpp
 )
 target_include_directories(mb_adapter_infinit PRIVATE

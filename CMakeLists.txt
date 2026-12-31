@@ -22,6 +22,24 @@ endif()
 find_package(Eigen3 REQUIRED NO_MODULE)
 find_package(Threads REQUIRED)
 
+include(${CMAKE_CURRENT_SOURCE_DIR}/src/metadata/generated_sources.cmake)
+
+set(MB_COMPARE_SOURCES
+  src/compare/compare_common.cpp
+  src/compare/compare_expr.cpp
+  src/compare/compare_parse.cpp
+  src/compare/compare_complex.cpp
+  src/compare/compare_complex_matrix.cpp
+  src/compare/compare_matrix.cpp
+  src/compare/compare_multiset.cpp
+  src/compare/compare_exact.cpp
+  src/compare/compare_symbolic.cpp
+  src/compare/compare_invariant.cpp
+  src/compare/compare_structured.cpp
+  src/compare/compare_public.cpp
+)
+
+
 # Separate object libraries per domain keep incremental rebuilds scoped to a
 # single suite file and prevent unrelated heavy headers from being pulled in.
 function(mb_add_suite_domain name)
@@ -33,9 +51,15 @@ endfunction()
 
 mb_add_suite_domain(mb_suites_algebra
   suites/algebra/algebra_a1a4.cpp
+  suites/algebra/algebra_a1a4_part2.cpp
   suites/algebra/algebra_a5a6.cpp
+  suites/algebra/algebra_a5a6_part2.cpp
   suites/algebra/algebra_a7a8.cpp
+  suites/algebra/algebra_a7a8_part2.cpp
   suites/algebra/algebra_ext.cpp
+  suites/algebra/algebra_ext_part2.cpp
+  suites/algebra/algebra_ext_part3.cpp
+  suites/algebra/algebra_extensions.cpp
 )
 mb_add_suite_domain(mb_suites_ode
   suites/ode/ode_b1.cpp
@@ -46,12 +70,19 @@ mb_add_suite_domain(mb_suites_ode
   suites/ode/ode_b6.cpp
   suites/ode/ode_b7.cpp
   suites/ode/ode_ext.cpp
+  suites/ode/ode_ext_part2.cpp
+  suites/ode/ode_extensions.cpp
 )
 mb_add_suite_domain(mb_suites_geometry
   suites/geometry/geometry_c1c2.cpp
   suites/geometry/geometry_c3c4.cpp
   suites/geometry/geometry_c5c7.cpp
+  suites/geometry/geometry_c5c7_part2.cpp
   suites/geometry/geometry_ext.cpp
+  suites/geometry/geometry_ext_part2.cpp
+  suites/geometry/geometry_extensions.cpp
+  suites/geometry/geometry_extensions_part1.cpp
+  suites/geometry/geometry_extensions_part2.cpp
 )
 mb_add_suite_domain(mb_suites_linear_algebra
   suites/linear_algebra/linear_algebra_d1d2.cpp
@@ -59,21 +90,76 @@ mb_add_suite_domain(mb_suites_linear_algebra
   suites/linear_algebra/linear_algebra_d5d6.cpp
   suites/linear_algebra/linear_algebra_d7d8.cpp
   suites/linear_algebra/linear_algebra_ext.cpp
+  suites/linear_algebra/linear_algebra_ext_part2.cpp
+  suites/linear_algebra/linear_algebra_extensions.cpp
+  suites/linear_algebra/linear_algebra_extensions_part1.cpp
+  suites/linear_algebra/linear_algebra_extensions_part2.cpp
+)
+mb_add_suite_domain(mb_suites_calculus
+  suites/calculus/calculus_suite.cpp
+)
+mb_add_suite_domain(mb_suites_statistics
+  suites/statistics/statistics_suite.cpp
+  suites/statistics/statistics_suite_part1.cpp
+  suites/statistics/statistics_suite_part2.cpp
+  suites/statistics/statistics_suite_part3.cpp
+)
+mb_add_suite_domain(mb_suites_multivariable_calculus
+  suites/multivariable_calculus/multivariable_calculus_suite.cpp
+  suites/multivariable_calculus/multivariable_calculus_suite_part1.cpp
+  suites/multivariable_calculus/multivariable_calculus_suite_part2.cpp
+)
+mb_add_suite_domain(mb_suites_discrete
+  suites/discrete/discrete_suite.cpp
+  suites/discrete/discrete_suite_part1.cpp
+  suites/discrete/discrete_suite_part2.cpp
+)
+mb_add_suite_domain(mb_suites_complex_analysis
+  suites/complex_analysis/complex_analysis_suite.cpp
+  suites/complex_analysis/complex_analysis_suite_part1.cpp
+  suites/complex_analysis/complex_analysis_suite_part2.cpp
+)
+mb_add_suite_domain(mb_suites_pde
+  suites/pde/pde_suite.cpp
+  suites/pde/pde_suite_part1.cpp
+  suites/pde/pde_suite_part2.cpp
+)
+mb_add_suite_domain(mb_suites_numerical
+  suites/numerical/numerical_suite.cpp
+)
+mb_add_suite_domain(mb_suites_adversarial
+  suites/adversarial/adversarial_suite.cpp
+  suites/adversarial/adversarial_suite_part1.cpp
+  suites/adversarial/adversarial_suite_part2.cpp
 )
 
 add_executable(mathematical_benchmark
   src/main.cpp
   src/runner.cpp
+  src/runner_helpers.cpp
+  src/runner_benchmark.cpp
   src/report_stream.cpp
+  src/report_io.cpp
+  src/report_summary.cpp
   src/executor.cpp
-  src/test_metadata.cpp
+  src/executor_verify.cpp
+  ${MB_GENERATED_METADATA_SOURCES}
   src/engine_loader.cpp
   src/subprocess_adapter.cpp
-  src/answer_compare.cpp
+  src/subprocess_codec.cpp
+  ${MB_COMPARE_SOURCES}
   $<TARGET_OBJECTS:mb_suites_algebra>
   $<TARGET_OBJECTS:mb_suites_ode>
   $<TARGET_OBJECTS:mb_suites_geometry>
   $<TARGET_OBJECTS:mb_suites_linear_algebra>
+  $<TARGET_OBJECTS:mb_suites_calculus>
+  $<TARGET_OBJECTS:mb_suites_statistics>
+  $<TARGET_OBJECTS:mb_suites_multivariable_calculus>
+  $<TARGET_OBJECTS:mb_suites_discrete>
+  $<TARGET_OBJECTS:mb_suites_complex_analysis>
+  $<TARGET_OBJECTS:mb_suites_pde>
+  $<TARGET_OBJECTS:mb_suites_numerical>
+  $<TARGET_OBJECTS:mb_suites_adversarial>
 )
 target_include_directories(mathematical_benchmark PRIVATE include)
 target_compile_options(mathematical_benchmark PRIVATE $<$<BOOL:${ENABLE_OPTIMIZATION}>:-O2>)
@@ -97,7 +183,8 @@ enable_testing()
 
 add_executable(unit_tests
   tests/unit_tests.cpp
-  src/answer_compare.cpp
+  tests/unit_tests_extended.cpp
+  ${MB_COMPARE_SOURCES}
 )
 target_include_directories(unit_tests PRIVATE include)
 target_compile_options(unit_tests PRIVATE $<$<BOOL:${ENABLE_OPTIMIZATION}>:-O2>)
@@ -113,12 +200,18 @@ set_target_properties(mock_engine_plugin PROPERTIES OUTPUT_NAME "mock_engine")
 
 add_executable(pipeline_tests
   tests/pipeline_tests.cpp
-  src/test_metadata.cpp
+  tests/pipeline_recorded_tests.cpp
+  ${MB_GENERATED_METADATA_SOURCES}
   src/runner.cpp
+  src/runner_helpers.cpp
+  src/runner_benchmark.cpp
   src/report_stream.cpp
+  src/report_io.cpp
+  src/report_summary.cpp
   src/engine_loader.cpp
   src/subprocess_adapter.cpp
-  src/answer_compare.cpp
+  src/subprocess_codec.cpp
+  ${MB_COMPARE_SOURCES}
 )
 target_include_directories(pipeline_tests PRIVATE include)
 target_compile_options(pipeline_tests PRIVATE $<$<BOOL:${ENABLE_OPTIMIZATION}>:-O2>)
@@ -131,3 +224,4 @@ target_link_libraries(pipeline_tests PRIVATE
 add_test(NAME pipeline_tests COMMAND pipeline_tests "$<TARGET_FILE:mock_engine_plugin>")
 add_test(NAME exit_code_tests COMMAND bash "${CMAKE_CURRENT_SOURCE_DIR}/tests/exit_code_tests.sh"
          "$<TARGET_FILE:mathematical_benchmark>" "$<TARGET_FILE:mock_engine_plugin>")
+add_test(NAME phase3_script_tests COMMAND python3 "${CMAKE_CURRENT_SOURCE_DIR}/tests/phase3_script_tests.py")

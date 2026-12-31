@@ -13,6 +13,11 @@
       "reason": "fixture log identity support"
     },
     {
+      "capability": "A8.6_convergence_divergence",
+      "state": "SUPPORTED",
+      "reason": "fixture convergence categories"
+    },
+    {
       "capability": "A8.6_convergence_divergence#divergent_geometric",
       "state": "SUPPORTED",
       "reason": "fixture divergent geometric series support"
@@ -23,14 +28,29 @@
       "reason": "fixture divergent p-series support"
     },
     {
-      "capability": "A8.6_convergence_divergence",
-      "state": "SUPPORTED",
-      "reason": "fixture convergence categories"
-    },
-    {
       "capability": "B5.3_nonlinear_second_order",
       "state": "NOT_EXPOSED",
       "reason": "fixture nonlinear second-order closed form is not exposed"
+    },
+    {
+      "capability": "ComplexAnalysis.Arithmetic",
+      "state": "SUPPORTED",
+      "reason": "fixture complex analysis arithmetic support"
+    },
+    {
+      "capability": "ComplexAnalysis.MobiusTransformations",
+      "state": "SUPPORTED",
+      "reason": "fixture complex analysis Mobius transformation support"
+    },
+    {
+      "capability": "ComplexAnalysis.ModulusArgument",
+      "state": "SUPPORTED",
+      "reason": "fixture complex analysis modulus and argument support"
+    },
+    {
+      "capability": "ComplexAnalysis.PolynomialRoots",
+      "state": "SUPPORTED",
+      "reason": "fixture complex analysis polynomial roots support"
     },
     {
       "capability": "ComplexGeometry.RootsOfUnity",
@@ -68,9 +88,274 @@
       "reason": "fixture exact rational arithmetic"
     },
     {
+      "capability": "Discrete.Combinations",
+      "state": "SUPPORTED",
+      "reason": "fixture discrete combinatorics support"
+    },
+    {
+      "capability": "Discrete.GraphShortestPath",
+      "state": "SUPPORTED",
+      "reason": "fixture discrete graph shortest-path support"
+    },
+    {
+      "capability": "Discrete.RelationProperties",
+      "state": "SUPPORTED",
+      "reason": "fixture discrete relation-property support"
+    },
+    {
       "capability": "ODEExt.DelayDifferential",
       "state": "SUPPORTED",
       "reason": "fixture delay differential equations"
+    },
+    {
+      "capability": "PDE.Classify",
+      "state": "SUPPORTED",
+      "reason": "fixture PDE classification support"
+    },
+    {
+      "capability": "PDE.FourierSeries",
+      "state": "SUPPORTED",
+      "reason": "fixture PDE Fourier-series support"
+    },
+    {
+      "capability": "NUM.RootFinding.Bisection",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.RootFinding.Newton",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.RootFinding.Secant",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.RootFinding.Brent",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.RootFinding.MultiRoot",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Interpolation.Lagrange",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Interpolation.DividedDifferences",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Interpolation.Chebyshev",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Interpolation.Runge",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Interpolation.Spline",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Differentiation.Forward",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Differentiation.Central",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Differentiation.Richardson",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Quadrature.GaussLegendre",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Quadrature.GaussKronrod",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Quadrature.Romberg",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Quadrature.AdaptiveSimpson",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Optimization.LinearProgramming",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Optimization.KktQp",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Optimization.Convex2D",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Optimization.GradientNewton",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Conditioning.FloatingPoint",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Conditioning.Cancellation",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.Conditioning.BackwardError",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.LinearAlgebra.Solve",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.LinearAlgebra.Inverse",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.LinearAlgebra.LU",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.LinearAlgebra.QR",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.LinearAlgebra.Cholesky",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.LinearAlgebra.Eigen",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.LinearAlgebra.SVD",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "NUM.LinearAlgebra.LeastSquares",
+      "state": "SUPPORTED",
+      "reason": "fixture numerical contract support"
+    },
+    {
+      "capability": "ADV.SpecialFunctions.Legendre",
+      "state": "SUPPORTED",
+      "reason": "fixture adversarial contract support"
+    },
+    {
+      "capability": "ADV.SpecialFunctions.Bessel",
+      "state": "SUPPORTED",
+      "reason": "fixture adversarial contract support"
+    },
+    {
+      "capability": "ADV.SpecialFunctions.BesselSeries",
+      "state": "SUPPORTED",
+      "reason": "fixture adversarial contract support"
+    },
+    {
+      "capability": "ADV.SpecialFunctions.OrthogonalSeries",
+      "state": "SUPPORTED",
+      "reason": "fixture adversarial contract support"
+    },
+    {
+      "capability": "ADV.SpecialFunctions.ErfNumeric",
+      "state": "SUPPORTED",
+      "reason": "fixture adversarial contract support"
+    },
+    {
+      "capability": "ADV.SpecialFunctions.GaussianIntegral",
+      "state": "SUPPORTED",
+      "reason": "fixture adversarial contract support"
+    },
+    {
+      "capability": "ADV.SpecialFunctions.CoverageGap",
+      "state": "SUPPORTED",
+      "reason": "fixture adversarial contract support"
+    },
+    {
+      "capability": "ADV.DomainTraps.QuadraticRoots",
+      "state": "SUPPORTED",
+      "reason": "fixture adversarial contract support"
+    },
+    {
+      "capability": "ADV.DomainTraps.ComplexRoots",
+      "state": "SUPPORTED",
+      "reason": "fixture adversarial contract support"
+    },
+    {
+      "capability": "ADV.SyntaxRejection.Malformed",
+      "state": "SUPPORTED",
+      "reason": "fixture adversarial contract support"
+    },
+    {
+      "capability": "ADV.SymbolicIdentity.Algebraic",
+      "state": "SUPPORTED",
+      "reason": "fixture adversarial contract support"
+    },
+    {
+      "capability": "ADV.NumericLimits.Delicate",
+      "state": "SUPPORTED",
+      "reason": "fixture adversarial contract support"
+    },
+    {
+      "capability": "ADV.SymbolicStress.NonElementary",
+      "state": "SUPPORTED",
+      "reason": "fixture adversarial contract support"
+    },
+    {
+      "capability": "ADV.SymbolicStress.Wester",
+      "state": "SUPPORTED",
+      "reason": "fixture adversarial contract support"
+    },
+    {
+      "capability": "ADV.DomainTraps.Singularity",
+      "state": "SUPPORTED",
+      "reason": "fixture adversarial contract support"
+    },
+    {
+      "capability": "ADV.LinearAlgebra.NearSingular",
+      "state": "SUPPORTED",
+      "reason": "fixture adversarial contract support"
     }
   ]
 }

@@ -17,6 +17,12 @@
     "real_tol": {"type": "numeric", "description": "Real scalar or array comparison within absolute/relative tolerance."},
     "complex_tol": {"type": "numeric", "description": "Complex scalar or array comparison within tolerance."},
     "vector_tol": {"type": "numeric", "description": "Vector comparison within tolerance."},
-    "matrix_tol": {"type": "numeric", "description": "Matrix comparison within tolerance."}
+    "matrix_tol": {"type": "numeric", "description": "Matrix comparison within tolerance."},
+    "distribution_summary": {"type": "structured", "description": "Structured probability, moments, hypothesis-test, regression, and estimator fields with mixed tolerance and exact categorical decisions."},
+    "vector_calculus": {"type": "structured", "description": "Structured vector-calculus fields (gradient, Jacobian, Hessian, divergence, curl, Laplacian, potential, flux) with scalar and array tolerance."},
+    "eigen_spectrum": {"type": "multiset", "description": "Eigenvalue spectrum compared as an unordered real/complex multiset with multiplicity, with optional structured eigenvector/invariant fields."},
+    "special_function": {"type": "numeric", "description": "Special-function values, recurrences, series coefficients, and named auxiliary fields within tolerance."},
+    "contour_series": {"type": "structured", "description": "Contour/series structures including residues, poles, integrals, radii, and ordered coefficient arrays with tolerance."},
+    "tensor_tol": {"type": "numeric", "description": "Arbitrary-rank nested numeric arrays compared elementwise in order with shape checking and tolerance."}
   }
 }

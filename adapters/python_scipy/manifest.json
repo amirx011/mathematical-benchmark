@@ -1,0 +1,3026 @@
+{
+  "schema_version": "2",
+  "engine": "python_scipy",
+  "rules": [
+    {
+      "capability": "A1.1_linear_equations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A1.1_linear_equations (15 corpus cases)."
+    },
+    {
+      "capability": "A1.2_quadratic_equations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate, calc.solve_complex for A1.2_quadratic_equations (15 corpus cases)."
+    },
+    {
+      "capability": "A1.3_polynomial_equations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A1.3_polynomial_equations (25 corpus cases)."
+    },
+    {
+      "capability": "A1.4_rational_equations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A1.4_rational_equations (20 corpus cases)."
+    },
+    {
+      "capability": "A1.5_radical_equations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A1.5_radical_equations (15 corpus cases)."
+    },
+    {
+      "capability": "A1.6_absolute_value_equations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A1.6_absolute_value_equations (15 corpus cases)."
+    },
+    {
+      "capability": "A1.7_polynomial_inequalities",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A1.7_polynomial_inequalities (15 corpus cases)."
+    },
+    {
+      "capability": "A1.8_systems_of_equations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A1.8_systems_of_equations (15 corpus cases)."
+    },
+    {
+      "capability": "A2.1_cubic_equations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate, calc.solve_complex for A2.1_cubic_equations (15 corpus cases)."
+    },
+    {
+      "capability": "A2.2_quartic_equations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate, calc.solve_complex for A2.2_quartic_equations (15 corpus cases)."
+    },
+    {
+      "capability": "A2.3_higher_degree_polynomials",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A2.3_higher_degree_polynomials (15 corpus cases)."
+    },
+    {
+      "capability": "A2.4_repeated_roots_multiplicity",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.factor for A2.4_repeated_roots_multiplicity (25 corpus cases)."
+    },
+    {
+      "capability": "A2.5_polynomial_factorization",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.factor for A2.5_polynomial_factorization (15 corpus cases)."
+    },
+    {
+      "capability": "A2.6_complex_roots",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.solve_complex for A2.6_complex_roots (15 corpus cases)."
+    },
+    {
+      "capability": "A3.1_complex_arithmetic",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A3.1_complex_arithmetic (15 corpus cases)."
+    },
+    {
+      "capability": "A3.2_complex_polynomial_equations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.solve_complex for A3.2_complex_polynomial_equations (20 corpus cases)."
+    },
+    {
+      "capability": "A3.3_conjugate_polar_modulus",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A3.3_conjugate_polar_modulus (15 corpus cases)."
+    },
+    {
+      "capability": "A3.4_roots_of_unity",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A3.4_roots_of_unity (20 corpus cases)."
+    },
+    {
+      "capability": "A3.5_complex_exp_log_euler",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A3.5_complex_exp_log_euler (25 corpus cases)."
+    },
+    {
+      "capability": "A4.1_exponential_equations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A4.1_exponential_equations (15 corpus cases)."
+    },
+    {
+      "capability": "A4.2_logarithmic_equations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A4.2_logarithmic_equations (15 corpus cases)."
+    },
+    {
+      "capability": "A4.3_trigonometric_equations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A4.3_trigonometric_equations (15 corpus cases)."
+    },
+    {
+      "capability": "A4.4_inverse_trigonometric",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A4.4_inverse_trigonometric (10 corpus cases)."
+    },
+    {
+      "capability": "A4.5_hyperbolic_equations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A4.5_hyperbolic_equations (15 corpus cases)."
+    },
+    {
+      "capability": "A4.6_mixed_transcendental",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A4.6_mixed_transcendental (15 corpus cases)."
+    },
+    {
+      "capability": "A5.1_polynomial_integration",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A5.1_polynomial_integration (10 corpus cases)."
+    },
+    {
+      "capability": "A5.2_integration_by_parts",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A5.2_integration_by_parts (10 corpus cases)."
+    },
+    {
+      "capability": "A5.3_rational_partial_fractions",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A5.3_rational_partial_fractions (15 corpus cases)."
+    },
+    {
+      "capability": "A5.4_trigonometric_integration",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A5.4_trigonometric_integration (15 corpus cases)."
+    },
+    {
+      "capability": "A5.5_exponential_logarithmic_integrals",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A5.5_exponential_logarithmic_integrals (15 corpus cases)."
+    },
+    {
+      "capability": "A5.6_radical_integrals",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A5.6_radical_integrals (10 corpus cases)."
+    },
+    {
+      "capability": "A5.7_inverse_trigonometric_integrals",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A5.7_inverse_trigonometric_integrals (10 corpus cases)."
+    },
+    {
+      "capability": "A5.8_definite_improper_integrals",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A5.8_definite_improper_integrals (10 corpus cases)."
+    },
+    {
+      "capability": "A6.1_polynomial_higher_derivatives",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A6.1_polynomial_higher_derivatives (15 corpus cases)."
+    },
+    {
+      "capability": "A6.2_product_rule",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A6.2_product_rule (10 corpus cases)."
+    },
+    {
+      "capability": "A6.3_quotient_rule",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A6.3_quotient_rule (10 corpus cases)."
+    },
+    {
+      "capability": "A6.4_chain_rule",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A6.4_chain_rule (10 corpus cases)."
+    },
+    {
+      "capability": "A6.5_trig_derivatives",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A6.5_trig_derivatives (10 corpus cases)."
+    },
+    {
+      "capability": "A6.6_exponential_logarithmic_derivatives",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A6.6_exponential_logarithmic_derivatives (10 corpus cases)."
+    },
+    {
+      "capability": "A6.7_parametric_implicit_differentiation",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.evaluate for A6.7_parametric_implicit_differentiation (10 corpus cases)."
+    },
+    {
+      "capability": "A7.1_polynomial_expansion",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.expand for A7.1_polynomial_expansion (15 corpus cases)."
+    },
+    {
+      "capability": "A7.2_factorization",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.factor for A7.2_factorization (15 corpus cases)."
+    },
+    {
+      "capability": "A7.3_rational_simplification",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.simplify for A7.3_rational_simplification (15 corpus cases)."
+    },
+    {
+      "capability": "A7.4_radical_simplification",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.simplify for A7.4_radical_simplification (10 corpus cases)."
+    },
+    {
+      "capability": "A7.5_trigonometric_identities",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.simplify for A7.5_trigonometric_identities (15 corpus cases)."
+    },
+    {
+      "capability": "A7.6_log_complex_equivalence",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.simplify for A7.6_log_complex_equivalence (10 corpus cases)."
+    },
+    {
+      "capability": "A8.1_finite_limits",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.limit for A8.1_finite_limits (20 corpus cases)."
+    },
+    {
+      "capability": "A8.2_unbounded_limits",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.limit for A8.2_unbounded_limits (20 corpus cases)."
+    },
+    {
+      "capability": "A8.3_one_sided_limits",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.limit for A8.3_one_sided_limits (20 corpus cases)."
+    },
+    {
+      "capability": "A8.4_indeterminate_lhopital",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.limit for A8.4_indeterminate_lhopital (15 corpus cases)."
+    },
+    {
+      "capability": "A8.5_taylor_maclaurin_series",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.taylor for A8.5_taylor_maclaurin_series (20 corpus cases)."
+    },
+    {
+      "capability": "A8.6_convergence_divergence",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.series_test, calc.sum for A8.6_convergence_divergence (20 corpus cases)."
+    },
+    {
+      "capability": "A8.6_convergence_divergence#divergent_geometric",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.series_test, calc.sum for A8.6_convergence_divergence#divergent_geometric (20 corpus cases)."
+    },
+    {
+      "capability": "A8.6_convergence_divergence#divergent_p_series",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.series_test, calc.sum for A8.6_convergence_divergence#divergent_p_series (20 corpus cases)."
+    },
+    {
+      "capability": "B1.1_separable_equations",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B1.2_first_order_linear",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B1.3_homogeneous_equations",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B1.4_exact_equations",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B1.5_integrating_factor",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B1.6_bernoulli_equations",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B1.7_initial_value_problems",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B2.1_distinct_real_roots",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B2.2_repeated_root",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B2.3_complex_roots",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B2.4_polynomial_rhs",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B2.5_nonhomogeneous_exp_trig",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B2.6_euler_cauchy",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B2.7_boundary_value_problems",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.bvp_symbolic"
+    },
+    {
+      "capability": "B3.1_third_order_constant_coefficients",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B3.2_fourth_order_constant_coefficients",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B3.3_reduction_of_order",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B3.4_systems_of_odes",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B3.5_coupled_systems_conversion",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B4.1_stiff_scalar_relaxation",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.stiff"
+    },
+    {
+      "capability": "B4.2_stiff_linear_systems",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B4.3_stiff_nonlinear_tracking",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.stiff"
+    },
+    {
+      "capability": "B4.4_implicit_method_stability",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.stiff"
+    },
+    {
+      "capability": "B4.5_boundary_layers",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.bvp_symbolic"
+    },
+    {
+      "capability": "B5.1_nonlinear_autonomous",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B5.2_riccati_equations",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B5.3_nonlinear_second_order",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "B5.4_pendulum_energy",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.nonlinear_pendulum"
+    },
+    {
+      "capability": "B5.5_lotka_volterra",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.predator_prey"
+    },
+    {
+      "capability": "B6.1_convergence_orders",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.numerical_convergence"
+    },
+    {
+      "capability": "B6.2_adaptive_rk45_dopri5",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.numeric"
+    },
+    {
+      "capability": "B6.3_adaptive_error_control",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.numeric"
+    },
+    {
+      "capability": "B6.4_gsl_odeiv2_crosscheck",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.numeric"
+    },
+    {
+      "capability": "B6.5_symplectic_integrator",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.numeric"
+    },
+    {
+      "capability": "B7.1_radioactive_decay_newton_cooling",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.ivp"
+    },
+    {
+      "capability": "B7.2_population_growth",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.ivp, ode.numeric"
+    },
+    {
+      "capability": "B7.3_spring_damper",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.ivp"
+    },
+    {
+      "capability": "B7.4_rlc_circuit",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.ivp"
+    },
+    {
+      "capability": "B7.5_mixing_tank",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.ivp"
+    },
+    {
+      "capability": "B7.6_series_solution",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.series_solution"
+    },
+    {
+      "capability": "BoostGeometry.Advanced",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.convex_hull, geom.point_polygon_distance, geom.polygon_intersection, geom.polygon_metrics for BoostGeometry.Advanced (20 corpus cases)."
+    },
+    {
+      "capability": "C1.1_distance_midpoint",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.point_distance for C1.1_distance_midpoint (10 corpus cases)."
+    },
+    {
+      "capability": "C1.2_section_formula",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.section_point for C1.2_section_formula (10 corpus cases)."
+    },
+    {
+      "capability": "C1.3_triangle_area",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.polygon_metrics for C1.3_triangle_area (10 corpus cases)."
+    },
+    {
+      "capability": "C1.4_triangle_angles",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.triangle_solve for C1.4_triangle_angles (5 corpus cases)."
+    },
+    {
+      "capability": "C1.5_betweenness",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.betweenness for C1.5_betweenness (5 corpus cases)."
+    },
+    {
+      "capability": "C1.6_projection_reflection",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.point_line_projection for C1.6_projection_reflection (5 corpus cases)."
+    },
+    {
+      "capability": "C1.7_vector_angle",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.vectors_3d for C1.7_vector_angle (5 corpus cases)."
+    },
+    {
+      "capability": "C1.8_regular_polygon_circle",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.polygon_metrics for C1.8_regular_polygon_circle (5 corpus cases)."
+    },
+    {
+      "capability": "C2.10_point_segment_distance",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.point_segment_distance for C2.10_point_segment_distance (5 corpus cases)."
+    },
+    {
+      "capability": "C2.11_parallel_line_distance",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.parallel_line_distance for C2.11_parallel_line_distance (5 corpus cases)."
+    },
+    {
+      "capability": "C2.1_line_through_points",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.point_line_projection for C2.1_line_through_points (10 corpus cases)."
+    },
+    {
+      "capability": "C2.2_line_intersection",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.line_intersection for C2.2_line_intersection (10 corpus cases)."
+    },
+    {
+      "capability": "C2.3_parallel_perpendicular",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.line_pair_relation for C2.3_parallel_perpendicular (10 corpus cases)."
+    },
+    {
+      "capability": "C2.4_point_line_distance",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.point_line_projection for C2.4_point_line_distance (10 corpus cases)."
+    },
+    {
+      "capability": "C2.5_circle_through_three_points",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.circumcenter for C2.5_circle_through_three_points (10 corpus cases)."
+    },
+    {
+      "capability": "C2.6_line_circle_intersection",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.circle_line_intersection for C2.6_line_circle_intersection (10 corpus cases)."
+    },
+    {
+      "capability": "C2.7_two_circle_intersection",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.circle_intersection for C2.7_two_circle_intersection (5 corpus cases)."
+    },
+    {
+      "capability": "C2.8_chord_length",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.circle_line_intersection for C2.8_chord_length (5 corpus cases)."
+    },
+    {
+      "capability": "C2.9_reflection_across_line",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.point_line_projection for C2.9_reflection_across_line (5 corpus cases)."
+    },
+    {
+      "capability": "C3.1_circumcenter_law_of_sines",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.circumcenter for C3.1_circumcenter_law_of_sines (10 corpus cases)."
+    },
+    {
+      "capability": "C3.2_incenter_inradius",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.incenter for C3.2_incenter_inradius (10 corpus cases)."
+    },
+    {
+      "capability": "C3.3_orthocenter",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.orthocenter for C3.3_orthocenter (5 corpus cases)."
+    },
+    {
+      "capability": "C3.4_centroid_euler_line",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.euler_line for C3.4_centroid_euler_line (5 corpus cases)."
+    },
+    {
+      "capability": "C3.5_law_of_cosines",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.triangle_solve for C3.5_law_of_cosines (5 corpus cases)."
+    },
+    {
+      "capability": "C3.6_triangle_classification",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.triangle_solve for C3.6_triangle_classification (5 corpus cases)."
+    },
+    {
+      "capability": "C3.7_area_height_triangle_inequality",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.triangle_solve for C3.7_area_height_triangle_inequality (5 corpus cases)."
+    },
+    {
+      "capability": "C4.1_polygon_area_perimeter",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.polygon_metrics for C4.1_polygon_area_perimeter (10 corpus cases)."
+    },
+    {
+      "capability": "C4.2_convex_hull",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.convex_hull for C4.2_convex_hull (10 corpus cases)."
+    },
+    {
+      "capability": "C4.3_point_in_polygon",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.point_polygon_distance for C4.3_point_in_polygon (10 corpus cases)."
+    },
+    {
+      "capability": "C4.4_regular_polygon_metrics",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.polygon_metrics for C4.4_regular_polygon_metrics (5 corpus cases)."
+    },
+    {
+      "capability": "C4.5_polygon_centroid",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.polygon_metrics for C4.5_polygon_centroid (5 corpus cases)."
+    },
+    {
+      "capability": "C4.6_polygon_transform_invariants",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.polygon_metrics for C4.6_polygon_transform_invariants (5 corpus cases)."
+    },
+    {
+      "capability": "C5.1_ellipse_geometry",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.conic_properties for C5.1_ellipse_geometry (10 corpus cases)."
+    },
+    {
+      "capability": "C5.2_parabola_focus_directrix",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.conic_properties for C5.2_parabola_focus_directrix (10 corpus cases)."
+    },
+    {
+      "capability": "C5.3_hyperbola_geometry",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.conic_properties for C5.3_hyperbola_geometry (10 corpus cases)."
+    },
+    {
+      "capability": "C5.4_affine_transform_composition",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.transform_2d for C5.4_affine_transform_composition (10 corpus cases)."
+    },
+    {
+      "capability": "C5.5_affine_area_scaling",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.transform_2d for C5.5_affine_area_scaling (10 corpus cases)."
+    },
+    {
+      "capability": "C5.6_3d_vector_identities",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.vectors_3d for C5.6_3d_vector_identities (10 corpus cases)."
+    },
+    {
+      "capability": "C5.7_line_plane_intersection",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.line_plane_3d for C5.7_line_plane_intersection (5 corpus cases)."
+    },
+    {
+      "capability": "C5.8_sphere_plane_cut",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.sphere_3d for C5.8_sphere_plane_cut (5 corpus cases)."
+    },
+    {
+      "capability": "C5.9_arc_length_integral",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.arc_reparam for C5.9_arc_length_integral (5 corpus cases)."
+    },
+    {
+      "capability": "C6.1_polygon_intersection",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.polygon_intersection for C6.1_polygon_intersection (10 corpus cases)."
+    },
+    {
+      "capability": "C6.2_point_polygon_distance",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.point_polygon_distance for C6.2_point_polygon_distance (10 corpus cases)."
+    },
+    {
+      "capability": "C6.3_segment_intersection",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.segment_intersection for C6.3_segment_intersection (10 corpus cases)."
+    },
+    {
+      "capability": "C6.4_polygon_union",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.polygon_union for C6.4_polygon_union (5 corpus cases)."
+    },
+    {
+      "capability": "C6.5_3d_triangle_tetrahedron",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.tetrahedron_metrics for C6.5_3d_triangle_tetrahedron (5 corpus cases)."
+    },
+    {
+      "capability": "C6.6_bounding_box_envelope",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.bounding_box for C6.6_bounding_box_envelope (5 corpus cases)."
+    },
+    {
+      "capability": "C7.1_bezier_curve",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.bezier_spline for C7.1_bezier_curve (10 corpus cases)."
+    },
+    {
+      "capability": "C7.2_curvature_torsion",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.curve_2d_diff, geom.frenet_3d for C7.2_curvature_torsion (10 corpus cases)."
+    },
+    {
+      "capability": "C7.3_polyline_turning",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.polyline_turning for C7.3_polyline_turning (10 corpus cases)."
+    },
+    {
+      "capability": "Combinatorics.Binomial",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.combinations for Combinatorics.Binomial (5 corpus cases)."
+    },
+    {
+      "capability": "Combinatorics.Stirling",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.stirling for Combinatorics.Stirling (5 corpus cases)."
+    },
+    {
+      "capability": "ComplexAlgebra.DeMoivre",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.expand for ComplexAlgebra.DeMoivre (5 corpus cases)."
+    },
+    {
+      "capability": "ComplexAlgebra.Polynomials",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.solve_complex for ComplexAlgebra.Polynomials (25 corpus cases)."
+    },
+    {
+      "capability": "ComplexAlgebra.Series",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.sum for ComplexAlgebra.Series (6 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.CauchyIntegral",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires analysis.complex for ComplexAnalysis.CauchyIntegral (5 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.Derivatives",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires analysis.complex for ComplexAnalysis.Derivatives (5 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.Harmonic",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires analysis.complex for ComplexAnalysis.Harmonic (5 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.Residue",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires analysis.complex for ComplexAnalysis.Residue (5 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.Transcendental",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires analysis.complex for ComplexAnalysis.Transcendental (5 corpus cases)."
+    },
+    {
+      "capability": "ComplexGeometry.ConformalAngle",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.complex_plane for ComplexGeometry.ConformalAngle (5 corpus cases)."
+    },
+    {
+      "capability": "ComplexGeometry.Inversion",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.complex_plane for ComplexGeometry.Inversion (5 corpus cases)."
+    },
+    {
+      "capability": "ComplexGeometry.Mobius",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.complex_plane for ComplexGeometry.Mobius (5 corpus cases)."
+    },
+    {
+      "capability": "ComplexGeometry.RootsOfUnity",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.complex_plane for ComplexGeometry.RootsOfUnity (5 corpus cases)."
+    },
+    {
+      "capability": "ComplexGeometry.Stereographic",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.complex_plane for ComplexGeometry.Stereographic (5 corpus cases)."
+    },
+    {
+      "capability": "ComplexLinearAlgebra.Decompositions",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.complex_cholesky, linalg.generalized_eigen, linalg.low_rank, linalg.lu, linalg.qr, linalg.schur_polar, linalg.svd for ComplexLinearAlgebra.Decompositions (35 corpus cases)."
+    },
+    {
+      "capability": "ComplexLinearAlgebra.Decompositions#complex_svd",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.complex_cholesky, linalg.generalized_eigen, linalg.low_rank, linalg.lu, linalg.qr, linalg.schur_polar, linalg.svd for ComplexLinearAlgebra.Decompositions#complex_svd (35 corpus cases)."
+    },
+    {
+      "capability": "ComplexLinearAlgebra.HermitianUnitaryNormal",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.complex_hermitian for ComplexLinearAlgebra.HermitianUnitaryNormal (25 corpus cases)."
+    },
+    {
+      "capability": "ComplexLinearAlgebra.LinearSystems",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.solve for ComplexLinearAlgebra.LinearSystems (25 corpus cases)."
+    },
+    {
+      "capability": "ComplexLinearAlgebra.MatrixFunctions",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.matrix_functions, linalg.power for ComplexLinearAlgebra.MatrixFunctions (20 corpus cases)."
+    },
+    {
+      "capability": "ComplexLinearAlgebra.MatrixFunctions#integer_power",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.matrix_functions, linalg.power for ComplexLinearAlgebra.MatrixFunctions#integer_power (20 corpus cases)."
+    },
+    {
+      "capability": "D1.1_matrix_multiplication",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.matrix_multiply for D1.1_matrix_multiplication (10 corpus cases)."
+    },
+    {
+      "capability": "D1.2_determinant_properties",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.det for D1.2_determinant_properties (10 corpus cases)."
+    },
+    {
+      "capability": "D1.3_inverse_identities",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.inverse for D1.3_inverse_identities (10 corpus cases)."
+    },
+    {
+      "capability": "D1.4_rank_nullity",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.rank for D1.4_rank_nullity (10 corpus cases)."
+    },
+    {
+      "capability": "D1.5_trace_identities",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.trace for D1.5_trace_identities (15 corpus cases)."
+    },
+    {
+      "capability": "D1.6_matrix_powers_cayley_hamilton",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.power for D1.6_matrix_powers_cayley_hamilton (20 corpus cases)."
+    },
+    {
+      "capability": "D1.7_block_schur_complement",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.schur_polar for D1.7_block_schur_complement (15 corpus cases)."
+    },
+    {
+      "capability": "D1.8_complex_adjoint_identities",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.complex_hermitian for D1.8_complex_adjoint_identities (10 corpus cases)."
+    },
+    {
+      "capability": "D2.1_square_linear_system",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.solve for D2.1_square_linear_system (20 corpus cases)."
+    },
+    {
+      "capability": "D2.2_least_squares",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.least_squares for D2.2_least_squares (15 corpus cases)."
+    },
+    {
+      "capability": "D2.3_underdetermined_min_norm",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.svd for D2.3_underdetermined_min_norm (10 corpus cases)."
+    },
+    {
+      "capability": "D2.4_singular_system_consistency",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.rref for D2.4_singular_system_consistency (10 corpus cases)."
+    },
+    {
+      "capability": "D2.5_tridiagonal_systems",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.solve for D2.5_tridiagonal_systems (10 corpus cases)."
+    },
+    {
+      "capability": "D2.6_cholesky_spd_systems",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.positive_definite for D2.6_cholesky_spd_systems (10 corpus cases)."
+    },
+    {
+      "capability": "D2.7_lu_factorization",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.lu for D2.7_lu_factorization (10 corpus cases)."
+    },
+    {
+      "capability": "D3.1_symmetric_eigen",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.diagonalize for D3.1_symmetric_eigen (15 corpus cases)."
+    },
+    {
+      "capability": "D3.2_general_eigen",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.numeric_eigen for D3.2_general_eigen (15 corpus cases)."
+    },
+    {
+      "capability": "D3.3_eigenvalue_transforms",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.eigen_transforms for D3.3_eigenvalue_transforms (15 corpus cases)."
+    },
+    {
+      "capability": "D3.4_spectral_functional_calculus",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.matrix_functions for D3.4_spectral_functional_calculus (10 corpus cases)."
+    },
+    {
+      "capability": "D3.5_gershgorin_disks",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.gershgorin for D3.5_gershgorin_disks (20 corpus cases)."
+    },
+    {
+      "capability": "D3.6_complex_hermitian",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.complex_hermitian for D3.6_complex_hermitian (20 corpus cases)."
+    },
+    {
+      "capability": "D3.7_generalized_symmetric_eigen",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.generalized_eigen for D3.7_generalized_symmetric_eigen (15 corpus cases)."
+    },
+    {
+      "capability": "D4.1_svd_reconstruction",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.svd for D4.1_svd_reconstruction (20 corpus cases)."
+    },
+    {
+      "capability": "D4.2_moore_penrose_pseudoinverse",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.svd for D4.2_moore_penrose_pseudoinverse (15 corpus cases)."
+    },
+    {
+      "capability": "D4.3_numerical_rank_svd",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.svd for D4.3_numerical_rank_svd (20 corpus cases)."
+    },
+    {
+      "capability": "D4.4_low_rank_approximation",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.low_rank for D4.4_low_rank_approximation (15 corpus cases)."
+    },
+    {
+      "capability": "D4.5_qr_decomposition",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.qr for D4.5_qr_decomposition (15 corpus cases)."
+    },
+    {
+      "capability": "D4.6_polar_decomposition",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.schur_polar for D4.6_polar_decomposition (15 corpus cases)."
+    },
+    {
+      "capability": "D4.7_matrix_norms",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.norm for D4.7_matrix_norms (25 corpus cases)."
+    },
+    {
+      "capability": "D5.1_vector_norm_equivalence",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.numeric_norm for D5.1_vector_norm_equivalence (20 corpus cases)."
+    },
+    {
+      "capability": "D5.2_condition_numbers",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.numeric_norm for D5.2_condition_numbers (25 corpus cases)."
+    },
+    {
+      "capability": "D5.3_conjugate_gradient_sparse",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.sparse_solve for D5.3_conjugate_gradient_sparse (20 corpus cases)."
+    },
+    {
+      "capability": "D5.4_backward_error_perturbation",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.perturbation for D5.4_backward_error_perturbation (25 corpus cases)."
+    },
+    {
+      "capability": "D6.1_gmp_rational_arithmetic",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.det for D6.1_gmp_rational_arithmetic (25 corpus cases)."
+    },
+    {
+      "capability": "D6.2_exact_determinant",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.det for D6.2_exact_determinant (25 corpus cases)."
+    },
+    {
+      "capability": "D6.3_exact_linear_system",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.solve for D6.3_exact_linear_system (20 corpus cases)."
+    },
+    {
+      "capability": "D6.4_gmp_number_theory",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.gcd for D6.4_gmp_number_theory (20 corpus cases)."
+    },
+    {
+      "capability": "D6.5_mpfr_high_precision_det",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.det for D6.5_mpfr_high_precision_det (20 corpus cases)."
+    },
+    {
+      "capability": "D6.6_mpfr_inverse_and_conditioning",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.inverse for D6.6_mpfr_inverse_and_conditioning (20 corpus cases)."
+    },
+    {
+      "capability": "D7.1_matrix_exponential",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.matrix_functions for D7.1_matrix_exponential (25 corpus cases)."
+    },
+    {
+      "capability": "D7.2_matrix_sqrt_log_power",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.matrix_functions for D7.2_matrix_sqrt_log_power (20 corpus cases)."
+    },
+    {
+      "capability": "D7.3_diagonal_matrix_functions",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.matrix_functions for D7.3_diagonal_matrix_functions (15 corpus cases)."
+    },
+    {
+      "capability": "D7.4_kronecker_product",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.tensor_ops for D7.4_kronecker_product (20 corpus cases)."
+    },
+    {
+      "capability": "D7.5_matrix_calculus_autodiff",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.matrix_calculus for D7.5_matrix_calculus_autodiff (20 corpus cases)."
+    },
+    {
+      "capability": "D7.6_vandermonde_circulant",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.structured for D7.6_vandermonde_circulant (20 corpus cases)."
+    },
+    {
+      "capability": "D8.1_stochastic_markov",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.markov for D8.1_stochastic_markov (15 corpus cases)."
+    },
+    {
+      "capability": "D8.2_orthogonal_rotation",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.orthogonal for D8.2_orthogonal_rotation (15 corpus cases)."
+    },
+    {
+      "capability": "D8.3_projection_matrices",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.projection for D8.3_projection_matrices (15 corpus cases)."
+    },
+    {
+      "capability": "D8.4_graph_laplacian_matrix_tree",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.graph for D8.4_graph_laplacian_matrix_tree (15 corpus cases)."
+    },
+    {
+      "capability": "DifferentialGeometry.Frenet",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.frenet_3d for DifferentialGeometry.Frenet (7 corpus cases)."
+    },
+    {
+      "capability": "DifferentialGeometry.PlaneCurve",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.curve_2d_diff for DifferentialGeometry.PlaneCurve (6 corpus cases)."
+    },
+    {
+      "capability": "DifferentialGeometry.SurfaceCurvature",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.surface_curvature for DifferentialGeometry.SurfaceCurvature (7 corpus cases)."
+    },
+    {
+      "capability": "FiniteFields.CRT",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.crt for FiniteFields.CRT (5 corpus cases)."
+    },
+    {
+      "capability": "FiniteFields.FermatWilson",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.finite_field for FiniteFields.FermatWilson (5 corpus cases)."
+    },
+    {
+      "capability": "FiniteFields.Multiplicative",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.finite_field for FiniteFields.Multiplicative (5 corpus cases)."
+    },
+    {
+      "capability": "FiniteFields.Polynomials",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.finite_field for FiniteFields.Polynomials (5 corpus cases)."
+    },
+    {
+      "capability": "FiniteFields.QuadraticResidues",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.finite_field for FiniteFields.QuadraticResidues (5 corpus cases)."
+    },
+    {
+      "capability": "Geometry3D.LineSphere",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.sphere_3d for Geometry3D.LineSphere (5 corpus cases)."
+    },
+    {
+      "capability": "Geometry3D.Lines",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.line_plane_3d for Geometry3D.Lines (5 corpus cases)."
+    },
+    {
+      "capability": "Geometry3D.PlaneFromPoints",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.line_plane_3d for Geometry3D.PlaneFromPoints (5 corpus cases)."
+    },
+    {
+      "capability": "Geometry3D.PlaneIntersection",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.line_plane_3d for Geometry3D.PlaneIntersection (5 corpus cases)."
+    },
+    {
+      "capability": "Geometry3D.Planes",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.line_plane_3d for Geometry3D.Planes (5 corpus cases)."
+    },
+    {
+      "capability": "Geometry3D.QuaternionSO3",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.transform_3d for Geometry3D.QuaternionSO3 (5 corpus cases)."
+    },
+    {
+      "capability": "Geometry3D.QuaternionSlerp",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.transform_3d for Geometry3D.QuaternionSlerp (5 corpus cases)."
+    },
+    {
+      "capability": "Geometry3D.Rodrigues",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.transform_3d for Geometry3D.Rodrigues (5 corpus cases)."
+    },
+    {
+      "capability": "Geometry3D.RotationBetweenVectors",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.transform_3d for Geometry3D.RotationBetweenVectors (5 corpus cases)."
+    },
+    {
+      "capability": "Geometry3D.SkewLines",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.line_plane_3d for Geometry3D.SkewLines (5 corpus cases)."
+    },
+    {
+      "capability": "Geometry3D.SphereFromPoints",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.sphere_3d for Geometry3D.SphereFromPoints (5 corpus cases)."
+    },
+    {
+      "capability": "Geometry3D.Tetrahedron",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.tetrahedron_metrics for Geometry3D.Tetrahedron (5 corpus cases)."
+    },
+    {
+      "capability": "Inequalities.Classical",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ineq.verify for Inequalities.Classical (10 corpus cases)."
+    },
+    {
+      "capability": "MatrixAnalysis.JordanDefective",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.jordan for MatrixAnalysis.JordanDefective (15 corpus cases)."
+    },
+    {
+      "capability": "MatrixEquations.SylvesterLyapunov",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.matrix_equations for MatrixEquations.SylvesterLyapunov (20 corpus cases)."
+    },
+    {
+      "capability": "MultivariateAlgebra.Identities",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.expand for MultivariateAlgebra.Identities (7 corpus cases)."
+    },
+    {
+      "capability": "MultivariateAlgebra.QuadraticForms",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.expand for MultivariateAlgebra.QuadraticForms (7 corpus cases)."
+    },
+    {
+      "capability": "MultivariateSystems.Elimination",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.solve_system for MultivariateSystems.Elimination (10 corpus cases)."
+    },
+    {
+      "capability": "MultivariateSystems.Resultant",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.resultant_elim for MultivariateSystems.Resultant (10 corpus cases)."
+    },
+    {
+      "capability": "MultivariateSystems.Triangular",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.solve_system for MultivariateSystems.Triangular (10 corpus cases)."
+    },
+    {
+      "capability": "NumberTheory.Combinatorics",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.combinations for NumberTheory.Combinatorics (5 corpus cases)."
+    },
+    {
+      "capability": "NumberTheory.GMP",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.gcd, discrete.isprime, discrete.recurrence for NumberTheory.GMP (15 corpus cases)."
+    },
+    {
+      "capability": "NumberTheory.Modular",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.modinv for NumberTheory.Modular (5 corpus cases)."
+    },
+    {
+      "capability": "NumericalLinearAlgebra.SparseIterative",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.sparse_solve for NumericalLinearAlgebra.SparseIterative (20 corpus cases)."
+    },
+    {
+      "capability": "ODEExt.ComplexForced",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: ode.complex"
+    },
+    {
+      "capability": "ODEExt.ComplexNonlinear",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: ode.complex"
+    },
+    {
+      "capability": "ODEExt.ComplexScalar",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: ode.complex"
+    },
+    {
+      "capability": "ODEExt.ComplexSystems",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.complex"
+    },
+    {
+      "capability": "ODEExt.Coupled3D",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (7 of 7 tests unsatisfied) for: ode.numeric_system"
+    },
+    {
+      "capability": "ODEExt.DelayDifferential",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.dde"
+    },
+    {
+      "capability": "ODEExt.EulerTop",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (6 of 6 tests unsatisfied) for: ode.numeric_system"
+    },
+    {
+      "capability": "ODEExt.Forced3D",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (7 of 7 tests unsatisfied) for: ode.numeric_system"
+    },
+    {
+      "capability": "ODEExt.HighDimensional",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.numeric_system"
+    },
+    {
+      "capability": "ODEExt.HighOrder",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+    },
+    {
+      "capability": "ODEExt.OscillatorChain",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.numeric_system"
+    },
+    {
+      "capability": "ODEExt.PDESeparation",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.solve for ODEExt.PDESeparation (25 corpus cases)."
+    },
+    {
+      "capability": "ODEExt.SturmLiouville",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.bvp_nonhomogeneous, ode.sturm_liouville"
+    },
+    {
+      "capability": "Optimization.Convex2D",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires opt.convex_2d for Optimization.Convex2D (5 corpus cases)."
+    },
+    {
+      "capability": "Optimization.KKT",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires opt.kkt_qp for Optimization.KKT (5 corpus cases)."
+    },
+    {
+      "capability": "Optimization.Rayleigh",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires opt.rayleigh for Optimization.Rayleigh (5 corpus cases)."
+    },
+    {
+      "capability": "Quaternions.Algebra",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.qconj for Quaternions.Algebra (5 corpus cases)."
+    },
+    {
+      "capability": "Quaternions.Rotation",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.transform_3d for Quaternions.Rotation (5 corpus cases)."
+    },
+    {
+      "capability": "Sequences.Catalan",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.catalan for Sequences.Catalan (5 corpus cases)."
+    },
+    {
+      "capability": "Sequences.FibonacciPell",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.recurrence for Sequences.FibonacciPell (5 corpus cases)."
+    },
+    {
+      "capability": "Sequences.Sums",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.sum for Sequences.Sums (5 corpus cases)."
+    },
+    {
+      "capability": "TensorAlgebra.HadamardKronecker",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.tensor_ops for TensorAlgebra.HadamardKronecker (20 corpus cases)."
+    },
+    {
+      "capability": "Statistics.Conditioning",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires stat.conditional_probability for Statistics.Conditioning (140 corpus cases)."
+    },
+    {
+      "capability": "Statistics.ContinuousDistributions",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires stat.cdf, stat.moments, stat.pdf, stat.quantile for Statistics.ContinuousDistributions (420 corpus cases)."
+    },
+    {
+      "capability": "Statistics.Descriptive",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires stat.correlation, stat.descriptive, stat.joint_distribution, stat.regression for Statistics.Descriptive (200 corpus cases)."
+    },
+    {
+      "capability": "Statistics.DiscreteDistributions",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires stat.cdf, stat.moments, stat.pdf for Statistics.DiscreteDistributions (360 corpus cases)."
+    },
+    {
+      "capability": "Statistics.Estimation",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires stat.estimation, stat.proportion_test for Statistics.Estimation (140 corpus cases)."
+    },
+    {
+      "capability": "Statistics.HypothesisTests",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires stat.confidence_interval, stat.hypothesis_test for Statistics.HypothesisTests (500 corpus cases)."
+    },
+    {
+      "capability": "Statistics.MarkovMoments",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires stat.joint_distribution, stat.markov_chain, stat.moments for Statistics.MarkovMoments (170 corpus cases)."
+    },
+    {
+      "capability": "Statistics.MoreDistributions",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires stat.cdf, stat.moments, stat.pdf, stat.quantile for Statistics.MoreDistributions (30 corpus cases)."
+    },
+    {
+      "capability": "Statistics.Regression",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires stat.regression for Statistics.Regression (40 corpus cases)."
+    },
+    {
+      "capability": "MultivariableCalculus.ChainRule",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires mvc.chain_rule for MultivariableCalculus.ChainRule (160 corpus cases)."
+    },
+    {
+      "capability": "MultivariableCalculus.CoordinateJacobians",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires mvc.jacobian for MultivariableCalculus.CoordinateJacobians (160 corpus cases)."
+    },
+    {
+      "capability": "MultivariableCalculus.HamiltonianGradient",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires mvc.vector_field for MultivariableCalculus.HamiltonianGradient (160 corpus cases)."
+    },
+    {
+      "capability": "MultivariableCalculus.HessianSchwarz",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires mvc.hessian for MultivariableCalculus.HessianSchwarz (280 corpus cases)."
+    },
+    {
+      "capability": "MultivariableCalculus.ImplicitFunction",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires mvc.implicit_derivative for MultivariableCalculus.ImplicitFunction (160 corpus cases)."
+    },
+    {
+      "capability": "MultivariableCalculus.LagrangeMultipliers",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires mvc.lagrange_multipliers for MultivariableCalculus.LagrangeMultipliers (200 corpus cases)."
+    },
+    {
+      "capability": "MultivariableCalculus.MultipleIntegrals",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires mvc.multiple_integral for MultivariableCalculus.MultipleIntegrals (260 corpus cases)."
+    },
+    {
+      "capability": "MultivariableCalculus.PartialGradient",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires mvc.gradient, mvc.partial_derivative for MultivariableCalculus.PartialGradient (280 corpus cases)."
+    },
+    {
+      "capability": "MultivariableCalculus.SaddlePoints",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires mvc.critical_points for MultivariableCalculus.SaddlePoints (200 corpus cases)."
+    },
+    {
+      "capability": "MultivariableCalculus.VectorCalculus",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires mvc.curl, mvc.divergence, mvc.line_integral, mvc.multiple_integral, mvc.vector_field for MultivariableCalculus.VectorCalculus (140 corpus cases)."
+    },
+    {
+      "capability": "Discrete.Bell",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.partitions for Discrete.Bell (25 corpus cases)."
+    },
+    {
+      "capability": "Discrete.BooleanAlgebra",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.boolean_expression for Discrete.BooleanAlgebra (60 corpus cases)."
+    },
+    {
+      "capability": "Discrete.Catalan",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.catalan for Discrete.Catalan (34 corpus cases)."
+    },
+    {
+      "capability": "Discrete.Combinations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.combinations for Discrete.Combinations (122 corpus cases)."
+    },
+    {
+      "capability": "Discrete.Crt",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.crt for Discrete.Crt (60 corpus cases)."
+    },
+    {
+      "capability": "Discrete.Derangements",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.partitions for Discrete.Derangements (21 corpus cases)."
+    },
+    {
+      "capability": "Discrete.EulerPhi",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.euler_phi for Discrete.EulerPhi (60 corpus cases)."
+    },
+    {
+      "capability": "Discrete.Factorization",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.factorization for Discrete.Factorization (60 corpus cases)."
+    },
+    {
+      "capability": "Discrete.FermatWilsonEuler",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.modular_power for Discrete.FermatWilsonEuler (100 corpus cases)."
+    },
+    {
+      "capability": "Discrete.Gcd",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.gcd for Discrete.Gcd (60 corpus cases)."
+    },
+    {
+      "capability": "Discrete.GeneratingFunctions",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.generating_function for Discrete.GeneratingFunctions (60 corpus cases)."
+    },
+    {
+      "capability": "Discrete.GenfuncConvolution",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.generating_function for Discrete.GenfuncConvolution (60 corpus cases)."
+    },
+    {
+      "capability": "Discrete.GraphColoring",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.graph_coloring for Discrete.GraphColoring (100 corpus cases)."
+    },
+    {
+      "capability": "Discrete.GraphFloyd",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.graph_paths for Discrete.GraphFloyd (60 corpus cases)."
+    },
+    {
+      "capability": "Discrete.GraphLaplacianSpanningTrees",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.spanning_tree for Discrete.GraphLaplacianSpanningTrees (100 corpus cases)."
+    },
+    {
+      "capability": "Discrete.GraphMst",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.graph_paths for Discrete.GraphMst (60 corpus cases)."
+    },
+    {
+      "capability": "Discrete.GraphShortestPath",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.graph_paths for Discrete.GraphShortestPath (60 corpus cases)."
+    },
+    {
+      "capability": "Discrete.GraphStructure",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.graph_structure for Discrete.GraphStructure (40 corpus cases)."
+    },
+    {
+      "capability": "Discrete.GroupPermutation",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.permutation_group for Discrete.GroupPermutation (60 corpus cases)."
+    },
+    {
+      "capability": "Discrete.GroupStructure",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.group_order for Discrete.GroupStructure (11 corpus cases)."
+    },
+    {
+      "capability": "Discrete.GroupSubgroup",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.subgroup for Discrete.GroupSubgroup (40 corpus cases)."
+    },
+    {
+      "capability": "Discrete.LinearDiophantine",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.diophantine for Discrete.LinearDiophantine (100 corpus cases)."
+    },
+    {
+      "capability": "Discrete.MobiusMu",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.mobius for Discrete.MobiusMu (100 corpus cases)."
+    },
+    {
+      "capability": "Discrete.ModularInverse",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.modinv for Discrete.ModularInverse (60 corpus cases)."
+    },
+    {
+      "capability": "Discrete.Partitions",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.partitions for Discrete.Partitions (60 corpus cases)."
+    },
+    {
+      "capability": "Discrete.PellEquations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.diophantine for Discrete.PellEquations (100 corpus cases)."
+    },
+    {
+      "capability": "Discrete.Permutations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.permutations for Discrete.Permutations (113 corpus cases)."
+    },
+    {
+      "capability": "Discrete.PolynomialFactorizationModP",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.polynomial_factorization for Discrete.PolynomialFactorizationModP (100 corpus cases)."
+    },
+    {
+      "capability": "Discrete.Primality",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.isprime for Discrete.Primality (60 corpus cases)."
+    },
+    {
+      "capability": "Discrete.PrimitiveRootModP",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.primitive_root for Discrete.PrimitiveRootModP (100 corpus cases)."
+    },
+    {
+      "capability": "Discrete.QuadraticResidues",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.quadratic_residues for Discrete.QuadraticResidues (100 corpus cases)."
+    },
+    {
+      "capability": "Discrete.Recurrence",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.recurrence for Discrete.Recurrence (80 corpus cases)."
+    },
+    {
+      "capability": "Discrete.RelationProperties",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.relation for Discrete.RelationProperties (60 corpus cases)."
+    },
+    {
+      "capability": "Discrete.SetOperations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.set_operations for Discrete.SetOperations (100 corpus cases)."
+    },
+    {
+      "capability": "Discrete.Stirling",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires discrete.stirling for Discrete.Stirling (114 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.AnalyticAndTopological",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires complex.branch_cut, complex.contour_integral, complex.laurent, complex.roots for ComplexAnalysis.AnalyticAndTopological (160 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.Arithmetic",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires complex.arithmetic for ComplexAnalysis.Arithmetic (180 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.BranchCuts",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires complex.branch_cut for ComplexAnalysis.BranchCuts (100 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.CauchyIntegralFormula",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires complex.contour_integral for ComplexAnalysis.CauchyIntegralFormula (50 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.CauchyRiemann",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires complex.cauchy_riemann for ComplexAnalysis.CauchyRiemann (70 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.ConformalMappings",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires complex.conformal for ComplexAnalysis.ConformalMappings (60 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.DeMoivre",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires complex.powers for ComplexAnalysis.DeMoivre (120 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.Division",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires complex.arithmetic for ComplexAnalysis.Division (150 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.HarmonicConjugates",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires complex.harmonic_conjugate for ComplexAnalysis.HarmonicConjugates (70 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.MobiusTransformations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires complex.mobius for ComplexAnalysis.MobiusTransformations (120 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.ModulusArgument",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires complex.arithmetic for ComplexAnalysis.ModulusArgument (120 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.PolynomialRoots",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires complex.roots for ComplexAnalysis.PolynomialRoots (270 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.Powers",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires complex.powers for ComplexAnalysis.Powers (120 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.ResidueTheorem",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires complex.residue for ComplexAnalysis.ResidueTheorem (70 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.RootsOfUnity",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires complex.roots for ComplexAnalysis.RootsOfUnity (120 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.TranscendentalFunctions",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires complex.transcendental for ComplexAnalysis.TranscendentalFunctions (150 corpus cases)."
+    },
+    {
+      "capability": "ComplexAnalysis.TranscendentalTopics",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires complex.transcendental for ComplexAnalysis.TranscendentalTopics (70 corpus cases)."
+    },
+    {
+      "capability": "PDE.Annulus",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.annulus_bvp for PDE.Annulus (40 corpus cases)."
+    },
+    {
+      "capability": "PDE.Burgers",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.burgers for PDE.Burgers (30 corpus cases)."
+    },
+    {
+      "capability": "PDE.Characteristics",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.characteristics for PDE.Characteristics (70 corpus cases)."
+    },
+    {
+      "capability": "PDE.Classify",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.classify for PDE.Classify (40 corpus cases)."
+    },
+    {
+      "capability": "PDE.ClassifyVariable",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.classify for PDE.ClassifyVariable (40 corpus cases)."
+    },
+    {
+      "capability": "PDE.Convolution",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.convolution for PDE.Convolution (50 corpus cases)."
+    },
+    {
+      "capability": "PDE.Dalembert",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.wave_ivp for PDE.Dalembert (80 corpus cases)."
+    },
+    {
+      "capability": "PDE.DiscreteConvolution",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.convolution for PDE.DiscreteConvolution (20 corpus cases)."
+    },
+    {
+      "capability": "PDE.Disk",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.disk_bvp for PDE.Disk (40 corpus cases)."
+    },
+    {
+      "capability": "PDE.FirstOrder",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.transport for PDE.FirstOrder (70 corpus cases)."
+    },
+    {
+      "capability": "PDE.FourierSeries",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.fourier_series for PDE.FourierSeries (100 corpus cases)."
+    },
+    {
+      "capability": "PDE.FourierTransform",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.fourier_transform for PDE.FourierTransform (50 corpus cases)."
+    },
+    {
+      "capability": "PDE.HeatKernel",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.heat_kernel for PDE.HeatKernel (50 corpus cases)."
+    },
+    {
+      "capability": "PDE.HeatNumeric",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.heat_numeric for PDE.HeatNumeric (20 corpus cases)."
+    },
+    {
+      "capability": "PDE.HeatSeries",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.heat_ivp for PDE.HeatSeries (80 corpus cases)."
+    },
+    {
+      "capability": "PDE.Helmholtz",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.helmholtz for PDE.Helmholtz (80 corpus cases)."
+    },
+    {
+      "capability": "PDE.InverseLaplace",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.inverse_laplace for PDE.InverseLaplace (50 corpus cases)."
+    },
+    {
+      "capability": "PDE.LaplaceSeries",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.laplace_bvp for PDE.LaplaceSeries (50 corpus cases)."
+    },
+    {
+      "capability": "PDE.LaplaceTransform",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.laplace_transform for PDE.LaplaceTransform (50 corpus cases)."
+    },
+    {
+      "capability": "PDE.MethodOfLines",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.mol for PDE.MethodOfLines (20 corpus cases)."
+    },
+    {
+      "capability": "PDE.Parseval",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.parseval for PDE.Parseval (80 corpus cases)."
+    },
+    {
+      "capability": "PDE.PoissonNumeric",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.poisson_bvp for PDE.PoissonNumeric (20 corpus cases)."
+    },
+    {
+      "capability": "PDE.Quasilinear",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.characteristics for PDE.Quasilinear (30 corpus cases)."
+    },
+    {
+      "capability": "PDE.Separation",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.solve for PDE.Separation (50 corpus cases)."
+    },
+    {
+      "capability": "PDE.Sphere",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.sphere_bvp for PDE.Sphere (40 corpus cases)."
+    },
+    {
+      "capability": "PDE.StepAndImpulse",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.laplace_transform for PDE.StepAndImpulse (60 corpus cases)."
+    },
+    {
+      "capability": "PDE.TransformDerivatives",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.laplace_transform for PDE.TransformDerivatives (50 corpus cases)."
+    },
+    {
+      "capability": "PDE.WaveNumeric",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.wave_numeric for PDE.WaveNumeric (20 corpus cases)."
+    },
+    {
+      "capability": "PDE.WaveSeries",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.wave_ivp for PDE.WaveSeries (80 corpus cases)."
+    },
+    {
+      "capability": "PDE.ZTransform",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires pde.z_transform for PDE.ZTransform (40 corpus cases)."
+    },
+    {
+      "capability": "NUM.Conditioning.BackwardError",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.conditioning for NUM.Conditioning.BackwardError (50 corpus cases)."
+    },
+    {
+      "capability": "NUM.Conditioning.Cancellation",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.conditioning for NUM.Conditioning.Cancellation (50 corpus cases)."
+    },
+    {
+      "capability": "NUM.Conditioning.FloatingPoint",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.conditioning for NUM.Conditioning.FloatingPoint (50 corpus cases)."
+    },
+    {
+      "capability": "NUM.Differentiation.Central",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.differentiation for NUM.Differentiation.Central (40 corpus cases)."
+    },
+    {
+      "capability": "NUM.Differentiation.Forward",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.differentiation for NUM.Differentiation.Forward (50 corpus cases)."
+    },
+    {
+      "capability": "NUM.Differentiation.Richardson",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.differentiation for NUM.Differentiation.Richardson (40 corpus cases)."
+    },
+    {
+      "capability": "NUM.Interpolation.Chebyshev",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.interpolation for NUM.Interpolation.Chebyshev (80 corpus cases)."
+    },
+    {
+      "capability": "NUM.Interpolation.DividedDifferences",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.interpolation for NUM.Interpolation.DividedDifferences (80 corpus cases)."
+    },
+    {
+      "capability": "NUM.Interpolation.Lagrange",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.interpolation for NUM.Interpolation.Lagrange (80 corpus cases)."
+    },
+    {
+      "capability": "NUM.Interpolation.Runge",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.interpolation for NUM.Interpolation.Runge (80 corpus cases)."
+    },
+    {
+      "capability": "NUM.Interpolation.Spline",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.interpolation for NUM.Interpolation.Spline (80 corpus cases)."
+    },
+    {
+      "capability": "NUM.LinearAlgebra.Cholesky",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.linear_algebra for NUM.LinearAlgebra.Cholesky (15 corpus cases)."
+    },
+    {
+      "capability": "NUM.LinearAlgebra.Eigen",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.linear_algebra for NUM.LinearAlgebra.Eigen (15 corpus cases)."
+    },
+    {
+      "capability": "NUM.LinearAlgebra.Inverse",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.linear_algebra for NUM.LinearAlgebra.Inverse (20 corpus cases)."
+    },
+    {
+      "capability": "NUM.LinearAlgebra.LU",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.linear_algebra for NUM.LinearAlgebra.LU (20 corpus cases)."
+    },
+    {
+      "capability": "NUM.LinearAlgebra.LeastSquares",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.linear_algebra for NUM.LinearAlgebra.LeastSquares (15 corpus cases)."
+    },
+    {
+      "capability": "NUM.LinearAlgebra.QR",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.linear_algebra for NUM.LinearAlgebra.QR (15 corpus cases)."
+    },
+    {
+      "capability": "NUM.LinearAlgebra.SVD",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.linear_algebra for NUM.LinearAlgebra.SVD (10 corpus cases)."
+    },
+    {
+      "capability": "NUM.LinearAlgebra.Solve",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.linear_algebra for NUM.LinearAlgebra.Solve (20 corpus cases)."
+    },
+    {
+      "capability": "NUM.Optimization.Convex2D",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.optimization for NUM.Optimization.Convex2D (35 corpus cases)."
+    },
+    {
+      "capability": "NUM.Optimization.GradientNewton",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.optimization for NUM.Optimization.GradientNewton (40 corpus cases)."
+    },
+    {
+      "capability": "NUM.Optimization.KktQp",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.optimization for NUM.Optimization.KktQp (35 corpus cases)."
+    },
+    {
+      "capability": "NUM.Optimization.LinearProgramming",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.optimization for NUM.Optimization.LinearProgramming (30 corpus cases)."
+    },
+    {
+      "capability": "NUM.Quadrature.AdaptiveSimpson",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.quadrature for NUM.Quadrature.AdaptiveSimpson (30 corpus cases)."
+    },
+    {
+      "capability": "NUM.Quadrature.GaussKronrod",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.quadrature for NUM.Quadrature.GaussKronrod (40 corpus cases)."
+    },
+    {
+      "capability": "NUM.Quadrature.GaussLegendre",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.quadrature for NUM.Quadrature.GaussLegendre (50 corpus cases)."
+    },
+    {
+      "capability": "NUM.Quadrature.Romberg",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.quadrature for NUM.Quadrature.Romberg (30 corpus cases)."
+    },
+    {
+      "capability": "NUM.RootFinding.Bisection",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.root_finding for NUM.RootFinding.Bisection (100 corpus cases)."
+    },
+    {
+      "capability": "NUM.RootFinding.Brent",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.root_finding for NUM.RootFinding.Brent (50 corpus cases)."
+    },
+    {
+      "capability": "NUM.RootFinding.MultiRoot",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.root_finding for NUM.RootFinding.MultiRoot (50 corpus cases)."
+    },
+    {
+      "capability": "NUM.RootFinding.Newton",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.root_finding for NUM.RootFinding.Newton (100 corpus cases)."
+    },
+    {
+      "capability": "NUM.RootFinding.Secant",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires num.root_finding for NUM.RootFinding.Secant (100 corpus cases)."
+    },
+    {
+      "capability": "ADV.DomainTraps.ComplexRoots",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires adv.domain_trap for ADV.DomainTraps.ComplexRoots (60 corpus cases)."
+    },
+    {
+      "capability": "ADV.DomainTraps.QuadraticRoots",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires adv.domain_trap for ADV.DomainTraps.QuadraticRoots (60 corpus cases)."
+    },
+    {
+      "capability": "ADV.DomainTraps.Singularity",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires adv.domain_trap, adv.overflow_underflow for ADV.DomainTraps.Singularity (50 corpus cases)."
+    },
+    {
+      "capability": "ADV.LinearAlgebra.NearSingular",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires adv.degenerate_geom, adv.ill_conditioned for ADV.LinearAlgebra.NearSingular (20 corpus cases)."
+    },
+    {
+      "capability": "ADV.NumericLimits.Delicate",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires adv.cancellation, adv.numeric_limit for ADV.NumericLimits.Delicate (60 corpus cases)."
+    },
+    {
+      "capability": "ADV.SpecialFunctions.Bessel",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires adv.special_function_gap for ADV.SpecialFunctions.Bessel (200 corpus cases)."
+    },
+    {
+      "capability": "ADV.SpecialFunctions.BesselSeries",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires adv.special_function_gap for ADV.SpecialFunctions.BesselSeries (70 corpus cases)."
+    },
+    {
+      "capability": "ADV.SpecialFunctions.CoverageGap",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires adv.special_function_gap for ADV.SpecialFunctions.CoverageGap (60 corpus cases)."
+    },
+    {
+      "capability": "ADV.SpecialFunctions.ErfNumeric",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires adv.special_function_gap for ADV.SpecialFunctions.ErfNumeric (190 corpus cases)."
+    },
+    {
+      "capability": "ADV.SpecialFunctions.GaussianIntegral",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires adv.special_function_gap for ADV.SpecialFunctions.GaussianIntegral (150 corpus cases)."
+    },
+    {
+      "capability": "ADV.SpecialFunctions.Legendre",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires adv.special_function_gap for ADV.SpecialFunctions.Legendre (240 corpus cases)."
+    },
+    {
+      "capability": "ADV.SpecialFunctions.OrthogonalSeries",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires adv.symbolic_stress for ADV.SpecialFunctions.OrthogonalSeries (100 corpus cases)."
+    },
+    {
+      "capability": "ADV.SymbolicIdentity.Algebraic",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires adv.symbolic_identity for ADV.SymbolicIdentity.Algebraic (80 corpus cases)."
+    },
+    {
+      "capability": "ADV.SymbolicStress.NonElementary",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires adv.symbolic_stress for ADV.SymbolicStress.NonElementary (50 corpus cases)."
+    },
+    {
+      "capability": "ADV.SymbolicStress.Wester",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires adv.cancellation, adv.domain_trap, adv.numeric_limit, adv.symbolic_identity, adv.symbolic_stress for ADV.SymbolicStress.Wester (30 corpus cases)."
+    },
+    {
+      "capability": "ADV.SyntaxRejection.Malformed",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires adv.syntax_rejection for ADV.SyntaxRejection.Malformed (80 corpus cases)."
+    },
+    {
+      "capability": "ALG.apart",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires algebra.apart for ALG.apart (250 corpus cases)."
+    },
+    {
+      "capability": "ALG.elimination_groebner",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires algebra.eliminate for ALG.elimination_groebner (100 corpus cases)."
+    },
+    {
+      "capability": "ALG.expand",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.expand for ALG.expand (250 corpus cases)."
+    },
+    {
+      "capability": "ALG.factor",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.factor for ALG.factor (250 corpus cases)."
+    },
+    {
+      "capability": "ALG.inequalities",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires algebra.solve_inequality for ALG.inequalities (250 corpus cases)."
+    },
+    {
+      "capability": "ALG.linear_systems",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.solve_system for ALG.linear_systems (250 corpus cases)."
+    },
+    {
+      "capability": "ALG.multivariate_systems",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.solve_system for ALG.multivariate_systems (250 corpus cases)."
+    },
+    {
+      "capability": "ALG.multivariate_unsupported",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.solve_system for ALG.multivariate_unsupported (300 corpus cases)."
+    },
+    {
+      "capability": "ALG.roots_polynomial",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires algebra.solve_equation for ALG.roots_polynomial (300 corpus cases)."
+    },
+    {
+      "capability": "ALG.roots_quadratic",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires algebra.solve_equation for ALG.roots_quadratic (300 corpus cases)."
+    },
+    {
+      "capability": "ALG.roots_rational_radical_abs",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires algebra.solve_equation for ALG.roots_rational_radical_abs (250 corpus cases)."
+    },
+    {
+      "capability": "ALG.simplify",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.simplify for ALG.simplify (250 corpus cases)."
+    },
+    {
+      "capability": "ALG.sums",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.sum for ALG.sums (200 corpus cases)."
+    },
+    {
+      "capability": "ALG.transcendental_equations",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires algebra.solve_equation for ALG.transcendental_equations (300 corpus cases)."
+    },
+    {
+      "capability": "CAL.antiderivatives_symbolic_families",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.integral for CAL.antiderivatives_symbolic_families (400 corpus cases)."
+    },
+    {
+      "capability": "CAL.arc_length_volume_revolution",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.arc_length for CAL.arc_length_volume_revolution (160 corpus cases)."
+    },
+    {
+      "capability": "CAL.cauchy_principal_value",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.principal_value for CAL.cauchy_principal_value (100 corpus cases)."
+    },
+    {
+      "capability": "CAL.continuity_differentiability",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.continuity for CAL.continuity_differentiability (200 corpus cases)."
+    },
+    {
+      "capability": "CAL.definite_integrals",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.integral for CAL.definite_integrals (500 corpus cases)."
+    },
+    {
+      "capability": "CAL.derivatives_implicit_parametric_log",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.implicit_derivative for CAL.derivatives_implicit_parametric_log (250 corpus cases)."
+    },
+    {
+      "capability": "CAL.derivatives_rules_higher",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.derivative for CAL.derivatives_rules_higher (300 corpus cases)."
+    },
+    {
+      "capability": "CAL.divergent_integrals",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.integral for CAL.divergent_integrals (100 corpus cases)."
+    },
+    {
+      "capability": "CAL.finite_sums",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.sum for CAL.finite_sums (100 corpus cases)."
+    },
+    {
+      "capability": "CAL.improper_integrals",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.integral for CAL.improper_integrals (150 corpus cases)."
+    },
+    {
+      "capability": "CAL.convergent_sums",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.sum for CAL.convergent_sums (110 corpus cases)."
+    },
+    {
+      "capability": "CAL.laurent_series",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.laurent_series for CAL.laurent_series (120 corpus cases)."
+    },
+    {
+      "capability": "CAL.limits_advanced",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.limit for CAL.limits_advanced (300 corpus cases)."
+    },
+    {
+      "capability": "CAL.limits_finite",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.limit for CAL.limits_finite (300 corpus cases)."
+    },
+    {
+      "capability": "CAL.non_elementary_gap",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.integral for CAL.non_elementary_gap (120 corpus cases)."
+    },
+    {
+      "capability": "CAL.optimization_extrema_concavity",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.extrema for CAL.optimization_extrema_concavity (220 corpus cases)."
+    },
+    {
+      "capability": "CAL.series_convergence_radius",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.series_radius for CAL.series_convergence_radius (170 corpus cases)."
+    },
+    {
+      "capability": "CAL.tangent_normal",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.tangent_line for CAL.tangent_normal (150 corpus cases)."
+    },
+    {
+      "capability": "CAL.taylor_maclaurin",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires calc.taylor for CAL.taylor_maclaurin (250 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_arc_reparam",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.arc_reparam for GEO.geom_arc_reparam (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_barycentric",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.barycentric for GEO.geom_barycentric (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_bezier_spline",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.bezier_spline for GEO.geom_bezier_spline (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_christoffel",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.christoffel_symbols for GEO.geom_christoffel (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_circle_theorems",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.circle_power for GEO.geom_circle_theorems (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_conic_classify",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.conic_classify for GEO.geom_conic_classify (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_conic_properties",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.conic_properties for GEO.geom_conic_properties (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_convex_hull",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.convex_hull for GEO.geom_convex_hull (51 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_coords_convert",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.coordinate_transform for GEO.geom_coords_convert (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_curve_2d_diff",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.curve_2d_diff for GEO.geom_curve_2d_diff (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_first_fundamental",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.surface_fundamental for GEO.geom_first_fundamental (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_frenet_3d",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.frenet_3d for GEO.geom_frenet_3d (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_geodesics",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.geodesic for GEO.geom_geodesics (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_global_surface",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.surface_global for GEO.geom_global_surface (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_isoclines",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.isocline for GEO.geom_isoclines (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_least_squares_fit",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.least_squares_fit for GEO.geom_least_squares_fit (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_line_2d",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.line_2d for GEO.geom_line_2d (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_line_plane_3d",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.line_plane_3d for GEO.geom_line_plane_3d (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_mesh_simplify",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.mesh_simplify for GEO.geom_mesh_simplify (60 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_osculating_evolute",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.osculating_circle for GEO.geom_osculating_evolute (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_phase_geometry",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.phase_geometry for GEO.geom_phase_geometry (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_polygon_clip",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.polygon_clip for GEO.geom_polygon_clip (51 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_polygon_metrics",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.polygon_metrics for GEO.geom_polygon_metrics (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_projective_2d",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.projective_transform for GEO.geom_projective_2d (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_quadratic_form",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.quadratic_form for GEO.geom_quadratic_form (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_quadric_classify",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.quadric_classify for GEO.geom_quadric_classify (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_resultant_elim",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.resultant_elim for GEO.geom_resultant_elim (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_riemann_metric",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.riemann_metric for GEO.geom_riemann_metric (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_second_fundamental",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.surface_fundamental for GEO.geom_second_fundamental (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_similarity_ratios",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.section_point for GEO.geom_similarity_ratios (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_so3_slerp",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.so3_interpolation for GEO.geom_so3_slerp (30 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_solids_3d",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.solid_metrics for GEO.geom_solids_3d (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_sphere_3d",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.sphere_3d for GEO.geom_sphere_3d (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_surface_curvature",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.surface_curvature for GEO.geom_surface_curvature (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_surface_curves",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.surface_tangent for GEO.geom_surface_curves (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_surface_tangent",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.surface_tangent for GEO.geom_surface_tangent (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_transform_2d",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.transform_2d for GEO.geom_transform_2d (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_transform_3d",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.transform_3d for GEO.geom_transform_3d (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_triangle_centers",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.centroid for GEO.geom_triangle_centers (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_triangle_solver",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.triangle_solve for GEO.geom_triangle_solver (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_vectors_3d",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.vectors_3d for GEO.geom_vectors_3d (61 corpus cases)."
+    },
+    {
+      "capability": "GEO.geom_voronoi_delaunay",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires geom.voronoi_diagram for GEO.geom_voronoi_delaunay (51 corpus cases)."
+    },
+    {
+      "capability": "LA.cholesky_pd",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.cholesky for LA.cholesky_pd (60 corpus cases)."
+    },
+    {
+      "capability": "LA.complex_hermitian",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.complex_hermitian for LA.complex_hermitian (60 corpus cases)."
+    },
+    {
+      "capability": "LA.determinant",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.det for LA.determinant (220 corpus cases)."
+    },
+    {
+      "capability": "LA.diagonalization",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.diagonalize for LA.diagonalization (60 corpus cases)."
+    },
+    {
+      "capability": "LA.eigen_transforms",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.eigen_transforms for LA.eigen_transforms (50 corpus cases)."
+    },
+    {
+      "capability": "LA.generalized_eigen",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.generalized_eigen for LA.generalized_eigen (60 corpus cases)."
+    },
+    {
+      "capability": "LA.gershgorin",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.gershgorin for LA.gershgorin (50 corpus cases)."
+    },
+    {
+      "capability": "LA.gram_schmidt",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.gram_schmidt for LA.gram_schmidt (60 corpus cases)."
+    },
+    {
+      "capability": "LA.higham_conditioning",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.conditioning for LA.higham_conditioning (160 corpus cases)."
+    },
+    {
+      "capability": "LA.inverse",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.inverse for LA.inverse (180 corpus cases)."
+    },
+    {
+      "capability": "LA.iterative_eigen",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.iterative_eigen for LA.iterative_eigen (100 corpus cases)."
+    },
+    {
+      "capability": "LA.iterative_solve",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.iterative_solve for LA.iterative_solve (100 corpus cases)."
+    },
+    {
+      "capability": "LA.jordan_form",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.jordan for LA.jordan_form (60 corpus cases)."
+    },
+    {
+      "capability": "LA.least_squares",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.least_squares for LA.least_squares (100 corpus cases)."
+    },
+    {
+      "capability": "LA.linear_solve",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.solve for LA.linear_solve (150 corpus cases)."
+    },
+    {
+      "capability": "LA.low_rank",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.low_rank for LA.low_rank (40 corpus cases)."
+    },
+    {
+      "capability": "LA.lu_decomposition",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.lu for LA.lu_decomposition (60 corpus cases)."
+    },
+    {
+      "capability": "LA.lyapunov_equations",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the LA.lyapunov_equations capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "LA.markov_chains",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.markov for LA.markov_chains (50 corpus cases)."
+    },
+    {
+      "capability": "LA.matrix_calculus",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.matrix_calculus for LA.matrix_calculus (50 corpus cases)."
+    },
+    {
+      "capability": "LA.matrix_exponential",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.matrix_exponential for LA.matrix_exponential (60 corpus cases)."
+    },
+    {
+      "capability": "LA.matrix_functions",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.matrix_functions for LA.matrix_functions (60 corpus cases)."
+    },
+    {
+      "capability": "LA.matrix_multiply",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.matrix_multiply for LA.matrix_multiply (100 corpus cases)."
+    },
+    {
+      "capability": "LA.matrix_norms",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.norm for LA.matrix_norms (60 corpus cases)."
+    },
+    {
+      "capability": "LA.matrix_power",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.power for LA.matrix_power (60 corpus cases)."
+    },
+    {
+      "capability": "LA.numeric_inverse",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.inverse for LA.numeric_inverse (60 corpus cases)."
+    },
+    {
+      "capability": "LA.orthogonal_matrices",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.orthogonal for LA.orthogonal_matrices (50 corpus cases)."
+    },
+    {
+      "capability": "LA.orthogonal_projection",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.projection for LA.orthogonal_projection (60 corpus cases)."
+    },
+    {
+      "capability": "LA.preconditioning",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.preconditioning for LA.preconditioning (60 corpus cases)."
+    },
+    {
+      "capability": "LA.qr_decomposition",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.qr for LA.qr_decomposition (100 corpus cases)."
+    },
+    {
+      "capability": "LA.rank",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.rank for LA.rank (140 corpus cases)."
+    },
+    {
+      "capability": "LA.regularization",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.regularization for LA.regularization (40 corpus cases)."
+    },
+    {
+      "capability": "LA.rref",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.rref for LA.rref (60 corpus cases)."
+    },
+    {
+      "capability": "LA.schur_polar",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.schur_polar for LA.schur_polar (60 corpus cases)."
+    },
+    {
+      "capability": "LA.sparse_solve",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.sparse_solve for LA.sparse_solve (200 corpus cases)."
+    },
+    {
+      "capability": "LA.structured_matrices",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.structured for LA.structured_matrices (50 corpus cases)."
+    },
+    {
+      "capability": "LA.svd_decomposition",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.svd for LA.svd_decomposition (60 corpus cases)."
+    },
+    {
+      "capability": "LA.sylvester_equation",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.sylvester for LA.sylvester_equation (60 corpus cases)."
+    },
+    {
+      "capability": "LA.symmetric_eigen",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.symmetric_eigen for LA.symmetric_eigen (100 corpus cases)."
+    },
+    {
+      "capability": "LA.tensor_products",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.tensor_ops for LA.tensor_products (150 corpus cases)."
+    },
+    {
+      "capability": "LA.trace",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.trace for LA.trace (60 corpus cases)."
+    },
+    {
+      "capability": "LA.transpose",
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.transpose for LA.transpose (60 corpus cases)."
+    },
+    {
+      "capability": "ODE.allee_effect",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.allee_effect capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.bernoulli",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.bernoulli capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.bessel_series",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.bessel_series capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.boundary_layer",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.boundary_layer capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.bvp_two_point",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.bvp_two_point capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.circuit",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.circuit capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.clairaut",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.clairaut capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.complex_ode",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.complex_ode capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.cooling",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.cooling capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.coupled_oscillators",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.coupled_oscillators capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.coupled_systems_nd",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.coupled_systems_nd capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.d_operator",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.d_operator capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.dde",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.dde capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.direct_integration",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.direct_integration capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.error_convergence",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.error_convergence capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.euler",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.euler capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.euler_equations",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.euler_equations capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.exact",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.exact capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.falling_body",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.falling_body capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.growth_decay",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.growth_decay capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.heun",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.heun capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.higher_order",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.higher_order capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.homogeneous",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.homogeneous capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.integrating_factor",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.integrating_factor capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.kamke_corpus",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.kamke_corpus capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.laplace_ivp",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.laplace_ivp capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.linear",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.linear capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.linear_cc",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.linear_cc capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.linear_higher",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.linear_higher capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.linear_system",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.linear_system capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.logistic",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.logistic capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.logistic_harvesting",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.logistic_harvesting capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.matrix_eigen",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.matrix_eigen capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.mixing",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.mixing capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.multi_tank_mixing",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.multi_tank_mixing capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.multistep",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.multistep capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.nonlinear_pendulum",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.nonlinear_pendulum capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.nonlinear_stability",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.nonlinear_stability capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.ode_linear",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.ode_linear capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.ode_numeric",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.ode_numeric capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.ode_stiff",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.ode_stiff capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.orthogonal_series",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.orthogonal_series capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.phase_portrait",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.phase_portrait capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.predator_prey",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.predator_prey capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.quadratic_drag",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.quadratic_drag capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.reduction_of_order",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.reduction_of_order capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.riccati",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.riccati capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.rk4",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.rk4 capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.seir",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.seir capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.separable",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.separable capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.series_frobenius",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.series_frobenius capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.series_power",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.series_power capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.series_singular_points",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.series_singular_points capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.singular_solutions",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.singular_solutions capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.sir",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.sir capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.special_bessel",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.special_bessel capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.special_legendre",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.special_legendre capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.spring_mass",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.spring_mass capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.sturm_liouville",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.sturm_liouville capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.system_complex_eigen",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.system_complex_eigen capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.system_fundamental",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.system_fundamental capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.system_nonhomogeneous",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.system_nonhomogeneous capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.system_repeated",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.system_repeated capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.system_rk4",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.system_rk4 capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.system_theory",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.system_theory capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.torricelli",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.torricelli capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.undetermined_coefficients",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.undetermined_coefficients capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.variation_of_parameters",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.variation_of_parameters capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    },
+    {
+      "capability": "ODE.wronskian",
+      "state": "NOT_EXPOSED",
+      "reason": "python_scipy adapter does not expose the ODE.wronskian capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+    }
+  ]
+}
