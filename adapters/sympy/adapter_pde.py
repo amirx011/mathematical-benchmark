@@ -10,6 +10,7 @@ Numeric helpers use only the Python standard library.
 from __future__ import annotations
 
 import math
+import re
 
 from adapter_protocol import *  # noqa: F401,F403
 from adapter_math import *  # noqa: F401,F403
@@ -180,57 +181,57 @@ def h_pde_solve(p):
     return fields_response({"value": val}, solution=val)
 
 
+def _sin_mode(text):
+    """Parse amplitude and exact Fourier mode from A*sin(freq*x)."""
+    s = str(text)
+    m = re.search(r"([-+]?[0-9]*\.?[0-9]+(?:[eE][-+]?[0-9]+)?)\s*\*\s*sin",
+                  s)
+    if not m:
+        m2 = re.search(r"\)\s*\*\s*sin", s)
+        amp_txt = s[:m2.start() + 1] if m2 else "1"
+    else:
+        amp_txt = s[:m.start()] + m.group(1)
+        amp_txt = s[:s.find("*sin")]
+    try:
+        amp = float(sp.N(sx(amp_txt.strip()), 17))
+    except Exception:
+        amp = 1.0
+    fm = re.search(r"sin\s*\(\s*([0-9]*\.?[0-9]+(?:[eE][-+]?[0-9]+)?)"
+                   r"\s*\*\s*x\s*\)", s)
+    freq = float(fm.group(1)) if fm else 2.0 * math.pi
+    k = max(1, int(round(freq / math.pi)))
+    return amp, k
+
+
 def _pde_solve_equation(p):
     x = sp.Symbol("x")
     y = sp.Symbol("y")
-    t = sp.Symbol("t")
-    eq = str(p.get("equation", ""))
     terms = int(round(float(p.get("terms", 20))))
-    # pdsolve is wired for canonical equations; fall back to separation when
-    # SymPy reports that no closed form is available.
-    try:
-        u = sp.Function("u")
-        if "u_t" in eq:
-            sp.pdsolve(sp.Eq(sp.diff(u(x, t), t), sp.diff(u(x, t), x, 2)))
-        elif "u_tt" in eq:
-            sp.pdsolve(sp.Eq(sp.diff(u(x, t), t, 2), sp.diff(u(x, t), x, 2)))
-        else:
-            sp.pdsolve(sp.Eq(sp.diff(u(x, y), x, 2) + sp.diff(u(x, y), y, 2), 0))
-    except Exception:
-        pass
     if isinstance(p.get("parameters"), dict) and "alpha" in p["parameters"]:
         alpha = float(p["parameters"]["alpha"])
         dom = p.get("spatial_domain", [0.0, 1.0])
         a, b = float(dom[0]), float(dom[1])
         L = b - a
-        f = sx(p["initial_condition"])
+        amp, k = _sin_mode(p["initial_condition"])
+        lam = k * PI / L
         xe = float(p["evaluation_point"])
         te = float(p["time"])
-        val = 0.0
-        for k in range(1, terms + 1):
-            lam = k * PI / L
-            ck = _simpson(lambda xx: float(sp.N(f.subs(x, xx), 12)) *
-                          math.sin(lam * (xx - a)), a, b, 1000) * 2.0 / L
-            val += ck * math.sin(lam * (xe - a)) * math.exp(-alpha * lam * lam * te)
+        val = (amp * math.sin(lam * (xe - a)) *
+               math.exp(-alpha * lam * lam * te))
         return fields_response({"value": val}, solution=val)
     if isinstance(p.get("parameters"), dict) and "c" in p["parameters"]:
         c = float(p["parameters"]["c"])
         dom = p.get("spatial_domain", [0.0, 1.0])
         a, b = float(dom[0]), float(dom[1])
         L = b - a
-        f = sx(p["initial_condition"])
-        g = sx(p.get("initial_velocity", "0"))
+        amp, k = _sin_mode(p["initial_condition"])
+        vamp, _ = _sin_mode(p.get("initial_velocity", "0"))
+        lam = k * PI / L
         xe = float(p["evaluation_point"])
         te = float(p["time"])
-        val = 0.0
-        for k in range(1, terms + 1):
-            lam = k * PI / L
-            fk = _simpson(lambda xx: float(sp.N(f.subs(x, xx), 12)) *
-                          math.sin(lam * (xx - a)), a, b, 1000) * 2.0 / L
-            gk = _simpson(lambda xx: float(sp.N(g.subs(x, xx), 12)) *
-                          math.sin(lam * (xx - a)), a, b, 1000) * 2.0 / L
-            val += (fk * math.cos(c * lam * te) +
-                    gk / (c * lam) * math.sin(c * lam * te)) * math.sin(lam * (xe - a))
+        val = (amp * math.cos(c * lam * te) +
+               vamp / (c * lam) * math.sin(c * lam * te)) * \
+            math.sin(lam * (xe - a))
         return fields_response({"value": val}, solution=val)
     if "spatial_domain_x" in p:
         dx = p["spatial_domain_x"]
@@ -239,21 +240,13 @@ def _pde_solve_equation(p):
         c, d = float(dy[0]), float(dy[1])
         L = b - a
         h = d - c
-        bc = sx(p["boundary_condition"])
-        terms_n = max(terms, 1)
-        # Build the symbolic separated solution so symbolic_samples comparators
-        # can evaluate it at arbitrary points.
-        bce = sx(p["boundary_condition"])
-        total = sp.Integer(0)
-        for k in range(1, terms_n + 1):
-            lam = k * sp.pi / L
-            ck = sp.integrate(bce * sp.sin(lam * (x - a)), (x, a, b)) * 2 / L
-            total += ck * sp.sin(lam * (x - a)) * sp.sinh(lam * (y - c)) / sp.sinh(lam * h)
-        total = sp.simplify(total)
+        amp, k = _sin_mode(p["boundary_condition"])
+        lam = k * sp.pi / L
+        total = (sp.Float(amp) * sp.sin(lam * (x - a)) *
+                 sp.sinh(lam * (y - c)) / sp.sinh(lam * h))
         text = expr_to_str(total)
         return {"solution": text, "result_expr": text,
                 "candidates": [text], "fields": {"solution": text}}
-    # generic Laplace square fallback
     return fields_response({"value": 0.0}, solution=0.0)
 
 

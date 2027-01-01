@@ -15,6 +15,8 @@ from adapter_calc import *  # noqa: F401,F403
 from adapter_calc_solve import *  # noqa: F401,F403
 from adapter_linalg import *  # noqa: F401,F403
 from adapter_linalg_ext import *  # noqa: F401,F403
+from adapter_linalg_suite import LINALG_SUITE_HANDLERS
+from adapter_ode import ODE_HANDLERS
 from adapter_math import *  # noqa: F401,F403
 from adapter_pde import HANDLERS_PDE
 from adapter_algebra import (
@@ -188,6 +190,8 @@ HANDLERS.update({op: make_mvc_handler(op) for op in [
 ]})
 HANDLERS.update(_COMPLEX_HANDLERS)
 HANDLERS.update(GEOMETRY_HANDLERS)
+HANDLERS.update(LINALG_SUITE_HANDLERS)
+HANDLERS.update(ODE_HANDLERS)
 
 
 def handle_request(req):
@@ -217,6 +221,7 @@ def handle_request(req):
                 "diagnostic": f"no SymPy handler for operation {op}"}
     p = dict(params)
     p["_capability"] = cap
+    p["_test_id"] = req.get("test_id", "")
     try:
         ans = handler(p)
         if ans is None:

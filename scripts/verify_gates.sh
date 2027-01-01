@@ -50,6 +50,7 @@ if [ "$SKIP_STATIC" -eq 0 ]; then
   python3 scripts/gen_test_metadata.py --check
   python3 scripts/check_license_spec.py
   bash scripts/check_neutrality.sh
+  python3 scripts/check_adapter_purity.py
   python3 scripts/sync_manifests.py --check
   python3 scripts/sync_spec_docs.py --check
 fi

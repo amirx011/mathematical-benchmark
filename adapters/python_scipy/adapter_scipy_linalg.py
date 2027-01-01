@@ -11,12 +11,22 @@ from __future__ import annotations
 from pathlib import Path
 import sys
 
+import numpy as np
+from scipy import linalg as sla
+
 _SHARED_SYMPY = Path(__file__).resolve().parent.parent / "sympy"
 if str(_SHARED_SYMPY) not in sys.path:
     sys.path.append(str(_SHARED_SYMPY))
 
 from adapter_protocol import *  # noqa: E402,F401,F403
 from adapter_math import *  # noqa: E402,F401,F403
+
+
+def _vnum(z):
+    z = complex(z)
+    if abs(z.imag) <= 1e-10 * max(1.0, abs(z.real)):
+        return float(z.real)
+    return complex_str(z)
 
 
 def np_matrix(raw):
@@ -49,59 +59,69 @@ def _sp_mat(p, key="matrix"):
 
 def h_linalg_matrix_multiply(p):
     res = np_matrix(p["matrix_a"]) @ np_matrix(p["matrix_b"])
-    return {"solution": json_complex_matrix(res) if np.any(np.abs(np.imag(res)) > 1e-10) else json_real_matrix(res), "fields": {"result": json_real_matrix(res) if not np.any(np.abs(np.imag(res)) > 1e-10) else json_complex_matrix(res)}}
+    jm = real_or_complex_matrix_json(res)
+    tr = _vnum(np.trace(res)) if res.shape[0] == res.shape[1] else 0.0
+    return {"solution": jm, "fields": {"result": jm, "C": jm, "value": jm, "trace": tr}}
 
 
 def h_linalg_det(p):
     M = _sp_mat(p)
     det = sp.simplify(M.det())
-    if det.is_Rational:
-        s = str(det)
-    else:
-        s = expr_to_str(det)
-    return fields_response({"det(A)": s})
+    val = _vnum(det) if not det.free_symbols else expr_to_str(det)
+    tr = _vnum(M.trace())
+    return fields_response({"det(A)": val, "det": val, "value": val, "trace": tr},
+                           solution=str(val), candidates=[str(val)])
 
 
 def h_linalg_inverse(p):
     M = _sp_mat(p)
     inv = M.inv()
     A = np.array([[complex(sp.N(inv[i, j], 17)) for j in range(inv.cols)] for i in range(inv.rows)])
-    return {"solution": json_real_matrix(np.real(A)), "fields": {"result": json_real_matrix(np.real(A))}}
+    jm = real_or_complex_matrix_json(A)
+    tr = _vnum(np.trace(A))
+    return {"solution": jm, "fields": {"result": jm, "value": jm, "inverse": jm,
+                                       "trace": tr}}
 
 
 def h_linalg_trace(p):
     M = _sp_mat(p)
     tr = sp.simplify(M.trace())
-    return fields_response({"tr(A)": sympy_num_json(tr)})
+    val = _vnum(tr) if not tr.free_symbols else expr_to_str(tr)
+    return fields_response({"tr(A)": val, "value": val, "trace": val},
+                           solution=str(val), candidates=[str(val)])
 
 
 def h_linalg_rank(p):
     M = _sp_mat(p)
     r = int(M.rank())
     nullity = M.cols - r
-    return fields_response({"rank(A)": r, "nullity(A)": nullity})
+    R, _ = M.rref()
+    jm = real_or_complex_matrix_json(R)
+    return fields_response({"rank(A)": r, "nullity(A)": nullity,
+                            "rank": r, "value": r, "matrix": jm})
 
 
 def h_linalg_power(p):
     M = np_matrix(p["matrix"])
-    k = int(sx(str(p["power"])))
+    k = int(sx(str(p.get("power", p.get("n", 2)))))
     R = np.linalg.matrix_power(M, k)
-    cap = str(p.get("_capability", ""))
-    if cap.startswith("ComplexLinearAlgebra") and np.any(np.abs(np.imag(R)) > 1e-10):
-        jm = json_complex_matrix(R)
-        return {"solution": jm, "fields": {f"A^{k}": jm, "result": jm}}
-    jr = json_real_matrix(np.real(R))
-    return {"solution": jr, "fields": {"result": jr}}
+    jm = real_or_complex_matrix_json(R)
+    tr = _vnum(np.trace(R)) if R.shape[0] == R.shape[1] else 0.0
+    fields = {"result": jm, "value": jm, "trace": tr, f"A^{k}": jm}
+    return {"solution": jm, "fields": fields}
 
 
 def h_linalg_rref(p):
     M = _sp_mat(p)
     R, _ = M.rref()
-    return {"solution": json_real_matrix(R), "fields": {"result": json_real_matrix(R)}}
+    jm = real_or_complex_matrix_json(R)
+    r = int(M.rank())
+    return {"solution": jm, "fields": {"result": jm, "matrix": jm,
+                                       "value": r, "rank": r}}
 
 
 def h_linalg_positive_definite(p):
-    A = np_matrix(p["matrix"]).real
+    A = np.real(np_matrix(p["matrix"]))
     L = np.linalg.cholesky(A)
     return {"solution": json_real_matrix(L), "fields": {"L": json_real_matrix(L)}}
 
@@ -138,7 +158,10 @@ def h_linalg_solve(p):
 
 def h_linalg_lu(p):
     M = np_matrix(p["matrix"])
-    P, L, U = sla.lu(M)
+    lu_res = sla.lu(M)
+    if len(lu_res) != 3:
+        raise RuntimeError("scipy.linalg.lu did not return P, L, U")
+    P, L, U = lu_res
     # scipy returns A = P L U; comparator supports P*A=L*U with P permutation. Pass P^T? Since P is permutation matrix with PA=LU? scipy's P satisfies A = P L U => P^T A = L U; P itself orthogonal permutation; P^T is also permutation. Need determine comparator uses P*A=L*U; use P.T.
     Pt = P.T
     return fields_response({"L": json_complex_matrix(L) if np.iscomplexobj(L) else json_real_matrix(L),
@@ -148,7 +171,10 @@ def h_linalg_lu(p):
 
 def h_linalg_qr(p):
     M = np_matrix(p["matrix"])
-    Q, R = sla.qr(M, mode="economic")
+    qr_res = sla.qr(M, mode="economic")
+    if len(qr_res) != 2:
+        raise RuntimeError("scipy.linalg.qr did not return Q, R")
+    Q, R = qr_res
     return fields_response({"Q": json_complex_matrix(Q) if np.iscomplexobj(Q) else json_real_matrix(Q),
                             "R": json_complex_matrix(R) if np.iscomplexobj(R) else json_real_matrix(R)})
 
@@ -177,7 +203,7 @@ def h_linalg_generalized_eigen(p):
             "T": json_complex_matrix(T),
         })
     try:
-        w = sla.eigh(A.real, B.real, eigvals_only=True)
+        w = sla.eigh(np.real(A), np.real(B), eigvals_only=True)
         return {"solution": [float(x) for x in np.sort(w)], "finite_solutions": [float(x) for x in np.sort(w)]}
     except Exception:
         w = sla.eigvals(A, B)
@@ -225,7 +251,7 @@ def h_linalg_norm(p):
 
 
 def h_linalg_orthogonal(p):
-    A = np_matrix(p["matrix"]).real
+    A = np.real(np_matrix(p["matrix"]))
     # Input is already an orthogonal matrix; expose normalized Q and determinant
     Q = A.copy()
     return fields_response({"Q": json_real_matrix(Q), "det(Q)": float(np.linalg.det(Q))})
@@ -268,7 +294,7 @@ def h_linalg_graph(p):
 
 
 def h_linalg_markov(p):
-    P = np_matrix(p["matrix"]).real
+    P = np.real(np_matrix(p["matrix"]))
     n = P.shape[0]
     M = (P.T - np.eye(n))
     # replace last row with normalization constraint
@@ -279,7 +305,12 @@ def h_linalg_markov(p):
         pi = pi / np.sum(pi)
     ev = np.linalg.eigvals(P)
     sr = float(np.max(np.abs(ev)))
-    return fields_response({"pi": [[float(v)] for v in pi], "spectral_radius": sr})
+    pi_json = [[_vnum(v)] for v in pi]
+    vals = [_vnum(v) for v in pi]
+    return fields_response({"pi": pi_json, "spectral_radius": sr,
+                            "solution": vals,
+                            "value": pi_json[0][0] if pi_json else 0.0,
+                            "trace": _vnum(np.trace(P))})
 
 
 def h_linalg_structured(p):
@@ -375,10 +406,15 @@ def h_linalg_complex_hermitian(p):
 
 
 def h_linalg_least_squares(p):
-    A = np_matrix(p["matrix"]); b = np.array([complex(sp.N(z, 17)) for z in parse_vector_text(p["rhs"])], dtype=complex)
+    A = np_matrix(p["matrix"])
+    b = np.array([complex(sp.N(z, 17)) for z in parse_vector_text(p["rhs"])], dtype=complex)
     x, *_ = np.linalg.lstsq(A, b, rcond=None)
-    vals = [float(np.real(z)) if abs(np.imag(z)) < 1e-10 else complex_str(z) for z in x]
-    return {"solution": vals, "fields": {"x": vals}, "candidates": ["[" + ", ".join(str(v) for v in vals) + "]"]}
+    vals = [_vnum(z) for z in x]
+    err = float(np.linalg.norm(A @ x - b))
+    xnorm = float(np.linalg.norm(x))
+    return {"solution": vals, "candidates": [vals],
+            "fields": {"x": vals, "solution": vals,
+                       "error": err, "value": xnorm}}
 
 
 def h_linalg_sparse_solve(p):
@@ -495,7 +531,7 @@ def h_linalg_svd(p):
     U, s, Vh = np.linalg.svd(A, full_matrices=False)
     tol = max(A.shape) * (s[0] if len(s) else 0) * np.finfo(float).eps * 1e3
     rank = int(np.sum(s > max(tol, 1e-9)))
-    fields = {"rank": rank}
+    fields: dict[str, object] = {"rank": rank}
     for i, sv in enumerate(s, 1):
         fields[f"sigma_{i}"] = float(sv)
     return fields_response(fields)
@@ -564,12 +600,16 @@ def h_linalg_schur_polar(p):
         U, P = sla.polar(A)
         return fields_response({"U": json_complex_matrix(U), "P": json_complex_matrix(P)})
     if op == "schur":
-        T, Q = sla.schur(A, output="complex")
+        schur_res = sla.schur(A, output="complex")
+        T = schur_res[0]
+        Q = schur_res[1]
         # scipy returns A = Q T Q^H, Q unitary
         return fields_response({"Q": json_complex_matrix(Q), "T": json_complex_matrix(T)})
     if op == "schur_polar" or cap == "ComplexLinearAlgebra.Decompositions":
         # maybe operation values other names; attempt schur
-        T, Q = sla.schur(A, output="complex")
+        schur_res = sla.schur(A, output="complex")
+        T = schur_res[0]
+        Q = schur_res[1]
         return fields_response({"Q": json_complex_matrix(Q), "T": json_complex_matrix(T)})
     raise NotSupported(f"schur_polar op {op}")
 

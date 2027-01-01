@@ -19,7 +19,7 @@ SPDX_LINE = f"SPDX-License-Identifier: {EXPECTED_LICENSE}"
 
 SOURCE_EXTS = {".hpp", ".cpp", ".py", ".sh", ".md", ".yml", ".yaml", ".cmake"}
 SOURCE_NAMES = {"CMakeLists.txt", "Makefile"}
-IGNORED_DIRS = {".git", "build", "build-android", ".cache", "__pycache__"}
+IGNORED_DIRS = {".git", "build", "build-adapters", "build-android", ".cache", "__pycache__"}
 GENERATED_REPORT_SUFFIXES = {
     "results.json",
     "results.csv",

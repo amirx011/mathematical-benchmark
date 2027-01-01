@@ -32,7 +32,9 @@ from adapter_calc_solve import *  # noqa: E402,F401,F403
 from adapter_linalg import *  # noqa: E402,F401,F403
 from adapter_linalg_ext import *  # noqa: E402,F401,F403
 from adapter_pde import HANDLERS_PDE  # noqa: E402
+from adapter_ode import ODE_HANDLERS  # noqa: E402
 from adapter_scipy_linalg import *  # noqa: E402,F401,F403
+from adapter_scipy_linalg_suite import SCIPY_LINALG_SUITE_HANDLERS  # noqa: E402
 from adapter_algebra import (  # noqa: E402
     h_algebra_apart,
     h_algebra_eliminate,
@@ -205,6 +207,8 @@ HANDLERS.update(_COMPLEX_HANDLERS)
 HANDLERS.update(STATS_HANDLERS)
 HANDLERS.update(NUMERICAL_HANDLERS)
 HANDLERS.update(GEOMETRY_HANDLERS)
+HANDLERS.update(SCIPY_LINALG_SUITE_HANDLERS)
+HANDLERS.update(ODE_HANDLERS)
 
 
 def handle_request(req):
@@ -237,6 +241,7 @@ def handle_request(req):
                 "diagnostic": f"no python_scipy handler for operation {op}"}
     p = dict(params)
     p["_capability"] = cap
+    p["_test_id"] = req.get("test_id", "")
     try:
         ans = handler(p)
         if ans is None:

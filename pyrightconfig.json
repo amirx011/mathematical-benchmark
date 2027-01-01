@@ -1,0 +1,12 @@
+{
+  "executionEnvironments": [
+    {
+      "root": "adapters/sympy",
+      "extraPaths": ["adapters/sympy"]
+    },
+    {
+      "root": "adapters/python_scipy",
+      "extraPaths": ["adapters/python_scipy", "adapters/sympy"]
+    }
+  ]
+}

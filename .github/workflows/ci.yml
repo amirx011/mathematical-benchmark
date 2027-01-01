@@ -37,6 +37,8 @@ jobs:
           python3 -m pip install sympy==1.14.0 numpy scipy jsonschema
       - name: Run Phase 2.5/3 static structural and contract gates
         run: bash scripts/verify_gates.sh --static-only
+      - name: Run adapter purity and manifest coverage gate
+        run: python3 scripts/check_adapter_purity.py
       - name: Build, ctest, run binary/scale gates, verify SymPy reports and matrix
         env:
           MB_ENGINE: sympy

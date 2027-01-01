@@ -225,3 +225,4 @@ add_test(NAME pipeline_tests COMMAND pipeline_tests "$<TARGET_FILE:mock_engine_p
 add_test(NAME exit_code_tests COMMAND bash "${CMAKE_CURRENT_SOURCE_DIR}/tests/exit_code_tests.sh"
          "$<TARGET_FILE:mathematical_benchmark>" "$<TARGET_FILE:mock_engine_plugin>")
 add_test(NAME phase3_script_tests COMMAND python3 "${CMAKE_CURRENT_SOURCE_DIR}/tests/phase3_script_tests.py")
+add_test(NAME adapter_purity_tests COMMAND python3 "${CMAKE_CURRENT_SOURCE_DIR}/tests/adapter_purity_tests.py")

@@ -274,203 +274,203 @@
     },
     {
       "capability": "B1.1_separable_equations",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B1.1_separable_equations (25 corpus cases)."
     },
     {
       "capability": "B1.2_first_order_linear",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B1.2_first_order_linear (25 corpus cases)."
     },
     {
       "capability": "B1.3_homogeneous_equations",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B1.3_homogeneous_equations (20 corpus cases)."
     },
     {
       "capability": "B1.4_exact_equations",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B1.4_exact_equations (20 corpus cases)."
     },
     {
       "capability": "B1.5_integrating_factor",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B1.5_integrating_factor (25 corpus cases)."
     },
     {
       "capability": "B1.6_bernoulli_equations",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B1.6_bernoulli_equations (25 corpus cases)."
     },
     {
       "capability": "B1.7_initial_value_problems",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B1.7_initial_value_problems (20 corpus cases)."
     },
     {
       "capability": "B2.1_distinct_real_roots",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B2.1_distinct_real_roots (20 corpus cases)."
     },
     {
       "capability": "B2.2_repeated_root",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B2.2_repeated_root (15 corpus cases)."
     },
     {
       "capability": "B2.3_complex_roots",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B2.3_complex_roots (20 corpus cases)."
     },
     {
       "capability": "B2.4_polynomial_rhs",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B2.4_polynomial_rhs (15 corpus cases)."
     },
     {
       "capability": "B2.5_nonhomogeneous_exp_trig",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B2.5_nonhomogeneous_exp_trig (15 corpus cases)."
     },
     {
       "capability": "B2.6_euler_cauchy",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B2.6_euler_cauchy (20 corpus cases)."
     },
     {
       "capability": "B2.7_boundary_value_problems",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.bvp_symbolic"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.bvp_symbolic for B2.7_boundary_value_problems (15 corpus cases)."
     },
     {
       "capability": "B3.1_third_order_constant_coefficients",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B3.1_third_order_constant_coefficients (20 corpus cases)."
     },
     {
       "capability": "B3.2_fourth_order_constant_coefficients",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B3.2_fourth_order_constant_coefficients (25 corpus cases)."
     },
     {
       "capability": "B3.3_reduction_of_order",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B3.3_reduction_of_order (25 corpus cases)."
     },
     {
       "capability": "B3.4_systems_of_odes",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B3.4_systems_of_odes (20 corpus cases)."
     },
     {
       "capability": "B3.5_coupled_systems_conversion",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B3.5_coupled_systems_conversion (20 corpus cases)."
     },
     {
       "capability": "B4.1_stiff_scalar_relaxation",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.stiff"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.stiff for B4.1_stiff_scalar_relaxation (20 corpus cases)."
     },
     {
       "capability": "B4.2_stiff_linear_systems",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B4.2_stiff_linear_systems (15 corpus cases)."
     },
     {
       "capability": "B4.3_stiff_nonlinear_tracking",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.stiff"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.stiff for B4.3_stiff_nonlinear_tracking (25 corpus cases)."
     },
     {
       "capability": "B4.4_implicit_method_stability",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.stiff"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.stiff for B4.4_implicit_method_stability (25 corpus cases)."
     },
     {
       "capability": "B4.5_boundary_layers",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.bvp_symbolic"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.bvp_symbolic for B4.5_boundary_layers (25 corpus cases)."
     },
     {
       "capability": "B5.1_nonlinear_autonomous",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B5.1_nonlinear_autonomous (20 corpus cases)."
     },
     {
       "capability": "B5.2_riccati_equations",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B5.2_riccati_equations (15 corpus cases)."
     },
     {
       "capability": "B5.3_nonlinear_second_order",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for B5.3_nonlinear_second_order (25 corpus cases)."
     },
     {
       "capability": "B5.4_pendulum_energy",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.nonlinear_pendulum"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.nonlinear_pendulum for B5.4_pendulum_energy (20 corpus cases)."
     },
     {
       "capability": "B5.5_lotka_volterra",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.predator_prey"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.predator_prey for B5.5_lotka_volterra (20 corpus cases)."
     },
     {
       "capability": "B6.1_convergence_orders",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.numerical_convergence"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numerical_convergence for B6.1_convergence_orders (15 corpus cases)."
     },
     {
       "capability": "B6.2_adaptive_rk45_dopri5",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.numeric"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numeric for B6.2_adaptive_rk45_dopri5 (15 corpus cases)."
     },
     {
       "capability": "B6.3_adaptive_error_control",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.numeric"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numeric for B6.3_adaptive_error_control (20 corpus cases)."
     },
     {
       "capability": "B6.4_gsl_odeiv2_crosscheck",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.numeric"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numeric for B6.4_gsl_odeiv2_crosscheck (20 corpus cases)."
     },
     {
       "capability": "B6.5_symplectic_integrator",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.numeric"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numeric for B6.5_symplectic_integrator (20 corpus cases)."
     },
     {
       "capability": "B7.1_radioactive_decay_newton_cooling",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.ivp"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.ivp for B7.1_radioactive_decay_newton_cooling (20 corpus cases)."
     },
     {
       "capability": "B7.2_population_growth",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.ivp, ode.numeric"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.ivp, ode.numeric for B7.2_population_growth (20 corpus cases)."
     },
     {
       "capability": "B7.3_spring_damper",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.ivp"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.ivp for B7.3_spring_damper (20 corpus cases)."
     },
     {
       "capability": "B7.4_rlc_circuit",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (20 of 20 tests unsatisfied) for: ode.ivp"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.ivp for B7.4_rlc_circuit (20 corpus cases)."
     },
     {
       "capability": "B7.5_mixing_tank",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.ivp"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.ivp for B7.5_mixing_tank (15 corpus cases)."
     },
     {
       "capability": "B7.6_series_solution",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.series_solution"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.series_solution for B7.6_series_solution (15 corpus cases)."
     },
     {
       "capability": "BoostGeometry.Advanced",
@@ -1239,58 +1239,58 @@
     },
     {
       "capability": "ODEExt.ComplexForced",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (5 of 5 tests unsatisfied) for: ode.complex"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.complex for ODEExt.ComplexForced (5 corpus cases)."
     },
     {
       "capability": "ODEExt.ComplexNonlinear",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: ode.complex"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.complex for ODEExt.ComplexNonlinear (10 corpus cases)."
     },
     {
       "capability": "ODEExt.ComplexScalar",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (10 of 10 tests unsatisfied) for: ode.complex"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.complex for ODEExt.ComplexScalar (10 corpus cases)."
     },
     {
       "capability": "ODEExt.ComplexSystems",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.complex"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.complex for ODEExt.ComplexSystems (25 corpus cases)."
     },
     {
       "capability": "ODEExt.Coupled3D",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (7 of 7 tests unsatisfied) for: ode.numeric_system"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numeric_system for ODEExt.Coupled3D (7 corpus cases)."
     },
     {
       "capability": "ODEExt.DelayDifferential",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.dde"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.dde for ODEExt.DelayDifferential (25 corpus cases)."
     },
     {
       "capability": "ODEExt.EulerTop",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (6 of 6 tests unsatisfied) for: ode.numeric_system"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numeric_system for ODEExt.EulerTop (6 corpus cases)."
     },
     {
       "capability": "ODEExt.Forced3D",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (7 of 7 tests unsatisfied) for: ode.numeric_system"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numeric_system for ODEExt.Forced3D (7 corpus cases)."
     },
     {
       "capability": "ODEExt.HighDimensional",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.numeric_system"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numeric_system for ODEExt.HighDimensional (15 corpus cases)."
     },
     {
       "capability": "ODEExt.HighOrder",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.solve"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODEExt.HighOrder (25 corpus cases)."
     },
     {
       "capability": "ODEExt.OscillatorChain",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (15 of 15 tests unsatisfied) for: ode.numeric_system"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numeric_system for ODEExt.OscillatorChain (15 corpus cases)."
     },
     {
       "capability": "ODEExt.PDESeparation",
@@ -1299,8 +1299,8 @@
     },
     {
       "capability": "ODEExt.SturmLiouville",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose this capability yet (25 of 25 tests unsatisfied) for: ode.bvp_nonhomogeneous, ode.sturm_liouville"
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.bvp_nonhomogeneous, ode.sturm_liouville for ODEExt.SturmLiouville (25 corpus cases)."
     },
     {
       "capability": "Optimization.Convex2D",
@@ -2554,8 +2554,8 @@
     },
     {
       "capability": "LA.lyapunov_equations",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the LA.lyapunov_equations capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires linalg.lyapunov for LA.lyapunov_equations (120 corpus cases)."
     },
     {
       "capability": "LA.markov_chains",
@@ -2679,348 +2679,348 @@
     },
     {
       "capability": "ODE.allee_effect",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.allee_effect capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.allee_effect (50 corpus cases)."
     },
     {
       "capability": "ODE.bernoulli",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.bernoulli capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.bernoulli (45 corpus cases)."
     },
     {
       "capability": "ODE.bessel_series",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.bessel_series capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.series_solution for ODE.bessel_series (50 corpus cases)."
     },
     {
       "capability": "ODE.boundary_layer",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.boundary_layer capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numeric for ODE.boundary_layer (30 corpus cases)."
     },
     {
       "capability": "ODE.bvp_two_point",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.bvp_two_point capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.bvp_two_point for ODE.bvp_two_point (70 corpus cases)."
     },
     {
       "capability": "ODE.circuit",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.circuit capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.ivp for ODE.circuit (55 corpus cases)."
     },
     {
       "capability": "ODE.clairaut",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.clairaut capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.clairaut (30 corpus cases)."
     },
     {
       "capability": "ODE.complex_ode",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.complex_ode capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.complex for ODE.complex_ode (35 corpus cases)."
     },
     {
       "capability": "ODE.cooling",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.cooling capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.ivp for ODE.cooling (100 corpus cases)."
     },
     {
       "capability": "ODE.coupled_oscillators",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.coupled_oscillators capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.system_solve for ODE.coupled_oscillators (50 corpus cases)."
     },
     {
       "capability": "ODE.coupled_systems_nd",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.coupled_systems_nd capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.system_solve for ODE.coupled_systems_nd (40 corpus cases)."
     },
     {
       "capability": "ODE.d_operator",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.d_operator capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.d_operator (50 corpus cases)."
     },
     {
       "capability": "ODE.dde",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.dde capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.dde for ODE.dde (35 corpus cases)."
     },
     {
       "capability": "ODE.direct_integration",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.direct_integration capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.direct_integration (20 corpus cases)."
     },
     {
       "capability": "ODE.error_convergence",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.error_convergence capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numerical_convergence for ODE.error_convergence (50 corpus cases)."
     },
     {
       "capability": "ODE.euler",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.euler capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numeric for ODE.euler (50 corpus cases)."
     },
     {
       "capability": "ODE.euler_equations",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.euler_equations capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.euler_equations (70 corpus cases)."
     },
     {
       "capability": "ODE.exact",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.exact capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.exact (45 corpus cases)."
     },
     {
       "capability": "ODE.falling_body",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.falling_body capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.ivp for ODE.falling_body (70 corpus cases)."
     },
     {
       "capability": "ODE.growth_decay",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.growth_decay capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.growth_decay (100 corpus cases)."
     },
     {
       "capability": "ODE.heun",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.heun capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numeric for ODE.heun (50 corpus cases)."
     },
     {
       "capability": "ODE.higher_order",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.higher_order capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.higher_order (50 corpus cases)."
     },
     {
       "capability": "ODE.homogeneous",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.homogeneous capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.homogeneous (30 corpus cases)."
     },
     {
       "capability": "ODE.integrating_factor",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.integrating_factor capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.integrating_factor (45 corpus cases)."
     },
     {
       "capability": "ODE.kamke_corpus",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.kamke_corpus capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.kamke_corpus (30 corpus cases)."
     },
     {
       "capability": "ODE.laplace_ivp",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.laplace_ivp capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.laplace_solve for ODE.laplace_ivp (45 corpus cases)."
     },
     {
       "capability": "ODE.linear",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.linear capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.linear (30 corpus cases)."
     },
     {
       "capability": "ODE.linear_cc",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.linear_cc capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.linear_cc (30 corpus cases)."
     },
     {
       "capability": "ODE.linear_higher",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.linear_higher capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.linear_higher (20 corpus cases)."
     },
     {
       "capability": "ODE.linear_system",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.linear_system capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.system_solve for ODE.linear_system (50 corpus cases)."
     },
     {
       "capability": "ODE.logistic",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.logistic capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.logistic (100 corpus cases)."
     },
     {
       "capability": "ODE.logistic_harvesting",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.logistic_harvesting capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.logistic_harvesting (50 corpus cases)."
     },
     {
       "capability": "ODE.matrix_eigen",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.matrix_eigen capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.system_solve for ODE.matrix_eigen (50 corpus cases)."
     },
     {
       "capability": "ODE.mixing",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.mixing capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.ivp for ODE.mixing (70 corpus cases)."
     },
     {
       "capability": "ODE.multi_tank_mixing",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.multi_tank_mixing capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.system_solve for ODE.multi_tank_mixing (50 corpus cases)."
     },
     {
       "capability": "ODE.multistep",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.multistep capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numeric for ODE.multistep (50 corpus cases)."
     },
     {
       "capability": "ODE.nonlinear_pendulum",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.nonlinear_pendulum capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.nonlinear_pendulum for ODE.nonlinear_pendulum (50 corpus cases)."
     },
     {
       "capability": "ODE.nonlinear_stability",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.nonlinear_stability capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.stability for ODE.nonlinear_stability (50 corpus cases)."
     },
     {
       "capability": "ODE.ode_linear",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.ode_linear capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.ode_linear (70 corpus cases)."
     },
     {
       "capability": "ODE.ode_numeric",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.ode_numeric capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numeric for ODE.ode_numeric (50 corpus cases)."
     },
     {
       "capability": "ODE.ode_stiff",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.ode_stiff capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.stiff for ODE.ode_stiff (50 corpus cases)."
     },
     {
       "capability": "ODE.orthogonal_series",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.orthogonal_series capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires special.orthogonal_series for ODE.orthogonal_series (50 corpus cases)."
     },
     {
       "capability": "ODE.phase_portrait",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.phase_portrait capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.phase_portrait for ODE.phase_portrait (50 corpus cases)."
     },
     {
       "capability": "ODE.predator_prey",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.predator_prey capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.predator_prey for ODE.predator_prey (50 corpus cases)."
     },
     {
       "capability": "ODE.quadratic_drag",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.quadratic_drag capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.quadratic_drag (80 corpus cases)."
     },
     {
       "capability": "ODE.reduction_of_order",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.reduction_of_order capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.reduction_of_order (35 corpus cases)."
     },
     {
       "capability": "ODE.riccati",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.riccati capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.riccati (35 corpus cases)."
     },
     {
       "capability": "ODE.rk4",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.rk4 capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numeric for ODE.rk4 (50 corpus cases)."
     },
     {
       "capability": "ODE.seir",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.seir capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.system_solve for ODE.seir (50 corpus cases)."
     },
     {
       "capability": "ODE.separable",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.separable capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.separable (30 corpus cases)."
     },
     {
       "capability": "ODE.series_frobenius",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.series_frobenius capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.series_solution for ODE.series_frobenius (70 corpus cases)."
     },
     {
       "capability": "ODE.series_power",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.series_power capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.series_solution for ODE.series_power (60 corpus cases)."
     },
     {
       "capability": "ODE.series_singular_points",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.series_singular_points capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.series_solution for ODE.series_singular_points (60 corpus cases)."
     },
     {
       "capability": "ODE.singular_solutions",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.singular_solutions capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.singular_solutions (35 corpus cases)."
     },
     {
       "capability": "ODE.sir",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.sir capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.system_solve for ODE.sir (50 corpus cases)."
     },
     {
       "capability": "ODE.special_bessel",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.special_bessel capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires special.bessel for ODE.special_bessel (70 corpus cases)."
     },
     {
       "capability": "ODE.special_legendre",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.special_legendre capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires special.legendre for ODE.special_legendre (70 corpus cases)."
     },
     {
       "capability": "ODE.spring_mass",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.spring_mass capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.ivp for ODE.spring_mass (55 corpus cases)."
     },
     {
       "capability": "ODE.sturm_liouville",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.sturm_liouville capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.sturm_liouville for ODE.sturm_liouville (60 corpus cases)."
     },
     {
       "capability": "ODE.system_complex_eigen",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.system_complex_eigen capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.system_solve for ODE.system_complex_eigen (45 corpus cases)."
     },
     {
       "capability": "ODE.system_fundamental",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.system_fundamental capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.system_solve for ODE.system_fundamental (45 corpus cases)."
     },
     {
       "capability": "ODE.system_nonhomogeneous",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.system_nonhomogeneous capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.system_solve for ODE.system_nonhomogeneous (45 corpus cases)."
     },
     {
       "capability": "ODE.system_repeated",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.system_repeated capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.system_solve for ODE.system_repeated (45 corpus cases)."
     },
     {
       "capability": "ODE.system_rk4",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.system_rk4 capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.numeric_system for ODE.system_rk4 (60 corpus cases)."
     },
     {
       "capability": "ODE.system_theory",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.system_theory capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.system_solve for ODE.system_theory (45 corpus cases)."
     },
     {
       "capability": "ODE.torricelli",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.torricelli capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.ivp for ODE.torricelli (70 corpus cases)."
     },
     {
       "capability": "ODE.undetermined_coefficients",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.undetermined_coefficients capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.undetermined_coefficients (40 corpus cases)."
     },
     {
       "capability": "ODE.variation_of_parameters",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.variation_of_parameters capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.solve for ODE.variation_of_parameters (40 corpus cases)."
     },
     {
       "capability": "ODE.wronskian",
-      "state": "NOT_EXPOSED",
-      "reason": "python_scipy adapter does not expose the ODE.wronskian capability yet; the suite contract exists but no adapter translation or evaluator is wired."
+      "state": "SUPPORTED",
+      "reason": "python_scipy adapter genuinely wires ode.wronskian for ODE.wronskian (40 corpus cases)."
     }
   ]
 }

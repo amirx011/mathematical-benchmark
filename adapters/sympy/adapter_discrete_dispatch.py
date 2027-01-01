@@ -37,7 +37,7 @@ from adapter_discrete import (
 
 def h_discrete_extra(p):
     cap = str(p.get("_capability", ""))
-    if cap == "NumberTheory.GMP":
+    if cap in ("NumberTheory.GMP", "D6.4_gmp_number_theory"):
         if "task" in p and str(p.get("task")) == "fibonacci_identities":
             m, n = int(p["m"]), int(p["n"])
             g = math.gcd(m, n)
@@ -46,8 +46,8 @@ def h_discrete_extra(p):
                 "cassini": 1 if n % 2 == 0 else -1,
             })
         if "a" in p and "b" in p:
-            return fields_response({
-                "gcd": math.gcd(abs(int(str(p["a"]))), abs(int(str(p["b"]))))})
+            g = math.gcd(abs(int(str(p["a"]))), abs(int(str(p["b"]))))
+            return fields_response({"gcd": g}, solution=str(g), candidates=[str(g)])
         return fields_response({"is_prime": bool(sp.isprime(int(p["n"])))})
     if cap == "NumberTheory.Modular":
         a, m = int(p["a"]), int(p["m"])
